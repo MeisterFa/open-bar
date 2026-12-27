@@ -17,7 +17,7 @@ export function themeProps(theme: Theme) {
   const heading = FONTS[theme.fonts.heading]!, body = FONTS[theme.fonts.body]!
   const vars: Record<string, string | number> = {
     '--font-heading': stack(theme.fonts.heading), '--font-body': stack(theme.fonts.body),
-    '--heading-weight': heading.weight, '--heading-scale': heading.scale, '--bold': body.weight, '--body-scale': body.scale,
+    '--heading-weight': heading.weight, '--heading-scale': heading.scale, '--heading-line': heading.line ?? 1.08, '--bold': body.weight, '--body-scale': body.scale,
     '--card-scheme': readableOn(theme.colors.card) === '#ffffff' ? 'dark' : 'light',
   }
   for (const [key, value] of Object.entries(theme.colors)) vars[`--${kebab(key)}`] = value

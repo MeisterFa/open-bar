@@ -23,11 +23,11 @@
 |:---:|:---:|
 | <img src="docs/list.png" width="410" alt="Shopping list with bottles, for example one 0.7 litre bottle of vodka with 0.15 litres to spare"> | <img src="docs/menu.png" width="410" alt="Party menu in pixel style with Mojito, Aperol Spritz and two more drinks"> |
 
-### Six designs
+### Twelve designs
 
-Every party can have its own look: Layers, Arcade, Grand Bar, Premiere, Riviera or Zine.
+Every party can have its own look: Layers, Arcade, Disco, Grand Bar, Neon, Premiere, Riviera, Saloon, Spooky, Tiki, Winter Hut or Zine.
 
-<img src="docs/themes.png" width="840" alt="The start page in all six designs">
+<img src="docs/designs.png" width="840" alt="The start page in all twelve designs">
 
 ### How the drinks are planned
 

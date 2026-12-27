@@ -105,6 +105,8 @@ export function checkPicture(svg: unknown): string[] {
   if (svg.length > MAX_PICTURE) problems.push(`"picture" is too big. Keep it under ${MAX_PICTURE / 1000} KB.`)
   const tag = /<\s*(script|foreignObject|iframe|object|embed|image|use|a|audio|video|style|animate\w*|set)\b/i.exec(svg)
   if (tag) problems.push(`"picture" may not contain <${tag[1]}>.`)
+  const twice = svg.match(/<[a-z][^>]*>/gi)?.find((t) => { const names = [...t.matchAll(/\s([\w:-]+)\s*=/g)].map((m) => m[1]); return new Set(names).size < names.length })
+  if (twice) problems.push(`"picture" has the same attribute twice in one tag, so browsers can't show it: ${twice.slice(0, 80)}`)
   if (/<!DOCTYPE|<!ENTITY|<\?xml-stylesheet/i.test(svg)) problems.push('"picture" may not contain DOCTYPE, ENTITY or stylesheet lines.')
   if (/\son\w+\s*=/i.test(svg)) problems.push('"picture" may not contain event handlers such as onclick.')
   if (/(?:href|src)\s*=/i.test(svg) || /url\(\s*["']?(?!#)/i.test(svg) || /javascript:/i.test(svg)) problems.push('"picture" may not link to anything outside itself.')

@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { emptyParty, fromCode, fromFile, toCode, toFile } from '../src/logic/party.ts'
-import { checkTheme } from '../src/logic/validate.ts'
+import { checkPicture, checkTheme } from '../src/logic/validate.ts'
 
 const file = (name: string) => readFileSync(new URL('../themes/' + name, import.meta.url), 'utf8')
 
@@ -20,6 +20,7 @@ describe('themes', () => {
     expect(fromFile(unsafe, known)!.party.customTheme).toBeUndefined()
   })
   it('list what is wrong', () => {
+    expect(checkPicture('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"><path d="M0 0" fill="red" fill="blue"/></svg>').length).toBe(1)
     expect(checkTheme({ name: 'x' }).length).toBeGreaterThan(3)
   })
 })
