@@ -53,7 +53,7 @@ describe('suggest', () => {
 
 describe('party files and links', () => {
   const known: Known = { cocktails: new Set(['mojito', 'daiquiri']), ingredients: new Set(['gin']), themes: new Set(['layers', 'riviera']) }
-  const party = { ...emptyParty(), name: 'Lenas Geburtstag 🎉 Jürgen', date: '2027-06-12', theme: 'riviera', total: 80, picks: [{ id: 'mojito', fixed: null }, { id: 'daiquiri', fixed: 25 }], bought: ['gin'] }
+  const party = { ...emptyParty(), name: 'Großer Geburtstag 🎉', date: '2027-06-12', theme: 'riviera', total: 80, picks: [{ id: 'mojito', fixed: null }, { id: 'daiquiri', fixed: 25 }], bought: ['gin'] }
   it('survive a round trip', () => {
     expect(fromFile(toFile(party), known)!.party).toEqual(party)
     expect(fromCode(toCode(party), known)!.party).toEqual({ ...party, bought: [] })
@@ -72,7 +72,7 @@ describe('party files and links', () => {
     expect(got.party).toEqual({ ...emptyParty(), picks: [{ id: 'mojito', fixed: null }] })
   })
   it('make safe file names', () => {
-    expect(fileName("Lena's Größte Party!")).toBe('lenas-groesste-party')
+    expect(fileName("Grandma's Größte Party!")).toBe('grandmas-groesste-party')
     expect(fileName('🎉')).toBe('party')
   })
 })

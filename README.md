@@ -6,7 +6,7 @@
 
 [**Open the app**](https://meisterfa.github.io/open-bar/) · [Add a cocktail](#add-a-cocktail) · [Recipe sources](#where-the-recipes-come-from)
 
-<a href="https://meisterfa.github.io/open-bar/"><img src="docs/start.png" width="840" alt="Start page of the app for a party called Lena's birthday, with a big orange drink by the sea"></a>
+<a href="https://meisterfa.github.io/open-bar/"><img src="docs/start.png" width="840" alt="Start page of the app for a 30th birthday, with a big orange drink by the sea"></a>
 
 </div>
 
