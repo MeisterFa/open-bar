@@ -45,9 +45,9 @@ p { margin: 0; text-wrap: pretty }
 .icon-btn { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin-top: 20px }
 .field { display: grid; gap: 6px } .field > span { font-weight: var(--bold) }
-.field input, .field textarea, .copy-box { width: 100%; min-height: 50px; padding: 10px 14px; font-size: max(16px, 1em); border: var(--bw) solid var(--card-text); border-radius: var(--r-field); background: var(--card); color: var(--card-text) }
-.field input, .field textarea { color-scheme: var(--card-scheme) }
-.field input::placeholder, .field textarea::placeholder { color: inherit; opacity: .62 }
+.field input, .copy-box { width: 100%; min-height: 50px; padding: 10px 14px; font-size: max(16px, 1em); border: var(--bw) solid var(--card-text); border-radius: var(--r-field); background: var(--card); color: var(--card-text) }
+.field input { color-scheme: var(--card-scheme) }
+.field input::placeholder { color: inherit; opacity: .62 }
 .copy-box { display: block; margin-top: 14px; font: 14px/1.45 ui-monospace, Consolas, monospace }
 textarea { resize: vertical }
 .tag { display: inline-block; margin-left: 8px; padding: 1px 9px; border: 2px solid currentColor; border-radius: min(var(--r-btn), 99px); font-size: .86em; font-weight: var(--bold); white-space: nowrap }
@@ -109,7 +109,6 @@ textarea { resize: vertical }
 [data-corners=arch] .theme { border-radius: 0 }
 .theme strong { font-size: 24px; line-height: 1.1 } .theme:hover span:first-of-type { text-decoration: underline }
 .theme[aria-pressed=true] { outline: 5px solid var(--page-text); outline-offset: 3px }
-.theme.new { background: transparent; border-style: dashed; color: inherit; font-weight: var(--bold); font-size: 16px } .theme.new strong { font-size: 34px; line-height: 1 }
 .chips { display: flex; gap: 5px; margin-top: auto; padding-top: 10px } .chips i { width: 20px; height: 20px; border: 1.5px solid currentColor; border-radius: 50% }
 
 /* Cocktails */
@@ -214,16 +213,11 @@ textarea { resize: vertical }
 /* Dialogs */
 .dialog { width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: var(--bw) solid var(--outline); border-radius: min(var(--r-card), 18px); background: var(--list); color: var(--list-text); overflow: auto }
 [data-corners=arch] .dialog { border-radius: 0 }
-.dialog.wide { width: min(780px, calc(100vw - 24px)) } .dialog::backdrop { background: rgb(10 12 20 / .62) }
+.dialog::backdrop { background: rgb(10 12 20 / .62) }
 .dialog-inner { padding: clamp(18px, 4vw, 32px) } .dialog header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 14px } .dialog h2 { --s: 32px }
 .dialog { --edge: var(--list-text) } .dialog a { color: inherit }
 .dialog ol { margin: 20px 0 0; padding-left: 1.4em } .dialog ol li { margin-bottom: 8px }
 .recipe { display: flex; flex-wrap: wrap; gap: 20px 28px } .recipe .stage { flex: 0 0 170px; padding: 14px; background: var(--page); border-radius: min(var(--r-field), 16px) } .recipe > div:last-child { flex: 1 1 220px } .recipe ul { margin-top: 10px } .recipe li { padding: 4px 0 }
-.step { margin-top: 22px; padding-top: 20px; border-top: 2px solid currentColor } .step > p { margin-block: 10px 14px }
-.problems { margin-top: 18px } .problems ul { list-style: disc; padding-left: 1.3em; margin: 8px 0 14px } .problems li { overflow-wrap: anywhere }
-.preview { margin-top: 14px; background: var(--hero); color: var(--hero-text); border: 2px solid var(--outline); overflow: hidden } .preview img { display: block; width: 100%; height: auto; max-height: 360px; object-fit: contain }
-.preview-text { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; padding: 14px 18px } .preview-text strong { font: var(--heading-weight) calc(34px * var(--heading-scale))/1.1 var(--font-heading) }
-.preview-shelf { display: flex; flex-wrap: wrap; gap: 12px; padding: 18px; background: var(--shelf) } .preview-shelf > div { flex: 1 1 100px; display: grid; justify-items: center; gap: 6px; padding: 12px 6px; background: var(--card); color: var(--card-text); border: 2px solid var(--outline); text-align: center; line-height: 1.2 } .preview-shelf .on { background: var(--picked); color: var(--picked-text) }
 
 /* Party menu */
 .party-menu { min-height: 100vh; min-height: 100dvh; padding-block: 16px 48px }

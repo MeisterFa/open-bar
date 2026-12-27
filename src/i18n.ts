@@ -9,7 +9,7 @@ const en = {
   navParty: 'Your party', navCocktails: 'Cocktails', navList: 'Shopping list', skip: 'Skip to your party',
   otherLang: 'Deutsch',
   partyTitle: 'Your party', nameLabel: 'What are you celebrating?', namePlaceholder: "Lena's birthday", dateLabel: 'Date',
-  themeLabel: 'Theme', themeMake: 'Make your own theme', themeOwn: 'Your own theme',
+  themeLabel: 'Theme', themeOwn: 'Your own theme',
   cocktailsTitle: 'Choose your cocktails', searchLabel: 'Search by name or ingredient', noMatch: 'No cocktail matches your search.',
   add: 'Add', picked: 'In your party', removeHint: (n: string) => `Remove ${n} from your party`, addHint: (n: string) => `Add ${n} to your party`,
   recipe: 'Recipe', recipeOf: (n: string) => `Recipe for ${n}`, layersNote: 'Same colour, same ingredient. Amounts in ml for one drink.', noAlcohol: 'Alcohol-free',
@@ -36,11 +36,6 @@ const en = {
   badFile: 'This is not a party file from this app.', badLink: 'This link is incomplete or damaged. Ask for a new one.', missing: (list: string) => `These cocktails are no longer in the app and were left out: ${list}`,
   themeLost: 'The theme of this party is not available here, so you see the standard one.', noStorage: 'This browser does not let the app remember your party. Download it before you close the page.',
   dismiss: 'Dismiss',
-  makerTitle: 'Make your own theme', makerIntro: 'Your own AI assistant designs it. This app gives you the right prompt and checks the answer.',
-  maker1: 'Describe the occasion', makerPlaceholder: 'Halloween party in an old castle', makerCopy: 'Copy prompt', makerSee: 'See the prompt',
-  maker2: 'Paste the answer', maker2Text: 'Give the prompt to an AI assistant, then paste the whole answer here.', makerTry: 'Check and preview',
-  makerProblems: 'The theme needs a few fixes', makerCopyProblems: 'Copy fixes for the assistant', maker3: 'Looks good?', makerUse: 'Use for this party',
-  makerPropose: 'Suggest it for everyone on GitHub', makerProposeText: 'This copies the theme and opens GitHub. Paste it there. You need a free GitHub account.', makerNotJson: 'No theme found in this text. Paste the whole answer, including the curly brackets.',
 }
 export type Strings = typeof en
 
@@ -52,7 +47,7 @@ const de: Strings = {
   navParty: 'Deine Party', navCocktails: 'Cocktails', navList: 'Einkaufsliste', skip: 'Direkt zu deiner Party',
   otherLang: 'English',
   partyTitle: 'Deine Party', nameLabel: 'Was feierst du?', namePlaceholder: 'Lenas Geburtstag', dateLabel: 'Datum',
-  themeLabel: 'Design', themeMake: 'Eigenes Design erstellen', themeOwn: 'Dein eigenes Design',
+  themeLabel: 'Design', themeOwn: 'Dein eigenes Design',
   cocktailsTitle: 'Wähle deine Cocktails', searchLabel: 'Nach Name oder Zutat suchen', noMatch: 'Kein Cocktail passt zu deiner Suche.',
   add: 'Hinzufügen', picked: 'Auf deiner Party', removeHint: (n) => `${n} von deiner Party entfernen`, addHint: (n) => `${n} zu deiner Party hinzufügen`,
   recipe: 'Rezept', recipeOf: (n) => `Rezept für ${n}`, layersNote: 'Gleiche Farbe, gleiche Zutat. Mengen in ml für einen Drink.', noAlcohol: 'Alkoholfrei',
@@ -79,11 +74,6 @@ const de: Strings = {
   badFile: 'Das ist keine Party-Datei aus dieser App.', badLink: 'Dieser Link ist unvollständig oder beschädigt. Lass dir einen neuen schicken.', missing: (list) => `Diese Cocktails gibt es in der App nicht mehr, sie wurden weggelassen: ${list}`,
   themeLost: 'Das Design dieser Party gibt es hier nicht, deshalb siehst du das normale.', noStorage: 'Dieser Browser kann sich deine Party nicht merken. Lade sie herunter, bevor du die Seite schließt.',
   dismiss: 'Ausblenden',
-  makerTitle: 'Eigenes Design erstellen', makerIntro: 'Dein eigener KI-Assistent entwirft es. Diese App gibt dir den passenden Prompt und prüft die Antwort.',
-  maker1: 'Beschreib den Anlass', makerPlaceholder: 'Halloween-Party in einem alten Schloss', makerCopy: 'Prompt kopieren', makerSee: 'Prompt ansehen',
-  maker2: 'Füg die Antwort ein', maker2Text: 'Gib den Prompt einem KI-Assistenten und füg dann die ganze Antwort hier ein.', makerTry: 'Prüfen und Vorschau zeigen',
-  makerProblems: 'Am Design ist noch etwas zu ändern', makerCopyProblems: 'Änderungen für den Assistenten kopieren', maker3: 'Gefällt es dir?', makerUse: 'Für diese Party verwenden',
-  makerPropose: 'Auf GitHub für alle vorschlagen', makerProposeText: 'Das kopiert das Design und öffnet GitHub. Füg es dort ein. Du brauchst ein kostenloses GitHub-Konto.', makerNotJson: 'In diesem Text steckt kein Design. Füg die ganze Antwort ein, mit den geschweiften Klammern.',
 }
 export const strings: Record<Lang, Strings> = { en, de }
 

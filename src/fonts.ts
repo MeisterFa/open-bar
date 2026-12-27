@@ -21,4 +21,3 @@ export const FONTS: Record<string, Font> = {
   Lexend: { weight: 600, scale: 0.95, fallback: 'Verdana, sans-serif', use: 'body', feel: 'very easy to read' },
   Figtree: { weight: 700, scale: 1, fallback: 'Arial, sans-serif', use: 'body', feel: 'friendly, round' },
 }
-export const bodyFonts = Object.keys(FONTS).filter((f) => FONTS[f]!.use !== 'heading')

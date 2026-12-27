@@ -4,14 +4,13 @@ import { glassNames, longDate, recipeAmount, strings } from './i18n.ts'
 import { DEFAULT_THEME, emptyParty, fileName, fromCode, fromFile, readParty, toCode, toFile, type Loaded } from './logic/party.ts'
 import { planCounts, shoppingList } from './logic/plan.ts'
 import { isAlcoholFree } from './logic/suggest.ts'
-import type { Lang, Party, Theme } from './types.ts'
+import type { Lang, Party } from './types.ts'
 import { Cocktails } from './ui/Cocktails.tsx'
 import { Context, headingFont, pictureUrl, themeProps, type Shared } from './ui/context.ts'
 import { copyText, Dialog } from './ui/Dialog.tsx'
 import { Glass } from './ui/Glass.tsx'
 import { PartyMenu } from './ui/PartyMenu.tsx'
 import { Numbers, ShoppingList, type PlanRow } from './ui/Planning.tsx'
-import { ThemeMaker } from './ui/ThemeMaker.tsx'
 
 const STORE = 'cocktail-party-planner'
 type Stored = { lang: Lang; party: Party; soldOut: string[] }
@@ -32,7 +31,7 @@ function readStore(): Stored {
 const isUsed = (p: Party) => p.picks.length > 0 || p.name !== '' || p.date !== '' || p.customTheme !== undefined
 
 type Note = 'badFile' | 'badLink' | 'themeLost' | 'noStorage' | { missing: string[] }
-type Open = null | { recipe: string } | 'maker' | 'restart' | { replace: Loaded }
+type Open = null | { recipe: string } | 'restart' | { replace: Loaded }
 
 export function App() {
   const [first] = useState(readStore)
@@ -155,7 +154,6 @@ export function App() {
                       <span className="chips" aria-hidden="true">{[x.colors.shelf, x.colors.picked, x.colors.button, x.colors.numbers].map((c, i) => <i key={i} style={{ background: c }} />)}</span>
                     </button>
                   ))}
-                  <button type="button" className="theme new" onClick={() => setOpen('maker')}><strong>+</strong><span>{t.themeMake}</span></button>
                 </div>
               </div>
             </section>
@@ -180,7 +178,6 @@ export function App() {
         </>}
 
         {typeof open === 'object' && open && 'recipe' in open && <RecipeDialog id={open.recipe} shared={shared} onClose={() => setOpen(null)} soldOut={menu ? soldOut.includes(open.recipe) : undefined} toggleSold={() => setSoldOut((s) => (s.includes(open.recipe) ? s.filter((x) => x !== open.recipe) : [...s, open.recipe]))} />}
-        {open === 'maker' && <ThemeMaker onClose={() => setOpen(null)} onUse={(custom: Theme) => { update({ customTheme: custom, theme: 'custom' }); setOpen(null); window.scrollTo(0, 0) }} />}
         {open === 'restart' && <Dialog title={t.restartTitle} onClose={() => setOpen(null)}><p>{t.restartText}</p><div className="actions"><button type="button" className="btn main" onClick={download}>{t.download}</button><button type="button" className="btn plain" onClick={() => { setParty(emptyParty()); setSoldOut([]); setLink(''); setNotes([]); setOpen(null); window.scrollTo(0, 0) }}>{t.restartYes}</button><button type="button" className="btn plain" onClick={() => setOpen(null)}>{t.cancel}</button></div></Dialog>}
         {typeof open === 'object' && open && 'replace' in open && <Dialog title={t.replaceTitle} onClose={() => setOpen(null)}><p>{t.replaceText(party.name)}</p><div className="actions"><button type="button" className="btn main" onClick={() => accept(open.replace)}>{t.replaceYes}</button><button type="button" className="btn plain" onClick={download}>{t.download}</button><button type="button" className="btn plain" onClick={() => setOpen(null)}>{t.cancel}</button></div></Dialog>}
       </div>
