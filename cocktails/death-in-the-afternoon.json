@@ -1,0 +1,20 @@
+{
+  "name": "Death in the Afternoon",
+  "glass": "flute",
+  "color": "#d7e4b2",
+  "ingredients": [
+    { "id": "absinthe", "amount": 45, "unit": "ml" },
+    { "id": "champagne", "amount": 135, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the absinthe into a chilled champagne flute.",
+      "Top up with champagne."
+    ],
+    "de": [
+      "Absinth in eine gekühlte Sektflöte gießen.",
+      "Mit Champagner auffüllen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/death-in-the-afternoon.json"
+}

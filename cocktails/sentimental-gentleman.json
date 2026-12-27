@@ -1,0 +1,22 @@
+{
+  "name": "Sentimental Gentleman",
+  "glass": "rocks",
+  "color": "#8f602e",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 60, "unit": "ml" },
+    { "id": "benedictine", "amount": 15, "unit": "ml" },
+    { "id": "walnut-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Scotch whisky, Bénédictine and walnut liqueur with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Scotch Whisky, Bénédictine und Walnusslikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2012/02/sentimental-gentleman.html"
+}

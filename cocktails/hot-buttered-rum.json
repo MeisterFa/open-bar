@@ -1,0 +1,26 @@
+{
+  "name": "Hot Buttered Rum",
+  "glass": "mug",
+  "color": "#c37f4b",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 52.5, "unit": "ml" },
+    { "id": "batter", "amount": 40, "unit": "g" },
+    { "id": "water", "amount": 140, "unit": "ml" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Make the butter mixture in advance. The original recipe explains how.",
+      "Put the butter mixture into a warmed mug and top up with hot water.",
+      "Stir in the dark rum.",
+      "Garnish with a cinnamon stick."
+    ],
+    "de": [
+      "Buttermischung vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Buttermischung in einen vorgewärmten Becher geben und mit heißem Wasser auffüllen.",
+      "Dunklen Rum einrühren.",
+      "Mit einer Zimtstange garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/chris-hannahs-hot-buttered-rum/"
+}

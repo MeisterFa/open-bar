@@ -1,0 +1,30 @@
+{
+  "name": "Rosemary Grapefruit with Sumac Rim",
+  "glass": "highball",
+  "color": "#f8bfa5",
+  "ingredients": [
+    { "id": "rosemary-syrup", "amount": 30, "unit": "ml" },
+    { "id": "sumac", "amount": 2, "unit": "g" },
+    { "id": "grapefruit-juice", "amount": 95, "unit": "ml" },
+    { "id": "tonic-water", "amount": 95, "unit": "ml" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the rosemary syrup, boil equal parts sugar and water with a few rosemary sprigs. Let it stand for 30 minutes, then strain.",
+      "Moisten the rim of the glass with lime and dip it in sumac.",
+      "Fill a tall glass with ice. Pour in the rosemary syrup and grapefruit juice.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a rosemary sprig."
+    ],
+    "de": [
+      "Für den Rosmarinsirup gleich viel Zucker und Wasser mit ein paar Rosmarinzweigen aufkochen, 30 Minuten ziehen lassen und abseihen.",
+      "Den Glasrand mit Limette befeuchten und in Sumach tauchen.",
+      "Ein hohes Glas mit Eis füllen. Rosmarinsirup und Grapefruitsaft dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://www.themediterraneandish.com/grapefruit-mocktail-with-a-sumac/"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Final Ward",
+  "glass": "coupe",
+  "color": "#d8c980",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 22.5, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "maraschino", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rye whiskey, green Chartreuse, maraschino liqueur and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Rye Whiskey, grüne Chartreuse, Maraschinolikör und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/final-ward-cocktail-recipe-last-word-riff/"
+}

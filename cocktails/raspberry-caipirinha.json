@@ -1,0 +1,23 @@
+{
+  "name": "Strawberry Caipirinha",
+  "glass": "rocks",
+  "color": "#ec7772",
+  "ingredients": [
+    { "id": "lime", "amount": 1, "unit": "piece" },
+    { "id": "strawberry", "amount": 3, "unit": "piece" },
+    { "id": "sugar", "amount": 12, "unit": "g" },
+    { "id": "cachaca", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lime pieces, strawberries and sugar in the glass.",
+      "Fill the glass with crushed ice, add the cachaça and stir."
+    ],
+    "de": [
+      "Limettenstücke, Erdbeeren und Zucker im Glas zerdrücken.",
+      "Das Glas mit Crushed Ice füllen, Cachaça dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/raspberry-caipirinha.json"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Pear Manhattan",
+  "glass": "coupe",
+  "color": "#c66139",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "pear-vodka", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 25, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "pear-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the rye whiskey, pear vodka and red vermouth with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a cocktail cherry and a pear slice."
+    ],
+    "de": [
+      "Rye Whiskey, Birnen-Wodka und roten Wermut mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Cocktailkirsche und einer Birnenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/pear-manhattan-cocktail.json"
+}

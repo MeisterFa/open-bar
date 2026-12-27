@@ -1,0 +1,29 @@
+{
+  "name": "Miami Vice Mocktail",
+  "glass": "wine",
+  "color": "#f6d196",
+  "ingredients": [
+    { "id": "milk", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "banana", "amount": 0.25, "unit": "piece" },
+    { "id": "cream-of-coconut", "amount": 7.5, "unit": "ml" },
+    { "id": "strawberry", "amount": 5, "unit": "piece" },
+    { "id": "water", "amount": 60, "unit": "ml" },
+    { "id": "sugar", "amount": 12, "unit": "g" },
+    { "id": "lime-juice", "amount": 5, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the milk, pineapple juice, banana and cream of coconut with a handful of ice until smooth. Pour into a chilled wine glass and rinse the blender.",
+      "Blend the strawberries, water, sugar and lime juice with a handful of ice until smooth. Frozen strawberries work best.",
+      "Slowly pour the red layer onto the white one."
+    ],
+    "de": [
+      "Milch, Ananassaft, Banane und Cream of Coconut mit einer Handvoll Eis fein mixen. In ein gekühltes Weinglas gießen und den Mixer ausspülen.",
+      "Erdbeeren, Wasser, Zucker und Limettensaft mit einer Handvoll Eis fein mixen. Am besten klappt es mit gefrorenen Erdbeeren.",
+      "Die rote Schicht langsam auf die weiße gießen."
+    ]
+  },
+  "source": "https://thefirstyearblog.com/miami-vice-mocktail/"
+}

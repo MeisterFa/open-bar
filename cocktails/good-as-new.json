@@ -1,0 +1,29 @@
+{
+  "name": "Good As New",
+  "glass": "highball",
+  "color": "#f5d4b1",
+  "ingredients": [
+    { "id": "grapefruit-juice", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 80, "unit": "ml" },
+    { "id": "candied-ginger", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the grapefruit juice, lemon juice, almond syrup and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a piece of candied ginger."
+    ],
+    "de": [
+      "Grapefruitsaft, Zitronensaft, Mandelsirup und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einem Stück kandiertem Ingwer garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/alcohol-free-drink-recipe-rhythm-blues/"
+}

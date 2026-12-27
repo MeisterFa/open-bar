@@ -1,0 +1,26 @@
+{
+  "name": "Lei Away",
+  "glass": "coupe",
+  "color": "#f4e6a1",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 10, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free gin, pineapple juice, lemon juice and almond syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a pineapple slice."
+    ],
+    "de": [
+      "Alkoholfreien Gin, Ananassaft, Zitronensaft und Mandelsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/lei-away"
+}

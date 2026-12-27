@@ -1,0 +1,26 @@
+{
+  "name": "Red Currant Soda",
+  "glass": "highball",
+  "color": "#dc958b",
+  "soft": true,
+  "ingredients": [
+    { "id": "red-currant", "amount": 40, "unit": "g" },
+    { "id": "maple-syrup", "amount": 25, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "soda-water", "amount": 200, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the red currants in the glass.",
+      "Fill the glass with crushed ice, add the maple syrup and lime juice and stir.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Johannisbeeren im Glas zerdrücken.",
+      "Das Glas mit Crushed Ice füllen, Ahornsirup und Limettensaft dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/chloelai/healthy-red-currant-soda"
+}

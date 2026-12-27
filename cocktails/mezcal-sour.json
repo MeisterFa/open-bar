@@ -1,0 +1,27 @@
+{
+  "name": "Mezcal Sour",
+  "glass": "rocks",
+  "color": "#f1f0d8",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 15, "unit": "ml" },
+    { "id": "egg-white", "amount": 1, "unit": "piece" },
+    { "id": "angostura-cocoa-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, sugar syrup, lime juice, ginger syrup and egg white hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a chilled tumbler.",
+      "Drip the cocoa bitters on top."
+    ],
+    "de": [
+      "Mezcal, Zuckersirup, Limettensaft, Ingwersirup und Eiweiß ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Kakao-Bitters obenauf tropfen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/elements-chocolate-bitters/"
+}

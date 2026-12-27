@@ -1,0 +1,26 @@
+{
+  "name": "English Garden",
+  "glass": "highball",
+  "color": "#e6d692",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "st-germain", "amount": 30, "unit": "ml" },
+    { "id": "apple-juice", "amount": 50, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, elderflower liqueur, apple juice and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a cucumber slice."
+    ],
+    "de": [
+      "Gin, Holunderblütenlikör, Apfelsaft und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/english-garden-cocktail-recipe/"
+}

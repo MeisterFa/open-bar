@@ -1,0 +1,27 @@
+{
+  "name": "Cucumber Gimlet",
+  "glass": "rocks",
+  "color": "#e5eac1",
+  "ingredients": [
+    { "id": "soda-water", "amount": 45, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 5, "unit": "piece" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the lime juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with 5 cucumber slices."
+    ],
+    "de": [
+      "Limettensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit 5 Gurkenscheiben garnieren."
+    ]
+  },
+  "source": "http://www.ocean-prime.com/"
+}

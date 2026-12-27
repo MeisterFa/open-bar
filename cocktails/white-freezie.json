@@ -1,0 +1,22 @@
+{
+  "name": "White Freezie",
+  "glass": "highball",
+  "color": "#d64a5c",
+  "ingredients": [
+    { "id": "creme-de-banane", "amount": 30, "unit": "ml" },
+    { "id": "raspberry-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the banana liqueur and raspberry liqueur.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Bananenlikör und Himbeerlikör dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/white-freezie.json"
+}

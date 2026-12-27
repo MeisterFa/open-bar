@@ -1,0 +1,28 @@
+{
+  "name": "Virgin Peach Mojito",
+  "glass": "highball",
+  "color": "#e8e8c7",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 6, "unit": "piece" },
+    { "id": "peach-slice", "amount": 4, "unit": "piece" },
+    { "id": "lime-juice", "amount": 25, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 25, "unit": "ml" },
+    { "id": "soda-water", "amount": 100, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the peach slices in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with ice, add the lime juice and sugar syrup and stir.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a peach slice."
+    ],
+    "de": [
+      "Pfirsichspalten im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen, Limettensaft und Zuckersirup dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Pfirsichspalte garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/fuelwithrae/peach-mojito-batch-mocktail"
+}

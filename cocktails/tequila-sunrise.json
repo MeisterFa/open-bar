@@ -1,0 +1,27 @@
+{
+  "name": "Tequila Sunrise",
+  "glass": "highball",
+  "color": "#f7853d",
+  "classic": true,
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "orange-juice", "amount": 90, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the white tequila and orange juice and stir.",
+      "Slowly pour in the grenadine so that it sinks to the bottom.",
+      "Garnish with an orange twist and an orange slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Weißen Tequila und Orangensaft dazugeben und umrühren.",
+      "Grenadine langsam eingießen, sodass sie auf den Boden sinkt.",
+      "Mit einer Orangenzeste und einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/tequila-sunrise/"
+}

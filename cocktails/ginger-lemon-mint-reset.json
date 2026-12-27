@@ -1,0 +1,26 @@
+{
+  "name": "Ginger Lemon Mint Reset",
+  "glass": "highball",
+  "color": "#e9c995",
+  "ingredients": [
+    { "id": "lemon-slice", "amount": 2, "unit": "piece" },
+    { "id": "ginger-slice", "amount": 2, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 10, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "kombucha", "amount": 240, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lemon slices and ginger slices in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with ice, add the lemon juice and stir.",
+      "Top up with kombucha and stir gently."
+    ],
+    "de": [
+      "Zitronenscheiben und Ingwerscheiben im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen, Zitronensaft dazugeben und umrühren.",
+      "Mit Kombucha auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

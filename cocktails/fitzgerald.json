@@ -1,0 +1,26 @@
+{
+  "name": "Fitzgerald",
+  "glass": "rocks",
+  "color": "#eae2bd",
+  "ingredients": [
+    { "id": "gin", "amount": 50, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 3, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, lemon juice, sugar syrup and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Gin, Zitronensaft, Zuckersirup und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/fitzgerald/data.json"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Monk’s Respite",
+  "glass": "rocks",
+  "color": "#eeeac9",
+  "ingredients": [
+    { "id": "coconut-water", "amount": 90, "unit": "ml" },
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "yellow-chartreuse", "amount": 7.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 30, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 1, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 330, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the coconut water, gin, lemon juice, honey syrup, yellow Chartreuse and orange bitters with a handful of ice until smooth.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with mint and an edible flower."
+    ],
+    "de": [
+      "Kokoswasser, Gin, Zitronensaft, Honigsirup, gelbe Chartreuse und Orangen-Bitters mit einer Handvoll Eis fein mixen.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit Minze und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/monks-respite-from-smugglers-cove/"
+}

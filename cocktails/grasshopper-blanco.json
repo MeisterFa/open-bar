@@ -1,0 +1,26 @@
+{
+  "name": "Grasshopper Blanco",
+  "glass": "coupe",
+  "color": "#94d5a8",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 22.5, "unit": "ml" },
+    { "id": "creme-de-cacao-white", "amount": 22.5, "unit": "ml" },
+    { "id": "creme-de-menthe", "amount": 22.5, "unit": "ml" },
+    { "id": "cream", "amount": 22.5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, white crème de cacao, crème de menthe, cream and mint leaves with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a mint leaf."
+    ],
+    "de": [
+      "Weißen Tequila, weiße Crème de Cacao, Pfefferminzlikör, Sahne und Minzblätter mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einem Minzblatt garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/tequila-grasshopper-cocktail/"
+}

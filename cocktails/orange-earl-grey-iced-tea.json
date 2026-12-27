@@ -1,0 +1,24 @@
+{
+  "name": "Orange Earl Grey Iced Tea",
+  "glass": "highball",
+  "color": "#c87f3a",
+  "soft": true,
+  "ingredients": [
+    { "id": "tea", "amount": 190, "unit": "ml" },
+    { "id": "orange-juice", "amount": 20, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 10, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the cold Earl Grey tea, orange juice and sugar syrup and stir.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Kalten Earl-Grey-Tee, Orangensaft und Zuckersirup dazugeben und umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/orange-earl-grey-iced-tea.json"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "El Diablo",
+  "glass": "highball",
+  "color": "#c2926a",
+  "ingredients": [
+    { "id": "tequila", "amount": 37.5, "unit": "ml" },
+    { "id": "creme-de-cassis", "amount": 12.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 12.5, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 100, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the tequila, crème de cassis and lime juice.",
+      "Top up with ginger beer and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Tequila, Crème de Cassis und Limettensaft dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/el-diablo.json"
+}

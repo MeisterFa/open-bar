@@ -1,0 +1,26 @@
+{
+  "name": "Haymaker",
+  "glass": "rocks",
+  "color": "#755139",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 22.5, "unit": "ml" },
+    { "id": "espresso", "amount": 22.5, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 30, "unit": "ml" },
+    { "id": "cream", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rye whiskey, espresso, coffee liqueur and almond syrup with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with whipped cream."
+    ],
+    "de": [
+      "Rye Whiskey, Espresso, Kaffeelikör und Mandelsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit geschlagener Sahne garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/haymaker-espresso-cocktail/"
+}

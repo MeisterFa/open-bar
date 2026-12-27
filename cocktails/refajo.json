@@ -1,0 +1,24 @@
+{
+  "name": "Refajo",
+  "glass": "highball",
+  "color": "#5e3515",
+  "ingredients": [
+    { "id": "beer", "amount": 240, "unit": "ml" },
+    { "id": "cola", "amount": 240, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the beer.",
+      "Top up with cola and stir gently.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Bier dazugeben.",
+      "Mit Cola auffüllen und kurz umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/refajo/"
+}

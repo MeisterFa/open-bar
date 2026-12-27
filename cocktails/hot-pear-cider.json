@@ -1,0 +1,25 @@
+{
+  "name": "Hot Pear Cider",
+  "glass": "mug",
+  "color": "#e7ba56",
+  "soft": true,
+  "ingredients": [
+    { "id": "apple-juice", "amount": 220, "unit": "ml" },
+    { "id": "pear-slice", "amount": 6, "unit": "piece" },
+    { "id": "cranberries", "amount": 10, "unit": "g" },
+    { "id": "brown-sugar", "amount": 12, "unit": "g" },
+    { "id": "clove", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 0.5, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Gently heat the apple juice, pear slices, cranberries, brown sugar, cloves and cinnamon sticks in a pot. Don't let it boil.",
+      "Leave it for 10 minutes, then strain into a mug."
+    ],
+    "de": [
+      "Apfelsaft, Birnenscheiben, Cranberrys, braunen Zucker, Gewürznelken und Zimtstangen in einem Topf langsam erhitzen. Nicht kochen lassen.",
+      "10 Minuten ziehen lassen, dann in einen Becher abseihen."
+    ]
+  },
+  "source": "https://thevgnway.com/non-alcoholic-pear-cider-recipe/"
+}

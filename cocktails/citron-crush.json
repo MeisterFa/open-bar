@@ -1,0 +1,26 @@
+{
+  "name": "Citron Crush",
+  "glass": "rocks",
+  "color": "#e85d5b",
+  "ingredients": [
+    { "id": "alcohol-free-aperitif", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 45, "unit": "ml" },
+    { "id": "raspberry-syrup", "amount": 30, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 2, "unit": "piece" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free bitter aperitif, lemon juice and raspberry syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with mint and an orange slice."
+    ],
+    "de": [
+      "Alkoholfreien Bitter-Aperitif, Zitronensaft und Himbeersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit Minze und einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://elitetraveler.com/finest-dining/non-alcoholic-cocktail-recipes"
+}

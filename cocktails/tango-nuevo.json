@@ -1,0 +1,25 @@
+{
+  "name": "Tango Nuevo",
+  "glass": "rocks",
+  "color": "#9e5a2d",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 45, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the dark rum, honey syrup and coffee liqueur with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled tumbler.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Dunklen Rum, Honigsirup und Kaffeelikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://tuxedono2.com/tango-nuevo-cocktail-recipe"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Wah-Wah",
+  "glass": "coupe",
+  "color": "#fb9860",
+  "ingredients": [
+    { "id": "pisco", "amount": 45, "unit": "ml" },
+    { "id": "st-germain", "amount": 30, "unit": "ml" },
+    { "id": "aperol", "amount": 22.5, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pisco, elderflower liqueur, Aperol, grapefruit juice and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Pisco, Holunderblütenlikör, Aperol, Grapefruitsaft und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/wah-wah/data.json"
+}

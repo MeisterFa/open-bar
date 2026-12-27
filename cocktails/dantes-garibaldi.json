@@ -1,0 +1,22 @@
+{
+  "name": "Dante’s Garibaldi",
+  "glass": "highball",
+  "color": "#ff7e3d",
+  "ingredients": [
+    { "id": "campari", "amount": 45, "unit": "ml" },
+    { "id": "orange-juice", "amount": 120, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the Campari and orange juice and stir.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Campari und Orangensaft dazugeben und umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/dantes-garibaldi/"
+}

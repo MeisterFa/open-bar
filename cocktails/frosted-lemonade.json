@@ -1,0 +1,23 @@
+{
+  "name": "Frosted Lemonade",
+  "glass": "highball",
+  "color": "#f9f0cd",
+  "soft": true,
+  "ingredients": [
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar", "amount": 25, "unit": "g" },
+    { "id": "water", "amount": 100, "unit": "ml" },
+    { "id": "ice-cream", "amount": 200, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the lemon juice, sugar, water and vanilla ice cream until smooth.",
+      "Pour into a chilled tall glass."
+    ],
+    "de": [
+      "Zitronensaft, Zucker, Wasser und Vanilleeis fein mixen.",
+      "In ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/frosted-lemonade.json"
+}

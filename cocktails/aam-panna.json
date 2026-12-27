@@ -1,0 +1,28 @@
+{
+  "name": "Aam Panna",
+  "glass": "highball",
+  "color": "#e0e6bd",
+  "ingredients": [
+    { "id": "green-mango", "amount": 60, "unit": "g" },
+    { "id": "sugar", "amount": 25, "unit": "g" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "cumin-powder", "amount": 0.6, "unit": "g" },
+    { "id": "black-salt", "amount": 0.8, "unit": "g" },
+    { "id": "pepper", "amount": 0.2, "unit": "g" },
+    { "id": "water", "amount": 160, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, peel the green mango, cut it up and cook it in a little of the water for about 10 minutes until soft. Let it cool.",
+      "Blend the mango with the sugar, mint, cumin, black salt, pepper and the rest of the water until smooth. Chill.",
+      "Pour into a tall glass filled with ice."
+    ],
+    "de": [
+      "Vorher die grüne Mango schälen, klein schneiden und in etwas vom Wasser etwa 10 Minuten weich kochen. Abkühlen lassen.",
+      "Mango mit Zucker, Minze, Kreuzkümmel, Kala Namak, Pfeffer und dem restlichen Wasser fein mixen. Kalt stellen.",
+      "In ein hohes Glas mit Eis gießen."
+    ]
+  },
+  "source": "https://www.cookwithmanali.com/aam-panna/"
+}

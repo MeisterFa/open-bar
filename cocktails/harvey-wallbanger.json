@@ -1,0 +1,25 @@
+{
+  "name": "Harvey Wallbanger",
+  "glass": "highball",
+  "color": "#fead3e",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "orange-juice", "amount": 90, "unit": "ml" },
+    { "id": "galliano", "amount": 15, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka and orange juice and stir.",
+      "Slowly pour the Galliano over the back of a spoon so that it floats on top.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka und Orangensaft dazugeben und umrühren.",
+      "Galliano langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://en.wikipedia.org/wiki/Harvey_Wallbanger"
+}

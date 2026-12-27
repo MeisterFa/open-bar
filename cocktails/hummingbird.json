@@ -1,0 +1,24 @@
+{
+  "name": "Hummingbird",
+  "glass": "coupe",
+  "color": "#e2d5ac",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "umeshu", "amount": 45, "unit": "ml" },
+    { "id": "plum-brandy", "amount": 15, "unit": "ml" },
+    { "id": "genepy", "amount": 7.5, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 1, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, umeshu, plum brandy, génépy and demerara syrup with ice for about 30 seconds, until very cold.",
+      "Strain into a coupe glass filled with ice."
+    ],
+    "de": [
+      "Gin, Umeshu, Pflaumenbrand, Génépy und Rohrzuckersirup mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine Cocktailschale mit Eis abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/hummingbird/"
+}

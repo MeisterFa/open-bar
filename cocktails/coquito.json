@@ -1,0 +1,27 @@
+{
+  "name": "Coquito",
+  "glass": "rocks",
+  "color": "#f2e2ca",
+  "ingredients": [
+    { "id": "spiced-rum", "amount": 45, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 55, "unit": "ml" },
+    { "id": "coconut-milk", "amount": 50, "unit": "ml" },
+    { "id": "condensed-milk", "amount": 40, "unit": "ml" },
+    { "id": "cinnamon-powder", "amount": 0.4, "unit": "g" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the spiced rum, cream of coconut, coconut milk, sweetened condensed milk, ground cinnamon and ground nutmeg until smooth.",
+      "Pour into a chilled tumbler.",
+      "Garnish with a cinnamon stick."
+    ],
+    "de": [
+      "Spiced Rum, Cream of Coconut, Kokosmilch, gezuckerte Kondensmilch, gemahlenen Zimt und gemahlene Muskatnuss fein mixen.",
+      "In einen gekühlten Tumbler gießen.",
+      "Mit einer Zimtstange garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/coquito.json"
+}

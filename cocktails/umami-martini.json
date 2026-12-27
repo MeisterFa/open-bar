@@ -1,0 +1,25 @@
+{
+  "name": "Umami Martini",
+  "glass": "martini",
+  "color": "#e5e5db",
+  "ingredients": [
+    { "id": "gin", "amount": 57, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 19, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 1, "unit": "ml" },
+    { "id": "water", "amount": 13.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Mix everything except the garnish in a bottle for all your drinks at once. The amounts are for one drink.",
+      "Put the bottle in the freezer for a few hours. Its strength keeps it liquid.",
+      "Pour into a chilled martini glass and garnish with a lemon twist."
+    ],
+    "de": [
+      "Alles außer der Garnitur gleich für alle Drinks in einer Flasche mischen. Die Mengen gelten für einen Drink.",
+      "Die Flasche einige Stunden ins Gefrierfach legen. Durch den Alkohol bleibt der Drink flüssig.",
+      "In ein gekühltes Martiniglas gießen und mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://app.stevethebartender.com.au/recipe/umami-martini"
+}

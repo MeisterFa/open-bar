@@ -1,0 +1,23 @@
+{
+  "name": "Winterized Negroni",
+  "glass": "coupe",
+  "color": "#ec503e",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 22.5, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "islay-scotch-whiskey", "amount": 2.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, Campari, red vermouth and Islay Scotch whisky with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Gin, Campari, roten Wermut und Islay Scotch Whisky mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/winterized-negroni/"
+}

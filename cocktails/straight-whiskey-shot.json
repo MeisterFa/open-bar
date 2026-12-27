@@ -1,0 +1,17 @@
+{
+  "name": "Whiskey Shot",
+  "glass": "shot",
+  "color": "#d3944e",
+  "ingredients": [
+    { "id": "whiskey", "amount": 45, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the whiskey into a shot glass."
+    ],
+    "de": [
+      "Whiskey in ein Shotglas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/straight-whiskey-shot.json"
+}

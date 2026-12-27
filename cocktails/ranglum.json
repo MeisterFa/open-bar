@@ -1,0 +1,26 @@
+{
+  "name": "Ranglum",
+  "glass": "rocks",
+  "color": "#be7438",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 45, "unit": "ml" },
+    { "id": "overproof-rum", "amount": 7.5, "unit": "ml" },
+    { "id": "falernum", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the dark rum, overproof rum, falernum and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Dunklen Rum, Overproof-Rum, Falernum und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/ranglum/"
+}

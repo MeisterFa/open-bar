@@ -1,0 +1,22 @@
+{
+  "name": "Washington Apple",
+  "glass": "rocks",
+  "color": "#bd5b40",
+  "ingredients": [
+    { "id": "whiskey", "amount": 30, "unit": "ml" },
+    { "id": "sour-apple-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the whiskey, sour apple liqueur and cranberry juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Whiskey, sauren Apfellikör und Cranberrysaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/washington-apple.json"
+}

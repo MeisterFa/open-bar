@@ -1,0 +1,21 @@
+{
+  "name": "Zanzibar Ricard",
+  "glass": "highball",
+  "color": "#f4bc59",
+  "ingredients": [
+    { "id": "pastis", "amount": 20, "unit": "ml" },
+    { "id": "coconut-rum", "amount": 10, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 120, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the pastis, coconut rum, pineapple juice and grenadine and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Pastis, Kokoslikör mit Rum, Ananassaft und Grenadine dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/zanzibar-ricard.json"
+}

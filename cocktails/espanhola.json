@@ -1,0 +1,22 @@
+{
+  "name": "Espanhola",
+  "glass": "wine",
+  "color": "#98323a",
+  "ingredients": [
+    { "id": "red-wine", "amount": 170, "unit": "ml" },
+    { "id": "pineapple", "amount": 120, "unit": "g" },
+    { "id": "condensed-milk", "amount": 50, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the red wine, pineapple and sweetened condensed milk with a handful of ice until smooth.",
+      "Pour into a chilled wine glass."
+    ],
+    "de": [
+      "Rotwein, Ananas und gezuckerte Kondensmilch mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes Weinglas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/espanhola.json"
+}

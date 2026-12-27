@@ -1,0 +1,24 @@
+{
+  "name": "Bellini",
+  "glass": "flute",
+  "color": "#fadbb9",
+  "classic": true,
+  "ingredients": [
+    { "id": "prosecco", "amount": 100, "unit": "ml" },
+    { "id": "white-peach-puree", "amount": 50, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the white peach purée with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled champagne flute.",
+      "Top up with prosecco."
+    ],
+    "de": [
+      "Püree aus weißem Pfirsich mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Sektflöte abseihen.",
+      "Mit Prosecco auffüllen."
+    ]
+  },
+  "source": "https://iba-world.com/bellini/"
+}

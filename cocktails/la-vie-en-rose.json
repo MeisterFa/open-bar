@@ -1,0 +1,25 @@
+{
+  "name": "La Vie en Rose",
+  "glass": "wine",
+  "color": "#cc3b4c",
+  "ingredients": [
+    { "id": "cointreau", "amount": 30, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "champagne", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Cointreau, cranberry juice and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled wine glass.",
+      "Top up with champagne and stir gently."
+    ],
+    "de": [
+      "Cointreau, Cranberrysaft und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Weinglas abseihen.",
+      "Mit Champagner auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/la-vie-en-rose.json"
+}

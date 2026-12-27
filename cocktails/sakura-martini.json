@@ -1,0 +1,22 @@
+{
+  "name": "Sakura Martini",
+  "glass": "coupe",
+  "color": "#ecebde",
+  "ingredients": [
+    { "id": "sake", "amount": 75, "unit": "ml" },
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "maraschino", "amount": 1.3, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the sake, gin and maraschino liqueur with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Sake, Gin und Maraschinolikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/sakura-martini/"
+}

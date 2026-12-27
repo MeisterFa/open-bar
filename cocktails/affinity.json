@@ -1,0 +1,27 @@
+{
+  "name": "Affinity",
+  "glass": "martini",
+  "color": "#ca693c",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Scotch whisky, red vermouth, dry vermouth and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a lemon twist and a cocktail cherry."
+    ],
+    "de": [
+      "Scotch Whisky, roten Wermut, trockenen Wermut und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Zitronenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/affinity-cocktail/"
+}

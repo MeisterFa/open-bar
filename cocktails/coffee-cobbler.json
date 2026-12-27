@@ -1,0 +1,26 @@
+{
+  "name": "Coffee Cobbler",
+  "glass": "highball",
+  "color": "#a16336",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 30, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "orange-curacao", "amount": 7.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with crushed ice. Pour in the dark rum, coffee liqueur, orange curaçao, sugar syrup and lemon juice and stir.",
+      "Garnish with an orange slice and mint."
+    ],
+    "de": [
+      "Ein hohes Glas mit Crushed Ice füllen. Dunklen Rum, Kaffeelikör, Orange Curaçao, Zuckersirup und Zitronensaft dazugeben und umrühren.",
+      "Mit einer Orangenscheibe und Minze garnieren."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/15j9ggj/ranking_youtuber_cocktails_steve_the_bartender"
+}

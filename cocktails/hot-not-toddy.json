@@ -1,0 +1,28 @@
+{
+  "name": "Hot Not Toddy",
+  "glass": "mug",
+  "color": "#c47c3b",
+  "soft": true,
+  "ingredients": [
+    { "id": "tea", "amount": 210, "unit": "ml" },
+    { "id": "honey", "amount": 21, "unit": "g" },
+    { "id": "lemon-juice", "amount": 5, "unit": "ml" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" },
+    { "id": "clove", "amount": 10, "unit": "piece" },
+    { "id": "nutmeg", "amount": 1, "unit": "g" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Put the honey, lemon juice, cinnamon stick, cloves and nutmeg in a warm mug.",
+      "Pour in freshly brewed hot black tea and stir.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Honig, Zitronensaft, Zimtstange, Gewürznelken und Muskat in einen warmen Becher geben.",
+      "Frisch aufgebrühten heißen Schwarztee dazugießen und umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.thespruceeats.com/delicious-mocktail-recipes-4169329"
+}

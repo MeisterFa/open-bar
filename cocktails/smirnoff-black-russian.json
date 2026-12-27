@@ -1,0 +1,19 @@
+{
+  "name": "Irish Cream Russian",
+  "glass": "rocks",
+  "color": "#e1ccb0",
+  "ingredients": [
+    { "id": "vodka", "amount": 50, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 25, "unit": "ml" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the vodka and Irish cream and stir."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Wodka und Irish Cream dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/smirnoff-black-russian.json"
+}

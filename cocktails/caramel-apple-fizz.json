@@ -1,0 +1,29 @@
+{
+  "name": "Caramel Apple Fizz",
+  "glass": "highball",
+  "color": "#e7cd93",
+  "ingredients": [
+    { "id": "apple-juice", "amount": 90, "unit": "ml" },
+    { "id": "caramel-syrup", "amount": 20, "unit": "ml" },
+    { "id": "lime-juice", "amount": 5, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "cream", "amount": 30, "unit": "ml" },
+    { "id": "milk", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Froth the cream and milk with a dash of the caramel syrup until thick and foamy.",
+      "Fill a tall glass with ice. Pour in the apple juice, the rest of the caramel syrup and the lime juice.",
+      "Top up with soda water and stir gently.",
+      "Spoon the caramel foam on top."
+    ],
+    "de": [
+      "Sahne und Milch mit einem Spritzer vom Karamellsirup dick und schaumig aufschlagen.",
+      "Ein hohes Glas mit Eis füllen. Apfelsaft, den restlichen Karamellsirup und Limettensaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Den Karamellschaum obenauf geben."
+    ]
+  },
+  "source": "https://thefeedfeed.com/mocktailswithlilly/caramel-apple-fizz"
+}

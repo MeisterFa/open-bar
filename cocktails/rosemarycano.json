@@ -1,0 +1,26 @@
+{
+  "name": "Rosemarycano",
+  "glass": "highball",
+  "color": "#ed523f",
+  "ingredients": [
+    { "id": "campari", "amount": 40, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 40, "unit": "ml" },
+    { "id": "tonic-water", "amount": 100, "unit": "ml" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the Campari and red vermouth.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a rosemary sprig and a lemon slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Campari und roten Wermut dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einem Rosmarinzweig und einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/rosemarycano.json"
+}

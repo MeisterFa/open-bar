@@ -1,0 +1,25 @@
+{
+  "name": "The Ole Bull",
+  "glass": "martini",
+  "color": "#d7a870",
+  "ingredients": [
+    { "id": "aquavit", "amount": 45, "unit": "ml" },
+    { "id": "dark-rum", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "creme-de-cacao-white", "amount": 7.5, "unit": "ml" },
+    { "id": "maple-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the aquavit, dark rum, lemon juice, cinnamon syrup, white crème de cacao and maple syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Aquavit, dunklen Rum, Zitronensaft, Zimtsirup, weiße Crème de Cacao und Ahornsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/16z9ttn/the_ole_bull_credit_to_death_co/"
+}

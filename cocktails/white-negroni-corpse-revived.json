@@ -1,0 +1,23 @@
+{
+  "name": "White Negroni (Corpse revived)",
+  "glass": "rocks",
+  "color": "#eee6ae",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "aveze", "amount": 30, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 30, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the gin, Avèze and white vermouth and stir.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Gin, Avèze und weißen Wermut dazugeben und umrühren.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://www.corpserevived.com/post/the-ultimate-guide-to-the-white-negroni"
+}

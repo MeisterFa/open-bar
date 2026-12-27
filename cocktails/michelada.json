@@ -1,0 +1,30 @@
+{
+  "name": "Michelada",
+  "glass": "highball",
+  "color": "#ecb743",
+  "ingredients": [
+    { "id": "beer", "amount": 500, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "tabasco", "amount": 1, "unit": "ml" },
+    { "id": "soy-sauce", "amount": 1, "unit": "ml" },
+    { "id": "worcestershire-sauce", "amount": 1, "unit": "ml" },
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Fill a tall glass with ice. Pour in the lime juice, Tabasco, soy sauce and Worcestershire sauce.",
+      "Top up with beer and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Ein hohes Glas mit Eis füllen. Limettensaft, Tabasco, Sojasauce und Worcestersauce dazugeben.",
+      "Mit Bier auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.thespruceeats.com/michelada-mexican-beer-cocktail-2342595"
+}

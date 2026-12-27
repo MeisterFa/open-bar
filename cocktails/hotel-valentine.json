@@ -1,0 +1,28 @@
+{
+  "name": "Hotel Valentine",
+  "glass": "highball",
+  "color": "#df6b3a",
+  "ingredients": [
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "pasubio", "amount": 30, "unit": "ml" },
+    { "id": "aperitivo-cappelletti", "amount": 7.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 10, "unit": "ml" },
+    { "id": "beer", "amount": 180, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the Campari, Amaro Pasubio and Aperitivo Cappelletti.",
+      "Top up with soda water and beer and stir gently.",
+      "Garnish with an orange twist and an orange slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Campari, Amaro Pasubio und Aperitivo Cappelletti dazugeben.",
+      "Mit Sodawasser und Bier auffüllen und kurz umrühren.",
+      "Mit einer Orangenzeste und einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/hotel-valentine-negroni-sbagliato-riff/"
+}

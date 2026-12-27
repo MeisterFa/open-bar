@@ -1,0 +1,26 @@
+{
+  "name": "Crimson Affair",
+  "glass": "rocks",
+  "color": "#f87a6b",
+  "ingredients": [
+    { "id": "guava-juice", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 22.5, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "fish-sauce-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the fish sauce syrup in advance. The original recipe explains how.",
+      "Shake the guava juice, Campari, dry vermouth, lime juice and fish sauce syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Fischsaucensirup vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Guavensaft, Campari, trockenen Wermut, Limettensaft und Fischsaucensirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/crimson-affair/"
+}

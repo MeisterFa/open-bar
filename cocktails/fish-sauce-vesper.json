@@ -1,0 +1,27 @@
+{
+  "name": "Fish Sauce Vesper",
+  "glass": "coupe",
+  "color": "#e1d9c8",
+  "ingredients": [
+    { "id": "vodka", "amount": 37.5, "unit": "ml" },
+    { "id": "gin", "amount": 22.5, "unit": "ml" },
+    { "id": "cocchi-aperitivo-americano", "amount": 15, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 7.5, "unit": "ml" },
+    { "id": "fish-sauce", "amount": 5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, gin, Cocchi Americano, white vermouth and fish sauce with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Wodka, Gin, Cocchi Americano, weißen Wermut und Fischsauce mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/fish-sauce-vesper/"
+}

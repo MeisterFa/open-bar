@@ -1,0 +1,25 @@
+{
+  "name": "Taste The Rainbow",
+  "glass": "highball",
+  "color": "#ac5c73",
+  "ingredients": [
+    { "id": "grenadine-syrup", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "peach-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "blue-curacao", "amount": 15, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Slowly pour the grenadine, pineapple juice, peach liqueur, vodka and blue curaçao into a tall glass one after the other, over the back of a spoon, so that layers form.",
+      "Garnish with an orange slice and a cocktail cherry."
+    ],
+    "de": [
+      "Grenadine, Ananassaft, Pfirsichlikör, Wodka und Blue Curaçao nacheinander langsam über einen Löffelrücken in ein hohes Glas gießen, sodass Schichten entstehen.",
+      "Mit einer Orangenscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/taste-the-rainbow.json"
+}

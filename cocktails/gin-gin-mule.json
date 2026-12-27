@@ -1,0 +1,30 @@
+{
+  "name": "Gin-Gin Mule",
+  "glass": "highball",
+  "color": "#e3d6a3",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 17, "unit": "piece" },
+    { "id": "ginger-beer", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the mint leaves in the shaker.",
+      "Add the gin, lime juice and sugar syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Minzblätter im Shaker leicht andrücken.",
+      "Gin, Limettensaft und Zuckersirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/gin-gin-mule/"
+}

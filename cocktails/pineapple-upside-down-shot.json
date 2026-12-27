@@ -1,0 +1,24 @@
+{
+  "name": "Pineapple Upside Down Shot",
+  "glass": "shot",
+  "color": "#f4b46c",
+  "ingredients": [
+    { "id": "vanilla-vodka", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vanilla vodka and pineapple juice with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass.",
+      "Slowly pour in the grenadine so that it sinks to the bottom."
+    ],
+    "de": [
+      "Vanille-Wodka und Ananassaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen.",
+      "Grenadine langsam eingießen, sodass sie auf den Boden sinkt."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/pineapple-upside-down-shot.json"
+}

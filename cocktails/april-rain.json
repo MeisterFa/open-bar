@@ -1,0 +1,25 @@
+{
+  "name": "April Rain Cocktail",
+  "glass": "martini",
+  "color": "#e8eac8",
+  "ingredients": [
+    { "id": "vodka", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, lime juice and dry vermouth with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a lime twist."
+    ],
+    "de": [
+      "Wodka, Limettensaft und trockenen Wermut mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Limettenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/april-rain.json"
+}

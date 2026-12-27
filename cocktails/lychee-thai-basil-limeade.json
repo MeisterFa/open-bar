@@ -1,0 +1,26 @@
+{
+  "name": "Lychee Basil Ginger Limeade",
+  "glass": "highball",
+  "color": "#efedd8",
+  "soft": true,
+  "ingredients": [
+    { "id": "ginger-slice", "amount": 1, "unit": "piece" },
+    { "id": "basil-leaf", "amount": 2, "unit": "piece" },
+    { "id": "lychee-juice", "amount": 80, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 10, "unit": "ml" },
+    { "id": "water", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the ginger slices in the glass. Add the basil leaves and press gently.",
+      "Fill the glass with ice, add the lychee juice, lime juice, sugar syrup and water and stir."
+    ],
+    "de": [
+      "Ingwerscheiben im Glas zerdrücken. Basilikumblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen, Litschisaft, Limettensaft, Zuckersirup und Wasser dazugeben und umrühren."
+    ]
+  },
+  "source": "http://www.abitwholesomely.com/2016/07/lycheethai-basil-ginger-limeade.html"
+}

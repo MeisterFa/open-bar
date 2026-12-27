@@ -1,0 +1,32 @@
+{
+  "name": "Mezcal Mule",
+  "glass": "rocks",
+  "color": "#ebc76e",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 4, "unit": "piece" },
+    { "id": "candied-ginger", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cucumber slices in the shaker.",
+      "Add the mezcal, lime juice, passion fruit syrup and agave syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with a piece of candied ginger and a cucumber slice."
+    ],
+    "de": [
+      "Gurkenscheiben im Shaker zerdrücken.",
+      "Mezcal, Limettensaft, Maracujasirup und Agavendicksaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit einem Stück kandiertem Ingwer und einer Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/mezcal-mule/"
+}

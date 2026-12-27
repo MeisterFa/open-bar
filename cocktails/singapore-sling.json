@@ -1,0 +1,32 @@
+{
+  "name": "Singapore Sling",
+  "glass": "highball",
+  "color": "#d07646",
+  "classic": true,
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "cherry-heering", "amount": 15, "unit": "ml" },
+    { "id": "cointreau", "amount": 7.5, "unit": "ml" },
+    { "id": "benedictine", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 10, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 120, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, Cherry Heering, Cointreau, Bénédictine, lime juice, grenadine, Angostura bitters and pineapple juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a cocktail cherry and a pineapple slice."
+    ],
+    "de": [
+      "Gin, Cherry Heering, Cointreau, Bénédictine, Limettensaft, Grenadine, Angostura Bitters und Ananassaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Cocktailkirsche und einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/singapore-sling/"
+}

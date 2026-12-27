@@ -1,0 +1,26 @@
+{
+  "name": "Scorpion Reef",
+  "glass": "coupe",
+  "color": "#e8ca88",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "angostura-cocoa-bitters", "amount": 2, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, Jamaican rum, pineapple juice, lemon juice, almond syrup, cocoa bitters and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Mezcal, Jamaika-Rum, Ananassaft, Zitronensaft, Mandelsirup, Kakao-Bitters und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/scorpion-reef-rum-cocktail/"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Division Bell",
+  "glass": "coupe",
+  "color": "#f2a462",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "aperol", "amount": 22.5, "unit": "ml" },
+    { "id": "maraschino", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, Aperol, maraschino liqueur and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Mezcal, Aperol, Maraschinolikör und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/division-bell/"
+}

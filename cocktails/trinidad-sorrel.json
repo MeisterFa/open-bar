@@ -1,0 +1,25 @@
+{
+  "name": "Trinidad Sorrel",
+  "glass": "rocks",
+  "color": "#b82046",
+  "soft": true,
+  "ingredients": [
+    { "id": "hibiscus-tea", "amount": 170, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the hibiscus tea strong in advance and let it go cold.",
+      "Fill a tumbler with ice. Pour in the hibiscus tea and sugar syrup and stir.",
+      "Garnish with a cinnamon stick."
+    ],
+    "de": [
+      "Hibiskustee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Einen Tumbler mit Eis füllen. Hibiskustee und Zuckersirup dazugeben und umrühren.",
+      "Mit einer Zimtstange garnieren."
+    ]
+  },
+  "source": "https://offthewheatenpathtt.com/2020/11/29/trinidad-sorrel-juice-hibiscus-christmas-drink/"
+}

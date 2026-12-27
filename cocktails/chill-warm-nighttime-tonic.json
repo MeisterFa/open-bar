@@ -1,0 +1,25 @@
+{
+  "name": "Chill Warm Nighttime Tonic",
+  "glass": "mug",
+  "color": "#f3e9da",
+  "ingredients": [
+    { "id": "coconut-milk", "amount": 180, "unit": "ml" },
+    { "id": "lavender-syrup", "amount": 10, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 5, "unit": "ml" },
+    { "id": "cinnamon-powder", "amount": 0.2, "unit": "g" },
+    { "id": "kombucha", "amount": 80, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Gently heat the coconut milk, lavender syrup, vanilla syrup and ground cinnamon in a pot, stirring. Don't let it boil.",
+      "Froth the warm milk with a whisk or milk frother.",
+      "Slowly stir in the kombucha, froth once more and pour into a mug."
+    ],
+    "de": [
+      "Kokosmilch, Lavendelsirup, Vanillesirup und gemahlenen Zimt in einem Topf unter Rühren langsam erhitzen. Nicht kochen lassen.",
+      "Die warme Milch mit einem Schneebesen oder Milchaufschäumer aufschäumen.",
+      "Kombucha langsam einrühren, noch einmal aufschäumen und in einen Becher gießen."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

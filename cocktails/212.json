@@ -1,0 +1,25 @@
+{
+  "name": "212",
+  "glass": "highball",
+  "color": "#fb8e49",
+  "ingredients": [
+    { "id": "tequila-reposado", "amount": 60, "unit": "ml" },
+    { "id": "aperol", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 60, "unit": "ml" },
+    { "id": "grapefruit-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the reposado tequila, Aperol and grapefruit juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Garnish with a grapefruit twist."
+    ],
+    "de": [
+      "Tequila Reposado, Aperol und Grapefruitsaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit einer Grapefruitzeste garnieren."
+    ]
+  },
+  "source": "https://tuxedono2.com/212-cocktail-recipe"
+}

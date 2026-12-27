@@ -1,0 +1,23 @@
+{
+  "name": "Five Point Palm Exploding Heart Technique",
+  "glass": "rocks",
+  "color": "#81412e",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "punt-e-mes", "amount": 22.5, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "angostura-cocoa-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, Punt e Mes, coffee liqueur and cocoa bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Mezcal, Punt e Mes, Kaffeelikör und Kakao-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/1m90u9t/five_point_palm_exploding_heart_technique/"
+}

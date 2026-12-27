@@ -1,0 +1,27 @@
+{
+  "name": "Champagne Cocktail",
+  "glass": "flute",
+  "color": "#e7d0b1",
+  "classic": true,
+  "ingredients": [
+    { "id": "champagne", "amount": 90, "unit": "ml" },
+    { "id": "cognac", "amount": 10, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the cognac, Angostura bitters and sugar into a chilled champagne flute.",
+      "Top up with champagne.",
+      "Garnish with an orange twist and a cocktail cherry."
+    ],
+    "de": [
+      "Cognac, Angostura Bitters und Zucker in eine gekühlte Sektflöte gießen.",
+      "Mit Champagner auffüllen.",
+      "Mit einer Orangenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/champagne-cocktail/"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Mosquito",
+  "glass": "coupe",
+  "color": "#fd6d55",
+  "ingredients": [
+    { "id": "mezcal", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "campari", "amount": 22.5, "unit": "ml" },
+    { "id": "candied-ginger", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, lemon juice, ginger syrup and Campari with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a piece of candied ginger."
+    ],
+    "de": [
+      "Mezcal, Zitronensaft, Ingwersirup und Campari mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einem Stück kandiertem Ingwer garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/mosquito/"
+}

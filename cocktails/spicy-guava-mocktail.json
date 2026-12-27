@@ -1,0 +1,25 @@
+{
+  "name": "Spicy Guava Mocktail",
+  "glass": "highball",
+  "color": "#f2cfbb",
+  "ingredients": [
+    { "id": "guava", "amount": 100, "unit": "g" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "honey", "amount": 6, "unit": "g" },
+    { "id": "black-salt", "amount": 0.6, "unit": "g" },
+    { "id": "chili-slice", "amount": 1, "unit": "piece" },
+    { "id": "water", "amount": 180, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the guava, lemon juice, honey, black salt, chili slices and water with a handful of ice until smooth.",
+      "Pour into a chilled tall glass."
+    ],
+    "de": [
+      "Guave, Zitronensaft, Honig, Kala Namak, Chilischeiben und Wasser mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://www.slurrp.com/web-stories/summer-special-spicy-guava-mocktail-recipe-with-chilli-lemon-kick/"
+}

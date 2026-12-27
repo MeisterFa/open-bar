@@ -1,0 +1,26 @@
+{
+  "name": "Hot Oaxacan Penicillin",
+  "glass": "mug",
+  "color": "#f0d3a5",
+  "ingredients": [
+    { "id": "tequila-reposado", "amount": 45, "unit": "ml" },
+    { "id": "mezcal", "amount": 15, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 15, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "water", "amount": 120, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Put the reposado tequila, mezcal, ginger syrup and honey syrup into a warmed mug.",
+      "Top up with hot water and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Tequila Reposado, Mezcal, Ingwersirup und Honigsirup in einen vorgewärmten Becher geben.",
+      "Mit heißem Wasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/hot-oaxacan-penicillin/"
+}

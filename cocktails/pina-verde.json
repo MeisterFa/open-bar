@@ -1,0 +1,26 @@
+{
+  "name": "Piña Verde",
+  "glass": "rocks",
+  "color": "#e0e38a",
+  "ingredients": [
+    { "id": "green-chartreuse", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the green Chartreuse, pineapple juice, cream of coconut and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Grüne Chartreuse, Ananassaft, Cream of Coconut und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/pina-verde/"
+}

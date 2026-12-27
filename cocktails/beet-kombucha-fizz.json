@@ -1,0 +1,30 @@
+{
+  "name": "Beet Kombucha Fizz",
+  "glass": "highball",
+  "color": "#d47258",
+  "ingredients": [
+    { "id": "apple-juice", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 40, "unit": "ml" },
+    { "id": "beet-juice", "amount": 15, "unit": "ml" },
+    { "id": "carrot-juice", "amount": 25, "unit": "ml" },
+    { "id": "strawberry", "amount": 3, "unit": "piece" },
+    { "id": "ginger-slice", "amount": 1, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 5, "unit": "ml" },
+    { "id": "coconut-water", "amount": 50, "unit": "ml" },
+    { "id": "kombucha", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the strawberries and ginger with the apple, grapefruit, beetroot, carrot and lemon juice and the coconut water until smooth. If you have a juicer, juice everything fresh instead.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with kombucha and stir gently."
+    ],
+    "de": [
+      "Erdbeeren und Ingwer mit Apfel-, Grapefruit-, Rote-Bete-, Karotten- und Zitronensaft und dem Kokoswasser fein mixen. Wer einen Entsafter hat, entsaftet alles frisch.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Kombucha auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/fromtheroots/beet-juice-kombucha-fizz"
+}

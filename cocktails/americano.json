@@ -1,0 +1,27 @@
+{
+  "name": "Americano",
+  "glass": "rocks",
+  "color": "#ed513f",
+  "classic": true,
+  "ingredients": [
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 70, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the Campari and red vermouth.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon twist and an orange slice."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Campari und roten Wermut dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenzeste und einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/americano/"
+}

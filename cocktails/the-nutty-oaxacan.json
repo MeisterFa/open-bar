@@ -1,0 +1,31 @@
+{
+  "name": "The Nutty Oaxacan",
+  "glass": "rocks",
+  "color": "#efb76f",
+  "ingredients": [
+    { "id": "tequila-reposado", "amount": 52, "unit": "ml" },
+    { "id": "mezcal", "amount": 17.5, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 5.5, "unit": "ml" },
+    { "id": "angostura-cocoa-bitters", "amount": 0.6, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 0.6, "unit": "ml" },
+    { "id": "water", "amount": 13.5, "unit": "ml" },
+    { "id": "walnut-liqueur", "amount": 2, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Mix everything except the walnut liqueur and the garnish in a bottle for all your drinks at once. The amounts are for one drink.",
+      "Put the bottle in the freezer for a few hours.",
+      "Swirl a little walnut liqueur around a tumbler and pour out what is left. Add ice and pour in the drink.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Alles außer Walnusslikör und Garnitur gleich für alle Drinks in einer Flasche mischen. Die Mengen gelten für einen Drink.",
+      "Die Flasche einige Stunden ins Gefrierfach legen.",
+      "Einen Tumbler mit etwas Walnusslikör ausschwenken und den Rest ausgießen. Eis hineingeben und den Drink eingießen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://app.stevethebartender.com.au/recipe/the-nutty-oaxacan"
+}

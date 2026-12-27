@@ -1,0 +1,29 @@
+{
+  "name": "Virgin Sultans of Sling",
+  "glass": "highball",
+  "color": "#eba157",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 10, "unit": "ml" },
+    { "id": "cherry-syrup", "amount": 5, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free gin, pineapple juice, orange juice, lime juice, honey syrup and cherry syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a pineapple slice and a cocktail cherry."
+    ],
+    "de": [
+      "Alkoholfreien Gin, Ananassaft, Orangensaft, Limettensaft, Honigsirup und Kirschsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Ananasscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/sultans-of-sling"
+}

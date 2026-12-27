@@ -1,0 +1,25 @@
+{
+  "name": "Blue Vodka Lemonade",
+  "glass": "highball",
+  "color": "#93c9d2",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "blue-curacao", "amount": 45, "unit": "ml" },
+    { "id": "lemonade", "amount": 200, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka and blue curaçao.",
+      "Top up with still lemonade and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka und Blue Curaçao dazugeben.",
+      "Mit stiller Zitronenlimonade auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/blue-vodka-lemonade.json"
+}

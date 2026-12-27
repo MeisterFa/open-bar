@@ -1,0 +1,25 @@
+{
+  "name": "Old Pal",
+  "glass": "rocks",
+  "color": "#f4513b",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the rye whiskey, dry vermouth and Campari with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled tumbler.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Rye Whiskey, trockenen Wermut und Campari mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://www.acouplecooks.com/old-pal-cocktail/"
+}

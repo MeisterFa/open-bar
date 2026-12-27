@@ -1,0 +1,24 @@
+{
+  "name": "Zero Proof Martini",
+  "glass": "coupe",
+  "color": "#dfdb9a",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 45, "unit": "ml" },
+    { "id": "lemon-verbena-tea", "amount": 60, "unit": "ml" },
+    { "id": "verjus", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the lemon verbena tea strong in advance and let it go cold.",
+      "Stir the alcohol-free gin, lemon verbena tea and verjus with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Eisenkrauttee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Alkoholfreien Gin, Eisenkrauttee und Verjus mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://vinepair.com/articles/best-non-alcoholic-cocktail-recipes/"
+}

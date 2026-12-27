@@ -1,0 +1,25 @@
+{
+  "name": "Any-Berry Shrub",
+  "glass": "highball",
+  "color": "#ebe4d8",
+  "ingredients": [
+    { "id": "raspberry", "amount": 4, "unit": "piece" },
+    { "id": "sugar", "amount": 15, "unit": "g" },
+    { "id": "apple-cider-vinegar", "amount": 12, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "At least 8 days before, crush the raspberries with the sugar and leave them in a closed jar for a day. Any other berries work too. It is easiest to make enough for all drinks at once.",
+      "Strain, stir in the vinegar and leave the shrub in the fridge for a week.",
+      "Fill a tall glass with ice, pour in the berry shrub and top up with soda water. Stir gently."
+    ],
+    "de": [
+      "Mindestens 8 Tage vorher Himbeeren mit dem Zucker zerdrücken und einen Tag in einem geschlossenen Glas stehen lassen. Es klappt auch mit anderen Beeren. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Abseihen, den Essig einrühren und den Shrub eine Woche im Kühlschrank ziehen lassen.",
+      "Ein hohes Glas mit Eis füllen, den Beeren-Shrub dazugeben und mit Sodawasser auffüllen. Kurz umrühren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

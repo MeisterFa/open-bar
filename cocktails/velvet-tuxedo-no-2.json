@@ -1,0 +1,29 @@
+{
+  "name": "Velvet Tuxedo No. 2",
+  "glass": "coupe",
+  "color": "#bf445b",
+  "ingredients": [
+    { "id": "gin", "amount": 52.5, "unit": "ml" },
+    { "id": "sloe-gin", "amount": 15, "unit": "ml" },
+    { "id": "maraschino", "amount": 7.5, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 7.5, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, sloe gin, maraschino liqueur, dry vermouth, white vermouth and orange bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an orange twist and a cocktail cherry."
+    ],
+    "de": [
+      "Gin, Sloe Gin, Maraschinolikör, trockenen Wermut, weißen Wermut und Orangen-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Orangenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2025/10/velvet-tuxedo-no-2.html"
+}

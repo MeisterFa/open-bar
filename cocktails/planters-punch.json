@@ -1,0 +1,25 @@
+{
+  "name": "Planter’s Punch",
+  "glass": "rocks",
+  "color": "#d4ab74",
+  "classic": true,
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 3, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the Jamaican rum, lime juice, sugar syrup and Angostura bitters and stir.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Jamaika-Rum, Limettensaft, Zuckersirup und Angostura Bitters dazugeben und umrühren.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/planters-punch/"
+}

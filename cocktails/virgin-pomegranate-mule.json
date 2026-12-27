@@ -1,0 +1,27 @@
+{
+  "name": "Virgin Pomegranate Mule",
+  "glass": "mug",
+  "color": "#d2715f",
+  "ingredients": [
+    { "id": "alcohol-free-tequila", "amount": 60, "unit": "ml" },
+    { "id": "pomegranate-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 90, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a mug with ice. Pour in the alcohol-free tequila alternative, pomegranate juice, lime juice and sugar syrup.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Einen Becher mit Eis füllen. Alkoholfreie Tequila-Alternative, Granatapfelsaft, Limettensaft und Zuckersirup dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/pomegranate-mexican-mule"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Virgin Pomegranate Cranberry Bellini",
+  "glass": "flute",
+  "color": "#c4203e",
+  "soft": true,
+  "ingredients": [
+    { "id": "sugar-syrup", "amount": 20, "unit": "ml" },
+    { "id": "pomegranate-juice", "amount": 40, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 40, "unit": "ml" },
+    { "id": "soda-water", "amount": 40, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the sugar syrup, pomegranate juice and cranberry juice into a chilled champagne flute.",
+      "Top up with soda water."
+    ],
+    "de": [
+      "Zuckersirup, Granatapfelsaft und Cranberrysaft in eine gekühlte Sektflöte gießen.",
+      "Mit Sodawasser auffüllen."
+    ]
+  },
+  "source": "https://www.tasteandtellblog.com/pom-recipe-2-virgin-pomegranate-and-cranberry-bellinis/"
+}

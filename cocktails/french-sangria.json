@@ -1,0 +1,26 @@
+{
+  "name": "French Sangria",
+  "glass": "wine",
+  "color": "#8e2131",
+  "ingredients": [
+    { "id": "red-wine", "amount": 150, "unit": "ml" },
+    { "id": "brandy", "amount": 24, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 24, "unit": "ml" },
+    { "id": "lime-juice", "amount": 12, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "peach-slice", "amount": 2, "unit": "piece" },
+    { "id": "lemon-soda", "amount": 25, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the red wine, brandy, sugar syrup, lime juice, orange slices and peach slices.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Rotwein, Weinbrand, Zuckersirup, Limettensaft, Orangenscheiben und Pfirsichspalten dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/french-sangria.json"
+}

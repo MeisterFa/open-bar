@@ -1,0 +1,31 @@
+{
+  "name": "Mango-Lime Spritzer",
+  "glass": "highball",
+  "color": "#f4cb7b",
+  "ingredients": [
+    { "id": "chili-salt", "amount": 2, "unit": "g" },
+    { "id": "mango", "amount": 50, "unit": "g" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "salt", "amount": 0.2, "unit": "g" },
+    { "id": "honey", "amount": 12, "unit": "g" },
+    { "id": "lime-juice", "amount": 6, "unit": "ml" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the mango with the mint and salt until smooth, then stir in the honey and lime juice.",
+      "Wet the rim of a tall glass with lime and dip it in chili lime salt.",
+      "Add the mango mix, fill the glass with ice and top up with soda water. Stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Mango mit Minze und Salz fein mixen, dann Honig und Limettensaft einrühren.",
+      "Den Rand eines hohen Glases mit Limette befeuchten und in Chili-Limetten-Salz tauchen.",
+      "Die Mangomischung hineingeben, das Glas mit Eis füllen und mit Sodawasser auffüllen. Kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

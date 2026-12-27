@@ -1,0 +1,29 @@
+{
+  "name": "Her Majesty the Wife",
+  "glass": "rocks",
+  "color": "#deb57e",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "drambuie", "amount": 20, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 10, "unit": "ml" },
+    { "id": "lemon", "amount": 0.5, "unit": "piece" },
+    { "id": "angostura-cocoa-bitters", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lemon pieces in the shaker.",
+      "Add the mezcal, Drambuie, cinnamon syrup and cocoa bitters and shake with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Zitronenstücke im Shaker zerdrücken.",
+      "Mezcal, Drambuie, Zimtsirup und Kakao-Bitters dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://app.stevethebartender.com.au/recipe/her-majesty-the-wife"
+}

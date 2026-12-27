@@ -1,0 +1,21 @@
+{
+  "name": "Birthday Cake Shot",
+  "glass": "shot",
+  "color": "#d9a170",
+  "ingredients": [
+    { "id": "vanilla-vodka", "amount": 30, "unit": "ml" },
+    { "id": "amaretto", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vanilla vodka and amaretto with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass."
+    ],
+    "de": [
+      "Vanille-Wodka und Amaretto mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/birthday-cake-shot.json"
+}

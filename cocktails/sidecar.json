@@ -1,0 +1,23 @@
+{
+  "name": "Sidecar",
+  "glass": "martini",
+  "color": "#d7a670",
+  "classic": true,
+  "ingredients": [
+    { "id": "cognac", "amount": 50, "unit": "ml" },
+    { "id": "triple-sec", "amount": 20, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cognac, triple sec and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Cognac, Triple Sec und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/sidecar/"
+}

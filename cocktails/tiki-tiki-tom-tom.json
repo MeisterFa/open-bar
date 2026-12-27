@@ -1,0 +1,24 @@
+{
+  "name": "Tiki-Tiki Tom-Tom",
+  "glass": "rocks",
+  "color": "#c0702d",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 45, "unit": "ml" },
+    { "id": "brown-rum", "amount": 15, "unit": "ml" },
+    { "id": "drambuie", "amount": 15, "unit": "ml" },
+    { "id": "strega", "amount": 5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 2.5, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the dark rum, brown rum, Drambuie, Strega and honey syrup with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Dunklen Rum, braunen Rum, Drambuie, Strega und Honigsirup mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/tiki-tiki-tom-tom/data.json"
+}

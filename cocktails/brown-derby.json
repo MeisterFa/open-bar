@@ -1,0 +1,26 @@
+{
+  "name": "Brown Derby",
+  "glass": "coupe",
+  "color": "#e5a56f",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 30, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "grapefruit-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, grapefruit juice, honey syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a grapefruit twist."
+    ],
+    "de": [
+      "Bourbon, Grapefruitsaft, Honigsirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Grapefruitzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/brown-derby/data.json"
+}

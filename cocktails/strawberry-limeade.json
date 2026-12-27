@@ -1,0 +1,25 @@
+{
+  "name": "Strawberry Limeade",
+  "glass": "highball",
+  "color": "#e7bda6",
+  "soft": true,
+  "ingredients": [
+    { "id": "strawberry", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar", "amount": 16, "unit": "g" },
+    { "id": "water", "amount": 140, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the strawberries in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with ice, add the lime juice, sugar and water and stir."
+    ],
+    "de": [
+      "Erdbeeren im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen, Limettensaft, Zucker und Wasser dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/strawberry-limeade.json"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Jimmy Dean",
+  "glass": "highball",
+  "color": "#cf853b",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "honey-liqueur", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "tea", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the mint leaves in the shaker.",
+      "Add the bourbon, honey liqueur, orange juice and tea and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Minzblätter im Shaker leicht andrücken.",
+      "Bourbon, Honiglikör, Orangensaft und Tee dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/jimmy-dean-cocktail-recipe/"
+}

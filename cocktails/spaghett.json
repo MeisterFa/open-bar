@@ -1,0 +1,21 @@
+{
+  "name": "Spaghett",
+  "glass": "highball",
+  "color": "#f2af41",
+  "ingredients": [
+    { "id": "aperol", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "beer", "amount": 330, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the Aperol and lemon juice into a chilled tall glass.",
+      "Top up with beer and stir gently."
+    ],
+    "de": [
+      "Aperol und Zitronensaft in ein gekühltes hohes Glas gießen.",
+      "Mit Bier auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/spaghett.json"
+}

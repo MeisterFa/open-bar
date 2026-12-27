@@ -1,0 +1,19 @@
+{
+  "name": "B-52",
+  "glass": "shot",
+  "color": "#976644",
+  "ingredients": [
+    { "id": "coffee-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 15, "unit": "ml" },
+    { "id": "grand-marnier", "amount": 15, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Slowly pour the coffee liqueur, Irish cream and Grand Marnier into a shot glass one after the other, over the back of a spoon, so that layers form."
+    ],
+    "de": [
+      "Kaffeelikör, Irish Cream und Grand Marnier nacheinander langsam über einen Löffelrücken in ein Shotglas gießen, sodass Schichten entstehen."
+    ]
+  },
+  "source": "https://en.wikipedia.org/wiki/B-52_(cocktail)"
+}

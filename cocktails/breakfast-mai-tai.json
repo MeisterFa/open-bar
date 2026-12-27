@@ -1,0 +1,25 @@
+{
+  "name": "Breakfast Mai Tai",
+  "glass": "rocks",
+  "color": "#d1a263",
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 45, "unit": "ml" },
+    { "id": "dark-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "creme-de-banane", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Jamaican rum, dark rum, banana liqueur, almond syrup, cinnamon syrup and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice."
+    ],
+    "de": [
+      "Jamaika-Rum, dunklen Rum, Bananenlikör, Mandelsirup, Zimtsirup und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/breakfast-mai-tai.json"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Italian Cream Soda",
+  "glass": "highball",
+  "color": "#d64364",
+  "soft": true,
+  "ingredients": [
+    { "id": "raspberry-syrup", "amount": 45, "unit": "ml" },
+    { "id": "soda-water", "amount": 240, "unit": "ml" },
+    { "id": "cream", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the raspberry syrup.",
+      "Top up with soda water and stir gently.",
+      "Lightly whip the cream and spoon it on top."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Himbeersirup dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Sahne leicht anschlagen und vorsichtig obenauf geben."
+    ]
+  },
+  "source": "https://ohsodelicioso.com/how-to-make-an-italian-soda-video/"
+}

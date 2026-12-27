@@ -1,0 +1,26 @@
+{
+  "name": "Algonquin",
+  "glass": "martini",
+  "color": "#dba163",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "peychauds-bitters", "amount": 1, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rye whiskey, white vermouth, pineapple syrup and Peychaud's bitters with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled martini glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Rye Whiskey, weißen Wermut, Ananassirup und Peychaud's Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein gekühltes Martiniglas gießen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/algonquin-cocktail-recipe/"
+}

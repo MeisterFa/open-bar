@@ -1,0 +1,31 @@
+{
+  "name": "Gunshop Fizz",
+  "glass": "highball",
+  "color": "#e9423e",
+  "ingredients": [
+    { "id": "peychauds-bitters", "amount": 60, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "strawberry", "amount": 2, "unit": "piece" },
+    { "id": "cucumber-slice", "amount": 4, "unit": "piece" },
+    { "id": "grapefruit-twist", "amount": 3, "unit": "piece" },
+    { "id": "orange-twist", "amount": 3, "unit": "piece" },
+    { "id": "sanbitter", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Peychaud's bitters, lemon juice, sugar syrup, strawberries, cucumber slices, grapefruit twists and orange twists with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with Sanbittèr and stir gently.",
+      "Garnish with a cucumber slice."
+    ],
+    "de": [
+      "Peychaud's Bitters, Zitronensaft, Zuckersirup, Erdbeeren, Gurkenscheiben, Grapefruitzesten und Orangenzesten mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Sanbittèr auffüllen und kurz umrühren.",
+      "Mit einer Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/gunshop-fizz/"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Strawberry Black Pepper Cream Soda",
+  "glass": "highball",
+  "color": "#e54d5b",
+  "ingredients": [
+    { "id": "strawberry-syrup", "amount": 45, "unit": "ml" },
+    { "id": "pepper", "amount": 0.3, "unit": "g" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "cream", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the strawberry syrup and pepper.",
+      "Top up with soda water and stir gently.",
+      "Lightly whip the cream and spoon it on top."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Erdbeersirup und Pfeffer dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Sahne leicht anschlagen und vorsichtig obenauf geben."
+    ]
+  },
+  "source": "https://www.hummingbirdhigh.com/2017/07/strawberry-and-black-peppercorn-italian.html"
+}

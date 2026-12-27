@@ -1,0 +1,20 @@
+{
+  "name": "Madeleine",
+  "glass": "highball",
+  "color": "#f9d95f",
+  "ingredients": [
+    { "id": "amaretto", "amount": 10, "unit": "ml" },
+    { "id": "cointreau", "amount": 10, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 100, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the amaretto, Cointreau and pineapple juice and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Amaretto, Cointreau und Ananassaft dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/madeleine.json"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Ginger No-jito",
+  "glass": "highball",
+  "color": "#e5c984",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 12, "unit": "piece" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 105, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the mint leaves in the glass.",
+      "Fill the glass with crushed ice, add the lime juice and sugar syrup and stir.",
+      "Top up with ginger beer and stir gently."
+    ],
+    "de": [
+      "Minzblätter im Glas leicht andrücken.",
+      "Das Glas mit Crushed Ice füllen, Limettensaft und Zuckersirup dazugeben und umrühren.",
+      "Mit Ginger Beer auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.diffordsguide.com/cocktails/recipe/3361/ginger-no-jito-temperance-ginger-mojito"
+}

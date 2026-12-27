@@ -1,0 +1,28 @@
+{
+  "name": "Whiskey Peach Smash",
+  "glass": "rocks",
+  "color": "#dd9b50",
+  "ingredients": [
+    { "id": "bourbon", "amount": 60, "unit": "ml" },
+    { "id": "dry-curacao", "amount": 30, "unit": "ml" },
+    { "id": "peach-slice", "amount": 3, "unit": "piece" },
+    { "id": "lemon", "amount": 0.38, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 9, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lemon pieces in the shaker.",
+      "Add the bourbon, dry curaçao, peach slices and mint leaves and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with a peach slice and mint."
+    ],
+    "de": [
+      "Zitronenstücke im Shaker zerdrücken.",
+      "Bourbon, Dry Curaçao, Pfirsichspalten und Minzblätter dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einer Pfirsichspalte und Minze garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/whiskey-peach-smash/"
+}

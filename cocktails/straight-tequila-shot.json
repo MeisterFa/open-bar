@@ -1,0 +1,21 @@
+{
+  "name": "Tequila Shot",
+  "glass": "shot",
+  "color": "#f5e1c5",
+  "ingredients": [
+    { "id": "tequila", "amount": 45, "unit": "ml" },
+    { "id": "salt", "amount": 1, "unit": "g" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the tequila and salt into a shot glass.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Tequila und Salz in ein Shotglas gießen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/straight-tequila-shot.json"
+}

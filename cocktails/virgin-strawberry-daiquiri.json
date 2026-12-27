@@ -1,0 +1,23 @@
+{
+  "name": "Virgin Strawberry Daiquiri",
+  "glass": "coupe",
+  "color": "#e9998b",
+  "ingredients": [
+    { "id": "strawberry", "amount": 7, "unit": "piece" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the strawberries, lime juice, sugar syrup and lemon-lime soda with a handful of ice until smooth.",
+      "Pour into a chilled coupe glass."
+    ],
+    "de": [
+      "Erdbeeren, Limettensaft, Zuckersirup und Zitronenlimonade mit einer Handvoll Eis fein mixen.",
+      "In eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://www.acouplecooks.com/virgin-strawberry-daiquiri-recipe/"
+}

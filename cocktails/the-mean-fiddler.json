@@ -1,0 +1,30 @@
+{
+  "name": "The Mean Fiddler",
+  "glass": "coupe",
+  "color": "#df6b40",
+  "ingredients": [
+    { "id": "irish-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "islay-scotch-whiskey", "amount": 15, "unit": "ml" },
+    { "id": "campari", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Irish whiskey, green Chartreuse, red vermouth, Islay Scotch whisky, Campari, cinnamon syrup and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an orange slice and a cocktail cherry."
+    ],
+    "de": [
+      "Irischen Whiskey, grüne Chartreuse, roten Wermut, Islay Scotch Whisky, Campari, Zimtsirup und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Orangenscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/mean-fiddler"
+}

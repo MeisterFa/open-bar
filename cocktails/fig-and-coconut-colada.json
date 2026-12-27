@@ -1,0 +1,28 @@
+{
+  "name": "Fig and Coconut Colada",
+  "glass": "highball",
+  "color": "#9d6e5c",
+  "ingredients": [
+    { "id": "fig-balsamic-syrup", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 45, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the fig balsamic syrup in advance. The original recipe explains how.",
+      "Shake the fig balsamic syrup, lime juice, cream of coconut and orange juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Feigen-Balsamico-Sirup vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Feigen-Balsamico-Sirup, Limettensaft, Cream of Coconut und Orangensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/spirit-free-colada-fig-coconut/"
+}

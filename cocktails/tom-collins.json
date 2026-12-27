@@ -1,0 +1,27 @@
+{
+  "name": "Tom Collins",
+  "glass": "highball",
+  "color": "#eeeccb",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the gin, lemon juice and sugar syrup.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon slice and a cocktail cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Gin, Zitronensaft und Zuckersirup dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/tom-collins.json"
+}

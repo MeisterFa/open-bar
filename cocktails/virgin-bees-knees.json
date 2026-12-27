@@ -1,0 +1,25 @@
+{
+  "name": "Virgin Bee’s Knees",
+  "glass": "coupe",
+  "color": "#f0ebc3",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 60, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free gin, lemon juice and honey syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Alkoholfreien Gin, Zitronensaft und Honigsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/the-bee-s-knees"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Vampiro",
+  "glass": "highball",
+  "color": "#ed6939",
+  "ingredients": [
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "tequila", "amount": 30, "unit": "ml" },
+    { "id": "tomato-juice", "amount": 60, "unit": "ml" },
+    { "id": "orange-juice", "amount": 60, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 60, "unit": "ml" },
+    { "id": "tabasco", "amount": 1, "unit": "ml" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Fill a tall glass with ice. Pour in the tequila, tomato juice, orange juice, grapefruit juice and Tabasco and stir.",
+      "Garnish with a grapefruit slice."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Ein hohes Glas mit Eis füllen. Tequila, Tomatensaft, Orangensaft, Grapefruitsaft und Tabasco dazugeben und umrühren.",
+      "Mit einer Grapefruitscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/vampiro.json"
+}

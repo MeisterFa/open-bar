@@ -1,0 +1,24 @@
+{
+  "name": "Skeleton Key",
+  "glass": "highball",
+  "color": "#e1b872",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "st-germain", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 90, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 6, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the bourbon, elderflower liqueur, lemon juice and Angostura bitters.",
+      "Top up with ginger beer and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Bourbon, Holunderblütenlikör, Zitronensaft und Angostura Bitters dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.acouplecooks.com/skeleton-key-cocktail/"
+}

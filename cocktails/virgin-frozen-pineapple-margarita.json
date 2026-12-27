@@ -1,0 +1,26 @@
+{
+  "name": "Virgin Frozen Pineapple Margarita",
+  "glass": "rocks",
+  "color": "#eee480",
+  "ingredients": [
+    { "id": "chili-salt", "amount": 2, "unit": "g" },
+    { "id": "pineapple", "amount": 165, "unit": "g" },
+    { "id": "lime-juice", "amount": 60, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "chili-slice", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in chili lime salt.",
+      "Blend the pineapple, lime juice, mint leaves and chili slices with a handful of ice until smooth.",
+      "Pour into a chilled tumbler."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Chili-Limetten-Salz tauchen.",
+      "Ananas, Limettensaft, Minzblätter und Chilischeiben mit einer Handvoll Eis fein mixen.",
+      "In einen gekühlten Tumbler gießen."
+    ]
+  },
+  "source": "https://alliannaskitchen.com/pineapple-margarita-mocktails/"
+}

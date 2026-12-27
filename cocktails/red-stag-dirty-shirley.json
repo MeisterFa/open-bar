@@ -1,0 +1,25 @@
+{
+  "name": "Dirty Shirley",
+  "glass": "highball",
+  "color": "#df685f",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 150, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the bourbon and grenadine.",
+      "Top up with lemon-lime soda and stir gently.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Bourbon und Grenadine dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/red-stag-dirty-shirley.json"
+}

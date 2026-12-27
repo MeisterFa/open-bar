@@ -1,0 +1,37 @@
+{
+  "name": "Zombie Apocalypse",
+  "glass": "highball",
+  "color": "#e07d4d",
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "brown-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 45, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-syrup", "amount": 15, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "falernum", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "absinthe", "amount": 1, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "activated-charcoal", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "star-anise", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Jamaican rum, brown rum, apple brandy, grenadine, pineapple syrup, passion fruit syrup, Cointreau, falernum, lime juice, cinnamon syrup, absinthe, Angostura bitters and activated charcoal with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice.",
+      "Garnish with a cocktail cherry, a little ground nutmeg and a star anise."
+    ],
+    "de": [
+      "Jamaika-Rum, braunen Rum, Apfelbrand, Grenadine, Ananassirup, Maracujasirup, Cointreau, Falernum, Limettensaft, Zimtsirup, Absinth, Angostura Bitters und Aktivkohle mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen.",
+      "Mit einer Cocktailkirsche, etwas gemahlener Muskatnuss und einem Sternanis garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/zombie-apocalypse"
+}

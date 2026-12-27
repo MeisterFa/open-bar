@@ -1,0 +1,28 @@
+{
+  "name": "Cranberry Pomegranate Kombucha Mocktail",
+  "glass": "highball",
+  "color": "#d46960",
+  "ingredients": [
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "cranberry-juice", "amount": 20, "unit": "ml" },
+    { "id": "pomegranate-juice", "amount": 20, "unit": "ml" },
+    { "id": "kombucha", "amount": 240, "unit": "ml" },
+    { "id": "cranberries", "amount": 5, "unit": "g" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the rosemary sprigs in the glass.",
+      "Fill the glass with ice, add the cranberry juice and pomegranate juice and stir.",
+      "Top up with kombucha and stir gently.",
+      "Garnish with a few cranberries."
+    ],
+    "de": [
+      "Rosmarinzweige im Glas leicht andrücken.",
+      "Das Glas mit Eis füllen, Cranberrysaft und Granatapfelsaft dazugeben und umrühren.",
+      "Mit Kombucha auffüllen und kurz umrühren.",
+      "Mit ein paar Cranberrys garnieren."
+    ]
+  },
+  "source": "https://floraandvino.com/cran-pomegranate-kombucha-mocktail/"
+}

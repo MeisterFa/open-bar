@@ -1,0 +1,29 @@
+{
+  "name": "The Slow Life",
+  "glass": "rocks",
+  "color": "#e56764",
+  "ingredients": [
+    { "id": "melon", "amount": 100, "unit": "g" },
+    { "id": "alcohol-free-tequila", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "hibiscus-tea", "amount": 15, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the hibiscus tea strong in advance and let it go cold.",
+      "Crush the watermelon in the shaker.",
+      "Add the alcohol-free tequila alternative, lime juice, hibiscus tea, ginger syrup and agave syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice."
+    ],
+    "de": [
+      "Hibiskustee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Wassermelone im Shaker zerdrücken.",
+      "Alkoholfreie Tequila-Alternative, Limettensaft, Hibiskustee, Ingwersirup und Agavendicksaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/the-slow-life"
+}

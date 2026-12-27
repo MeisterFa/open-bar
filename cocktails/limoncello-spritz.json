@@ -1,0 +1,25 @@
+{
+  "name": "Limoncello Spritz",
+  "glass": "wine",
+  "color": "#f7eb83",
+  "ingredients": [
+    { "id": "limoncello", "amount": 45, "unit": "ml" },
+    { "id": "prosecco", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 20, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the limoncello.",
+      "Top up with prosecco and soda water and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Limoncello dazugeben.",
+      "Mit Prosecco und Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.diffordsguide.com/cocktails/recipe/4242/limoncello-spritz"
+}

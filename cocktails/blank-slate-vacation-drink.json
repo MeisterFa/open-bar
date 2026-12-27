@@ -1,0 +1,30 @@
+{
+  "name": "Blank Slate Vacation Drink",
+  "glass": "highball",
+  "color": "#f2dc9c",
+  "ingredients": [
+    { "id": "coconut-milk", "amount": 22.5, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 45, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the coconut milk, passion fruit syrup, almond syrup, lime juice and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Kokosmilch, Maracujasirup, Mandelsirup, Limettensaft und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/blank-slates-spirit-free-vacation-drink/"
+}

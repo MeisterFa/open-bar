@@ -1,0 +1,26 @@
+{
+  "name": "Airbag Cocktail",
+  "glass": "coupe",
+  "color": "#c8723d",
+  "ingredients": [
+    { "id": "tequila-reposado", "amount": 30, "unit": "ml" },
+    { "id": "arrack", "amount": 15, "unit": "ml" },
+    { "id": "mezcal", "amount": 15, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "allspice-dram", "amount": 7.5, "unit": "ml" },
+    { "id": "benedictine", "amount": 7.5, "unit": "ml" },
+    { "id": "angostura-cocoa-bitters", "amount": 1, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the reposado tequila, arrack, mezcal, red vermouth, allspice dram, Bénédictine and cocoa bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Tequila Reposado, Arrak, Mezcal, roten Wermut, Pimentlikör, Bénédictine und Kakao-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://forums.egullet.org/topic/107674-batavia-arrack/#comment-1609852"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Pink Grapefruit Margarita",
+  "glass": "rocks",
+  "color": "#edd4ab",
+  "ingredients": [
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "tequila-blanco", "amount": 60, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 20, "unit": "ml" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Shake the white tequila, grapefruit juice, lime juice and agave syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a grapefruit slice."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Weißen Tequila, Grapefruitsaft, Limettensaft und Agavendicksaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Grapefruitscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/pink-grapefruit-margarita.json"
+}

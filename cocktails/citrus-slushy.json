@@ -1,0 +1,27 @@
+{
+  "name": "Citrus Slushy",
+  "glass": "highball",
+  "color": "#e6d2b8",
+  "ingredients": [
+    { "id": "orange", "amount": 1, "unit": "piece" },
+    { "id": "lemon", "amount": 0.5, "unit": "piece" },
+    { "id": "maple-syrup", "amount": 11, "unit": "ml" },
+    { "id": "cayenne-pepper", "amount": 0.2, "unit": "g" },
+    { "id": "salt", "amount": 0.6, "unit": "g" },
+    { "id": "water", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Peel the orange and lemon, take out the seeds, cut them into slices and freeze them for at least 2 hours.",
+      "Blend with the maple syrup, cayenne pepper, salt, ice and water until slushy.",
+      "Pour into a chilled tall glass."
+    ],
+    "de": [
+      "Orange und Zitrone schälen, entkernen, in Scheiben schneiden und mindestens 2 Stunden einfrieren.",
+      "Mit Ahornsirup, Cayennepfeffer, Salz, Eis und Wasser zu Slush mixen.",
+      "In ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

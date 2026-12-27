@@ -1,0 +1,24 @@
+{
+  "name": "Modern Medicine",
+  "glass": "rocks",
+  "color": "#e9a15a",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "aperol", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "islay-scotch-whiskey", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, Aperol, lemon juice, sugar syrup and Islay Scotch whisky with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Bourbon, Aperol, Zitronensaft, Zuckersirup und Islay Scotch Whisky mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/1436jpq/what_if_scientists_created_a_fusion_of_a/"
+}

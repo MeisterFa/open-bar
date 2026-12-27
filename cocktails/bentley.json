@@ -1,0 +1,22 @@
+{
+  "name": "Bentley",
+  "glass": "coupe",
+  "color": "#a13d34",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 45, "unit": "ml" },
+    { "id": "dubonnet", "amount": 45, "unit": "ml" },
+    { "id": "peychauds-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the apple brandy, Dubonnet and Peychaud's bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Apfelbrand, Dubonnet und Peychaud's Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/bentley.json"
+}

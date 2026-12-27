@@ -1,0 +1,28 @@
+{
+  "name": "Apple Cider Fake-tini",
+  "glass": "martini",
+  "color": "#e8c45b",
+  "ingredients": [
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "apple-juice", "amount": 120, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "apple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lemon and dip it in sugar.",
+      "Shake the apple juice, cinnamon syrup and ginger syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with an apple slice."
+    ],
+    "de": [
+      "Den Glasrand mit Zitrone befeuchten und in Zucker tauchen.",
+      "Apfelsaft, Zimtsirup und Ingwersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Apfelscheibe garnieren."
+    ]
+  },
+  "source": "https://www.rachelcooks.com/2012/09/14/ginger-cinnamon-apple-cider-fake-tini/"
+}

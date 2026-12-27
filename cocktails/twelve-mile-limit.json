@@ -1,0 +1,27 @@
+{
+  "name": "Twelve Mile Limit",
+  "glass": "coupe",
+  "color": "#de504b",
+  "ingredients": [
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "rye-whiskey", "amount": 15, "unit": "ml" },
+    { "id": "cognac", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, rye whiskey, cognac, grenadine and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Weißen Rum, Rye Whiskey, Cognac, Grenadine und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/twelve-mile-limit-cocktail-recipe/"
+}

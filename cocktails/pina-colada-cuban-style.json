@@ -1,0 +1,26 @@
+{
+  "name": "Piña Colada (Cuban Style)",
+  "glass": "highball",
+  "color": "#cb913e",
+  "ingredients": [
+    { "id": "demerara-rum", "amount": 60, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 120, "unit": "ml" },
+    { "id": "lime-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Demerara rum, pineapple juice, lime juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Demerara-Rum, Ananassaft, Limettensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/pina-colada-cuban-style/data.json"
+}

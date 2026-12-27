@@ -1,0 +1,25 @@
+{
+  "name": "The Doctor’s Orders",
+  "glass": "highball",
+  "color": "#d99340",
+  "ingredients": [
+    { "id": "white-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "brown-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "dark-rum", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, brown rum, pineapple juice, orange juice, almond syrup and dark rum with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice."
+    ],
+    "de": [
+      "Weißen Rum, braunen Rum, Ananassaft, Orangensaft, Mandelsirup und dunklen Rum mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/the-doctors-orders-a-tropical-rum-cocktail/"
+}

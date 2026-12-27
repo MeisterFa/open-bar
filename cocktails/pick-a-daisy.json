@@ -1,0 +1,24 @@
+{
+  "name": "Pick a Daisy",
+  "glass": "coupe",
+  "color": "#ecdaa5",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "dry-curacao", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "aquafaba", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, dry curaçao, lime juice, sugar syrup and aquafaba hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Mezcal, Dry Curaçao, Limettensaft, Zuckersirup und Aquafaba ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/pick-a-daisy.json"
+}

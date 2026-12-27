@@ -1,0 +1,28 @@
+{
+  "name": "Sweet Rosé Mocktail",
+  "glass": "wine",
+  "color": "#f06465",
+  "ingredients": [
+    { "id": "raspberry", "amount": 2, "unit": "piece" },
+    { "id": "melon", "amount": 90, "unit": "g" },
+    { "id": "agave-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "sage-leaf", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the raspberries and watermelon in the glass.",
+      "Fill the glass with ice, add the agave syrup and stir.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a sage leaf."
+    ],
+    "de": [
+      "Himbeeren und Wassermelone im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Agavendicksaft dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einem Salbeiblatt garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/thesocialsipper/sweet-rose-mocktail"
+}

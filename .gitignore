@@ -1,0 +1,19 @@
+# Installed packages and the built app, both can be made again
+node_modules/
+dist/
+
+# Personal settings and secrets
+.claude/
+.env
+.env.*
+*.local
+
+# Logs
+*.log
+
+# Files made by editors, Windows and macOS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

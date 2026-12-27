@@ -1,0 +1,26 @@
+{
+  "name": "Apèro Spritz",
+  "glass": "wine",
+  "color": "#faa06b",
+  "ingredients": [
+    { "id": "pisco", "amount": 15, "unit": "ml" },
+    { "id": "prosecco", "amount": 90, "unit": "ml" },
+    { "id": "aperol", "amount": 30, "unit": "ml" },
+    { "id": "rose-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pisco, Aperol, rose syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a wine glass filled with ice.",
+      "Top up with prosecco and stir gently."
+    ],
+    "de": [
+      "Pisco, Aperol, Rosensirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein Weinglas mit Eis gießen.",
+      "Mit Prosecco auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/107ev4w/ap%C3%A8ro_spritz/"
+}

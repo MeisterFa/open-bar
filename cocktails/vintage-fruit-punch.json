@@ -1,0 +1,31 @@
+{
+  "name": "Vintage Fruit Punch",
+  "glass": "highball",
+  "color": "#cd7f3e",
+  "soft": true,
+  "ingredients": [
+    { "id": "strawberry", "amount": 2, "unit": "piece" },
+    { "id": "tea", "amount": 160, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 35, "unit": "ml" },
+    { "id": "orange-juice", "amount": 25, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the black tea strong in advance and let it go cold.",
+      "Crush the strawberries in the glass.",
+      "Fill the glass with ice, add the tea, sugar syrup, orange juice and lemon juice and stir.",
+      "Garnish with a pineapple slice and a cocktail cherry."
+    ],
+    "de": [
+      "Schwarzen Tee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Erdbeeren im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Tee, Zuckersirup, Orangensaft und Zitronensaft dazugeben und umrühren.",
+      "Mit einer Ananasscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/thefeedfeed/vintage-fruit-punch"
+}

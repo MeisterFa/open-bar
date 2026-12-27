@@ -1,0 +1,24 @@
+{
+  "name": "Frozen Mint Lemonade",
+  "glass": "highball",
+  "color": "#f5eebd",
+  "soft": true,
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 40, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 40, "unit": "ml" },
+    { "id": "water", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the mint leaves, lemon juice, sugar syrup and water with a handful of ice until smooth.",
+      "Pour into a chilled tall glass."
+    ],
+    "de": [
+      "Minzblätter, Zitronensaft, Zuckersirup und Wasser mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://thefeedfeed.com/catastrophiccook/homemade-mint-lemonade"
+}

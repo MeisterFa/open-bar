@@ -1,0 +1,18 @@
+{
+  "name": "Baby Guinness",
+  "glass": "shot",
+  "color": "#825339",
+  "ingredients": [
+    { "id": "coffee-liqueur", "amount": 45, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 15, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Slowly pour the coffee liqueur and Irish cream into a shot glass one after the other, over the back of a spoon, so that layers form."
+    ],
+    "de": [
+      "Kaffeelikör und Irish Cream nacheinander langsam über einen Löffelrücken in ein Shotglas gießen, sodass Schichten entstehen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/baby-guinness.json"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Springbokkie",
+  "glass": "shot",
+  "color": "#66c18a",
+  "ingredients": [
+    { "id": "creme-de-menthe", "amount": 30, "unit": "ml" },
+    { "id": "amarula", "amount": 10, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Slowly pour the crème de menthe and marula cream liqueur into a shot glass one after the other, over the back of a spoon, so that layers form."
+    ],
+    "de": [
+      "Pfefferminzlikör und Marula-Sahnelikör nacheinander langsam über einen Löffelrücken in ein Shotglas gießen, sodass Schichten entstehen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/springbokkie.json"
+}

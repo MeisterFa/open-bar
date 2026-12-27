@@ -1,0 +1,24 @@
+{
+  "name": "Coco Dream",
+  "glass": "rocks",
+  "color": "#f8efd7",
+  "ingredients": [
+    { "id": "lime", "amount": 0.25, "unit": "piece" },
+    { "id": "sugar", "amount": 12, "unit": "g" },
+    { "id": "cachaca", "amount": 60, "unit": "ml" },
+    { "id": "coconut-milk", "amount": 30, "unit": "ml" },
+    { "id": "condensed-milk", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the lime pieces, sugar, cachaça, coconut milk and sweetened condensed milk with a handful of ice until smooth.",
+      "Pour into a chilled tumbler."
+    ],
+    "de": [
+      "Limettenstücke, Zucker, Cachaça, Kokosmilch und gezuckerte Kondensmilch mit einer Handvoll Eis fein mixen.",
+      "In einen gekühlten Tumbler gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/coco-dream.json"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Reading Nook",
+  "glass": "coupe",
+  "color": "#933e44",
+  "ingredients": [
+    { "id": "cherry-juice", "amount": 45, "unit": "ml" },
+    { "id": "espresso", "amount": 30, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "saline-solution", "amount": 0.5, "unit": "ml" },
+    { "id": "egg-white", "amount": 1, "unit": "piece" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cherry juice, espresso, almond syrup, salt solution and egg white hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an orange twist and 2 cocktail cherries."
+    ],
+    "de": [
+      "Kirschsaft, Espresso, Mandelsirup, Salzlösung und Eiweiß ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Orangenzeste und 2 Cocktailkirschen garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/reading-nook-a-coffee-drink/"
+}

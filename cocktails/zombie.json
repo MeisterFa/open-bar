@@ -1,0 +1,34 @@
+{
+  "name": "Zombie",
+  "glass": "highball",
+  "color": "#c67746",
+  "classic": true,
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 45, "unit": "ml" },
+    { "id": "brown-rum", "amount": 45, "unit": "ml" },
+    { "id": "demerara-rum", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 20, "unit": "ml" },
+    { "id": "falernum", "amount": 15, "unit": "ml" },
+    { "id": "donns-mix", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "pernod", "amount": 0.6, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the Donn's mix in advance. The original recipe explains how.",
+      "Blend the Jamaican rum, brown rum, Demerara rum, lime juice, falernum, Donn's mix, grenadine, Angostura bitters and Pernod with a handful of ice until smooth.",
+      "Pour into a chilled tall glass.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Donn's Mix vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Jamaika-Rum, braunen Rum, Demerara-Rum, Limettensaft, Falernum, Donn's Mix, Grenadine, Angostura Bitters und Pernod mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/zombie/"
+}

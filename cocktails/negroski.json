@@ -1,0 +1,25 @@
+{
+  "name": "Negroski",
+  "glass": "rocks",
+  "color": "#ed503d",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the vodka, Campari and red vermouth with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Wodka, Campari und roten Wermut mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.diffordsguide.com/cocktails/recipe/1325/milano"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Virgin Blackberry Mule",
+  "glass": "highball",
+  "color": "#ddb977",
+  "ingredients": [
+    { "id": "blackberry", "amount": 6, "unit": "piece" },
+    { "id": "lime", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 6, "unit": "piece" },
+    { "id": "ginger-beer", "amount": 180, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the blackberries and lime pieces in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with ice.",
+      "Top up with ginger beer and stir gently."
+    ],
+    "de": [
+      "Brombeeren und Limettenstücke im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://mydiaryofus.com/blog/2015/4/23/blackberry-mule-mocktails"
+}

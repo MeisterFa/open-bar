@@ -1,0 +1,20 @@
+{
+  "name": "Peach Iced Tea",
+  "glass": "highball",
+  "color": "#c37b3b",
+  "soft": true,
+  "ingredients": [
+    { "id": "tea", "amount": 240, "unit": "ml" },
+    { "id": "peach-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the cold tea and peach syrup and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Kalten Tee und Pfirsichsirup dazugeben und umrühren."
+    ]
+  },
+  "source": "https://www.loveandoliveoil.com/2019/07/cold-brew-peach-iced-tea.html"
+}

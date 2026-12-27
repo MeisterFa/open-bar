@@ -1,0 +1,30 @@
+{
+  "name": "Peach Better Have My Honey",
+  "glass": "rocks",
+  "color": "#f1c57c",
+  "ingredients": [
+    { "id": "peach-basil-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ginger-ale", "amount": 90, "unit": "ml" },
+    { "id": "basil-leaf", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the peach basil syrup in advance. The original recipe explains how.",
+      "Shake the peach basil syrup, honey syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Top up with ginger ale and stir gently.",
+      "Garnish with a basil leaf."
+    ],
+    "de": [
+      "Pfirsich-Basilikum-Sirup vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Pfirsich-Basilikum-Sirup, Honigsirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit Ginger Ale auffüllen und kurz umrühren.",
+      "Mit einem Basilikumblatt garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/peach-better-have-my-honey/"
+}

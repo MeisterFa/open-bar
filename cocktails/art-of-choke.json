@@ -1,0 +1,29 @@
+{
+  "name": "Art of Choke",
+  "glass": "rocks",
+  "color": "#744826",
+  "ingredients": [
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "cynar", "amount": 30, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 5, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 13, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the mint leaves in a mixing glass.",
+      "Add the white rum, Cynar, green Chartreuse, demerara syrup and lime juice and stir with ice for about 30 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Minzblätter im Rührglas leicht andrücken.",
+      "Weißen Rum, Cynar, grüne Chartreuse, Rohrzuckersirup und Limettensaft dazugeben und mit Eis etwa 30 Sekunden rühren.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/art-of-choke"
+}

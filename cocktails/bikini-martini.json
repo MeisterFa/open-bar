@@ -1,0 +1,23 @@
+{
+  "name": "Bikini Martini",
+  "glass": "martini",
+  "color": "#f4be7e",
+  "ingredients": [
+    { "id": "coconut-rum", "amount": 30, "unit": "ml" },
+    { "id": "vodka", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the coconut rum, vodka, pineapple juice and grenadine with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Kokoslikör mit Rum, Wodka, Ananassaft und Grenadine mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/bikini-martini.json"
+}

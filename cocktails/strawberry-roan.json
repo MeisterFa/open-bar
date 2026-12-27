@@ -1,0 +1,30 @@
+{
+  "name": "Strawberry Roan",
+  "glass": "highball",
+  "color": "#e76059",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "strawberry-soda", "amount": 120, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "strawberry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rye whiskey, lime juice, green Chartreuse and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with strawberry soda and stir gently.",
+      "Garnish with mint and a strawberry."
+    ],
+    "de": [
+      "Rye Whiskey, Limettensaft, grüne Chartreuse und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Erdbeerlimonade auffüllen und kurz umrühren.",
+      "Mit Minze und einer Erdbeere garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/strawberry-roan-whiskey-highball/"
+}

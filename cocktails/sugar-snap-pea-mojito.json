@@ -1,0 +1,29 @@
+{
+  "name": "Sugar Snap Pea Mojito",
+  "glass": "highball",
+  "color": "#a9d17d",
+  "ingredients": [
+    { "id": "sugar-snap-pea", "amount": 45, "unit": "g" },
+    { "id": "sugar", "amount": 25, "unit": "g" },
+    { "id": "water", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 20, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 6, "unit": "piece" },
+    { "id": "soda-water", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, heat the sugar with the water until it has dissolved. Let it go cold.",
+      "Boil the sugar snap peas for 1 minute, cool them in ice water, blend them with the syrup and press through a fine sieve.",
+      "Gently press the mint leaves with the lime juice in a tall glass. Fill the glass with ice and add the pea syrup.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Vorher den Zucker mit dem Wasser erhitzen, bis er sich gelöst hat. Kalt werden lassen.",
+      "Zuckerschoten 1 Minute kochen, in Eiswasser abkühlen, mit dem Sirup mixen und durch ein feines Sieb drücken.",
+      "Minzblätter mit dem Limettensaft in einem hohen Glas leicht andrücken. Das Glas mit Eis füllen und den Zuckerschotensirup dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.snixykitchen.com/sugar-snap-pea-mojito-mocktail/"
+}

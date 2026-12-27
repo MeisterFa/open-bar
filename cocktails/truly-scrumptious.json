@@ -1,0 +1,26 @@
+{
+  "name": "Truly Scrumptious",
+  "glass": "rocks",
+  "color": "#ebe7ab",
+  "ingredients": [
+    { "id": "pisco", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "pear-brandy", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-powder", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pisco, lime juice, pineapple syrup and pear brandy with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a little ground cinnamon."
+    ],
+    "de": [
+      "Pisco, Limettensaft, Ananassirup und Birnenbrand mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit etwas gemahlenem Zimt garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/truly-scrumptious-pear-eau-de-vie/"
+}

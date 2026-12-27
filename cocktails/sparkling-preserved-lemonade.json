@@ -1,0 +1,25 @@
+{
+  "name": "Sparkling Preserved Lemonade",
+  "glass": "highball",
+  "color": "#f0efd4",
+  "soft": true,
+  "ingredients": [
+    { "id": "preserved-lemon", "amount": 15, "unit": "g" },
+    { "id": "lemon-juice", "amount": 11, "unit": "ml" },
+    { "id": "tonic-water", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Keep a thin slice of the preserved lemon for the garnish. Mash the rest with the lemon juice in a tall glass.",
+      "Fill the glass with ice, top up with tonic water and stir gently.",
+      "Garnish with the slice of preserved lemon."
+    ],
+    "de": [
+      "Eine dünne Scheibe der Salzzitrone zum Garnieren aufheben. Den Rest mit dem Zitronensaft in einem hohen Glas zerdrücken.",
+      "Das Glas mit Eis füllen, mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit der Scheibe Salzzitrone garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

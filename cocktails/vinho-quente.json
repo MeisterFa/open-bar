@@ -1,0 +1,25 @@
+{
+  "name": "Vinho Quente",
+  "glass": "mug",
+  "color": "#8a1b2e",
+  "ingredients": [
+    { "id": "red-wine", "amount": 165, "unit": "ml" },
+    { "id": "water", "amount": 40, "unit": "ml" },
+    { "id": "sugar", "amount": 16, "unit": "g" },
+    { "id": "clove", "amount": 2, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 0.5, "unit": "piece" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "apple-slice", "amount": 2, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Gently heat the red wine, water, sugar, cloves, cinnamon sticks, orange twists and apple slices in a pot. Don't let it boil.",
+      "Leave it for 10 minutes, then strain into a mug."
+    ],
+    "de": [
+      "Rotwein, Wasser, Zucker, Gewürznelken, Zimtstangen, Orangenzesten und Apfelscheiben in einem Topf langsam erhitzen. Nicht kochen lassen.",
+      "10 Minuten ziehen lassen, dann in einen Becher abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/vinho-quente.json"
+}

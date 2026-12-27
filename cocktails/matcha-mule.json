@@ -1,0 +1,29 @@
+{
+  "name": "Matcha Mule",
+  "glass": "highball",
+  "color": "#e5c580",
+  "ingredients": [
+    { "id": "matcha-powder", "amount": 2, "unit": "g" },
+    { "id": "water", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 180, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Whisk the matcha powder with the warm water until frothy and without lumps.",
+      "Fill a tall glass with ice. Pour in the lime juice and ginger beer.",
+      "Slowly pour the matcha over the back of a spoon so that it floats on top.",
+      "Garnish with a lime slice and mint. Stir before drinking."
+    ],
+    "de": [
+      "Matchapulver mit dem warmen Wasser klümpchenfrei und schaumig rühren.",
+      "Ein hohes Glas mit Eis füllen. Limettensaft und Ginger Beer dazugeben.",
+      "Den Matcha langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht.",
+      "Mit einer Limettenscheibe und Minze garnieren. Vor dem Trinken umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/ac_homecafe/matcha-mule-mocktail"
+}

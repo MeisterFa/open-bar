@@ -1,0 +1,26 @@
+{
+  "name": "Bourbon Mule",
+  "glass": "mug",
+  "color": "#e1bc75",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 120, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a mug with ice. Pour in the bourbon and lime juice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with mint and a lime slice."
+    ],
+    "de": [
+      "Einen Becher mit Eis füllen. Bourbon und Limettensaft dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit Minze und einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/bourbon-mule.json"
+}

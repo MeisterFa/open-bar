@@ -1,0 +1,24 @@
+{
+  "name": "Apertass",
+  "glass": "wine",
+  "color": "#fd8b47",
+  "ingredients": [
+    { "id": "aperol", "amount": 30, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 70, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the Aperol.",
+      "Top up with lemon-lime soda and stir gently.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Aperol dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/apertass.json"
+}

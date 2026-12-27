@@ -1,0 +1,26 @@
+{
+  "name": "Breakfast Martini",
+  "glass": "coupe",
+  "color": "#ece2bd",
+  "ingredients": [
+    { "id": "gin", "amount": 50, "unit": "ml" },
+    { "id": "marmalade", "amount": 7, "unit": "g" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, orange marmalade, lemon juice and Cointreau with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Gin, Orangenmarmelade, Zitronensaft und Cointreau mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/breakfast-martini/"
+}

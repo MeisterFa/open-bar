@@ -1,0 +1,20 @@
+{
+  "name": "Alien Brain Hemorrhage",
+  "glass": "shot",
+  "color": "#b2939a",
+  "ingredients": [
+    { "id": "peach-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 15, "unit": "ml" },
+    { "id": "blue-curacao", "amount": 2, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 2, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Slowly pour the peach liqueur, Irish cream, blue curaçao and grenadine into a shot glass one after the other, over the back of a spoon, so that layers form."
+    ],
+    "de": [
+      "Pfirsichlikör, Irish Cream, Blue Curaçao und Grenadine nacheinander langsam über einen Löffelrücken in ein Shotglas gießen, sodass Schichten entstehen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/alien-brain-hemorrhage.json"
+}

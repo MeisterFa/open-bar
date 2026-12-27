@@ -1,0 +1,27 @@
+{
+  "name": "How Bout Them Salty Apples",
+  "glass": "rocks",
+  "color": "#99562c",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 45, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "cynar", "amount": 15, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 5, "unit": "ml" },
+    { "id": "allspice-dram", "amount": 5, "unit": "ml" },
+    { "id": "apple-slice", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the apple brandy, red vermouth, Cynar, demerara syrup and allspice dram with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with 3 apple slices."
+    ],
+    "de": [
+      "Apfelbrand, roten Wermut, Cynar, Rohrzuckersirup und Pimentlikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit 3 Apfelscheiben garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/how-bout-them-salty-apples"
+}

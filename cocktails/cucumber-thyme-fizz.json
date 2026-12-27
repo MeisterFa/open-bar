@@ -1,0 +1,30 @@
+{
+  "name": "Cucumber Thyme Fizz",
+  "glass": "highball",
+  "color": "#eeedc7",
+  "ingredients": [
+    { "id": "cucumber-slice", "amount": 6, "unit": "piece" },
+    { "id": "thyme-sprig", "amount": 2, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cucumber slices in the shaker. Add 1 thyme sprig and press gently.",
+      "Add the lemon juice and sugar syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with the other thyme sprig."
+    ],
+    "de": [
+      "Gurkenscheiben im Shaker zerdrücken. 1 Thymianzweig dazugeben und leicht andrücken.",
+      "Zitronensaft und Zuckersirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit dem anderen Thymianzweig garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/saxon-paroles-cucumber-thyme-fizz/"
+}

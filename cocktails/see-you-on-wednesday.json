@@ -1,0 +1,30 @@
+{
+  "name": "See You on Wednesday",
+  "glass": "rocks",
+  "color": "#e1e8b1",
+  "ingredients": [
+    { "id": "chili-slice", "amount": 2, "unit": "piece" },
+    { "id": "cilantro-leaf", "amount": 6, "unit": "piece" },
+    { "id": "agave-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "saline-solution", "amount": 0.3, "unit": "ml" },
+    { "id": "chili-salt", "amount": 2, "unit": "g" },
+    { "id": "celery-stalk", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in chili lime salt.",
+      "Shake the chili slices, cilantro leaves, agave syrup, lime juice and salt solution with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with a celery stalk."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Chili-Limetten-Salz tauchen.",
+      "Chilischeiben, Korianderblätter, Agavendicksaft, Limettensaft und Salzlösung mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einer Selleriestange garnieren."
+    ]
+  },
+  "source": "https://www.liquor.com/see-you-on-wednesday-cocktail-recipe-7091325"
+}

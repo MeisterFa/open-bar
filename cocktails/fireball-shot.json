@@ -1,0 +1,17 @@
+{
+  "name": "Fireball Shot",
+  "glass": "shot",
+  "color": "#d2853e",
+  "ingredients": [
+    { "id": "cinnamon-whisky", "amount": 45, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the cinnamon whisky liqueur into a shot glass."
+    ],
+    "de": [
+      "Zimt-Whiskylikör in ein Shotglas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/fireball-shot.json"
+}

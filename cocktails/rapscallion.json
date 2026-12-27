@@ -1,0 +1,25 @@
+{
+  "name": "Rapscallion",
+  "glass": "coupe",
+  "color": "#5c381e",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 37.5, "unit": "ml" },
+    { "id": "pedro-ximenez", "amount": 22.5, "unit": "ml" },
+    { "id": "pernod", "amount": 2.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Scotch whisky, Pedro Ximénez sherry and Pernod with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Scotch Whisky, Pedro-Ximénez-Sherry und Pernod mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/rapscallion/"
+}

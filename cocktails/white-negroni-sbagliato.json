@@ -1,0 +1,26 @@
+{
+  "name": "White Negroni Sbagliato",
+  "glass": "rocks",
+  "color": "#f3e7ae",
+  "ingredients": [
+    { "id": "suze", "amount": 30, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 30, "unit": "ml" },
+    { "id": "prosecco", "amount": 120, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "cucumber-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the Suze and white vermouth.",
+      "Top up with prosecco and stir gently.",
+      "Garnish with an orange twist and a cucumber slice."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Suze und weißen Wermut dazugeben.",
+      "Mit Prosecco auffüllen und kurz umrühren.",
+      "Mit einer Orangenzeste und einer Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/white-negroni-sbagliato/"
+}

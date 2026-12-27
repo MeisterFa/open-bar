@@ -1,0 +1,18 @@
+{
+  "name": "Guayacolita",
+  "glass": "highball",
+  "color": "#6e4318",
+  "ingredients": [
+    { "id": "beer", "amount": 330, "unit": "ml" },
+    { "id": "cola", "amount": 165, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the beer and cola into a chilled tall glass."
+    ],
+    "de": [
+      "Bier und Cola in ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/guayacolita.json"
+}

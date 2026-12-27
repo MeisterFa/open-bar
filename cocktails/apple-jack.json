@@ -1,0 +1,24 @@
+{
+  "name": "Apple Jack",
+  "glass": "highball",
+  "color": "#e4ba56",
+  "ingredients": [
+    { "id": "whiskey", "amount": 50, "unit": "ml" },
+    { "id": "apple-juice", "amount": 150, "unit": "ml" },
+    { "id": "apple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the whiskey.",
+      "Top up with apple juice and stir gently.",
+      "Garnish with an apple slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Whiskey dazugeben.",
+      "Mit Apfelsaft auffüllen und kurz umrühren.",
+      "Mit einer Apfelscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/apple-jack.json"
+}

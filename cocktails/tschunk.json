@@ -1,0 +1,25 @@
+{
+  "name": "Tschunk",
+  "glass": "highball",
+  "color": "#dab157",
+  "ingredients": [
+    { "id": "lime", "amount": 0.5, "unit": "piece" },
+    { "id": "brown-sugar", "amount": 8, "unit": "g" },
+    { "id": "brown-rum", "amount": 40, "unit": "ml" },
+    { "id": "mate-soda", "amount": 200, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lime pieces and brown sugar in the glass.",
+      "Fill the glass with crushed ice, add the brown rum and stir.",
+      "Top up with mate soda and stir gently."
+    ],
+    "de": [
+      "Limettenstücke und braunen Zucker im Glas zerdrücken.",
+      "Das Glas mit Crushed Ice füllen, braunen Rum dazugeben und umrühren.",
+      "Mit Mate-Limonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/tschunk.json"
+}

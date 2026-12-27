@@ -1,0 +1,28 @@
+{
+  "name": "Big Juicy",
+  "glass": "highball",
+  "color": "#cf3c47",
+  "soft": true,
+  "ingredients": [
+    { "id": "cranberry-juice", "amount": 75, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 45, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cranberry juice, pineapple juice, lime juice, sugar syrup and grenadine with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Cranberrysaft, Ananassaft, Limettensaft, Zuckersirup und Grenadine mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.diffordsguide.com/cocktails/recipe/2294/big-juicy"
+}

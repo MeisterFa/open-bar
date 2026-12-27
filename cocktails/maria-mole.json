@@ -1,0 +1,24 @@
+{
+  "name": "Maria Mole",
+  "glass": "coupe",
+  "color": "#cd9366",
+  "ingredients": [
+    { "id": "cognac", "amount": 45, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 37.5, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the cognac and white vermouth with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Cognac und weißen Wermut mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/maria-mole/"
+}

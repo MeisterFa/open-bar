@@ -1,0 +1,24 @@
+{
+  "name": "Red fruit caipirinha",
+  "glass": "rocks",
+  "color": "#c25a61",
+  "ingredients": [
+    { "id": "strawberry", "amount": 3, "unit": "piece" },
+    { "id": "blackberry", "amount": 3, "unit": "piece" },
+    { "id": "raspberry", "amount": 4, "unit": "piece" },
+    { "id": "sugar", "amount": 12, "unit": "g" },
+    { "id": "cachaca", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the strawberries, blackberries, raspberries and sugar in the glass.",
+      "Fill the glass with crushed ice, add the cachaça and stir."
+    ],
+    "de": [
+      "Erdbeeren, Brombeeren, Himbeeren und Zucker im Glas zerdrücken.",
+      "Das Glas mit Crushed Ice füllen, Cachaça dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/caipirinha-red-fruit.json"
+}

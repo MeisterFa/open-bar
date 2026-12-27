@@ -1,0 +1,25 @@
+{
+  "name": "Lost in the Grove",
+  "glass": "rocks",
+  "color": "#db4a55",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 30, "unit": "ml" },
+    { "id": "raspberry-syrup", "amount": 20, "unit": "ml" },
+    { "id": "orange-juice", "amount": 10, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free gin, raspberry syrup and orange juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Alkoholfreien Gin, Himbeersirup und Orangensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/cheerstohappyhour/lost-in-the-grove"
+}

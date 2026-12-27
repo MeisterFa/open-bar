@@ -1,0 +1,23 @@
+{
+  "name": "Capeta",
+  "glass": "highball",
+  "color": "#f5e3b8",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "condensed-milk", "amount": 45, "unit": "ml" },
+    { "id": "honey", "amount": 21, "unit": "g" },
+    { "id": "cinnamon-powder", "amount": 2, "unit": "g" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the vodka, sweetened condensed milk, honey and ground cinnamon with a handful of ice until smooth.",
+      "Pour into a chilled tall glass."
+    ],
+    "de": [
+      "Wodka, gezuckerte Kondensmilch, Honig und gemahlenen Zimt mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/capeta.json"
+}

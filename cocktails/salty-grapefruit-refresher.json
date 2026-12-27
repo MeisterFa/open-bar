@@ -1,0 +1,29 @@
+{
+  "name": "Salty Grapefruit Refresher",
+  "glass": "highball",
+  "color": "#f7bda1",
+  "ingredients": [
+    { "id": "preserved-lemon", "amount": 4, "unit": "g" },
+    { "id": "grapefruit-juice", "amount": 90, "unit": "ml" },
+    { "id": "lime-juice", "amount": 5, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the preserved lemon in the glass.",
+      "Fill the glass with ice, add the grapefruit juice and lime juice and stir.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a grapefruit slice and a lime slice."
+    ],
+    "de": [
+      "Salzzitrone im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Grapefruitsaft und Limettensaft dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Grapefruitscheibe und einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://blog.sectionyellow.com/mocktail-recipes/"
+}

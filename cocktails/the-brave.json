@@ -1,0 +1,24 @@
+{
+  "name": "The Brave",
+  "glass": "wine",
+  "color": "#784628",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "tequila-blanco", "amount": 30, "unit": "ml" },
+    { "id": "amaro-averna", "amount": 15, "unit": "ml" },
+    { "id": "dry-curacao", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the mezcal, white tequila, Averna and dry curaçao and stir.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Mezcal, weißen Tequila, Averna und Dry Curaçao dazugeben und umrühren.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/the-brave-a-split-base-agave-spirits-cocktail/"
+}

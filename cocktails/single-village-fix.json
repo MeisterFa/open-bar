@@ -1,0 +1,22 @@
+{
+  "name": "Single Village Fix",
+  "glass": "coupe",
+  "color": "#eae5a9",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, lime juice and pineapple syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Mezcal, Limettensaft und Ananassirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/single-village-fix/"
+}

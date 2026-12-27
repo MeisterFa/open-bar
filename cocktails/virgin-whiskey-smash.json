@@ -1,0 +1,25 @@
+{
+  "name": "Virgin Whiskey Smash",
+  "glass": "rocks",
+  "color": "#d2995f",
+  "ingredients": [
+    { "id": "lemon", "amount": 0.5, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "alcohol-free-whiskey", "amount": 60, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lemon pieces in the shaker. Add the mint leaves and press gently.",
+      "Add the alcohol-free whiskey and sugar syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice."
+    ],
+    "de": [
+      "Zitronenstücke im Shaker zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Alkoholfreien Whiskey und Zuckersirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/whiskey-smash"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Raspberry Grapefruit Mocktail",
+  "glass": "highball",
+  "color": "#f1e6d1",
+  "ingredients": [
+    { "id": "raspberry", "amount": 11, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "grapefruit-soda", "amount": 90, "unit": "ml" },
+    { "id": "tonic-water", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the raspberries in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with ice, add the lemon juice and stir.",
+      "Top up with grapefruit soda and tonic water and stir gently.",
+      "Garnish with a raspberry."
+    ],
+    "de": [
+      "Himbeeren im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen, Zitronensaft dazugeben und umrühren.",
+      "Mit Grapefruitlimonade und Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Himbeere garnieren."
+    ]
+  },
+  "source": "https://alwaysusebutter.com/sparkling-raspberry-grapefruit-mocktail/"
+}

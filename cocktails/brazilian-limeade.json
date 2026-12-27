@@ -1,0 +1,24 @@
+{
+  "name": "Brazilian Limeade",
+  "glass": "highball",
+  "color": "#f3eed9",
+  "soft": true,
+  "ingredients": [
+    { "id": "lime", "amount": 1, "unit": "piece" },
+    { "id": "condensed-milk", "amount": 30, "unit": "ml" },
+    { "id": "sugar", "amount": 6, "unit": "g" },
+    { "id": "water", "amount": 240, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the lime pieces, sweetened condensed milk, sugar and water until smooth.",
+      "Strain through a fine sieve into a tall glass filled with ice."
+    ],
+    "de": [
+      "Limettenstücke, gezuckerte Kondensmilch, Zucker und Wasser fein mixen.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/brazilian-limeade.json"
+}

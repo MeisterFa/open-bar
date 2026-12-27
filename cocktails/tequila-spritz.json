@@ -1,0 +1,27 @@
+{
+  "name": "Tequila Spritz",
+  "glass": "wine",
+  "color": "#e37340",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 50, "unit": "ml" },
+    { "id": "aperol", "amount": 33.8, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 33.8, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 0.2, "unit": "ml" },
+    { "id": "tonic-water", "amount": 70, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Mix the white tequila, Aperol, red vermouth and orange bitters in a bottle for all your drinks at once and put it in the freezer. The amounts are for one drink.",
+      "Pour into a wine glass filled with ice and top up with tonic water.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Weißen Tequila, Aperol, roten Wermut und Orangen-Bitters gleich für alle Drinks in einer Flasche mischen und ins Gefrierfach legen. Die Mengen gelten für einen Drink.",
+      "In ein Weinglas mit Eis gießen und mit Tonic Water auffüllen.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/tequila-spritz-a-freezer-door-cocktail/"
+}

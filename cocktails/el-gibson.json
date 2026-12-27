@@ -1,0 +1,25 @@
+{
+  "name": "El Gibson",
+  "glass": "coupe",
+  "color": "#efead4",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 22.5, "unit": "ml" },
+    { "id": "onion-brine", "amount": 15, "unit": "ml" },
+    { "id": "cocktail-onion", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, white vermouth and onion brine with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a cocktail onion."
+    ],
+    "de": [
+      "Mezcal, weißen Wermut und Zwiebellake mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Perlzwiebel garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/el-gibson-mezcal-gibson/"
+}

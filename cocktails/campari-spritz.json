@@ -1,0 +1,25 @@
+{
+  "name": "Campari Spritz",
+  "glass": "wine",
+  "color": "#ff4d3f",
+  "ingredients": [
+    { "id": "campari", "amount": 60, "unit": "ml" },
+    { "id": "prosecco", "amount": 90, "unit": "ml" },
+    { "id": "soda-water", "amount": 30, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the Campari.",
+      "Top up with prosecco and soda water and stir gently.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Campari dazugeben.",
+      "Mit Prosecco und Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/campari-spritz/data.json"
+}

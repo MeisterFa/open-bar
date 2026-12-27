@@ -1,0 +1,29 @@
+{
+  "name": "Heat Wave",
+  "glass": "rocks",
+  "color": "#e4e9bc",
+  "ingredients": [
+    { "id": "chili-salt", "amount": 2, "unit": "g" },
+    { "id": "chili-slice", "amount": 3, "unit": "piece" },
+    { "id": "basil-leaf", "amount": 1, "unit": "piece" },
+    { "id": "alcohol-free-tequila", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Put the chili slices and the basil leaf in the shaker, pour the alcohol-free tequila alternative over them and leave for 15 minutes. The longer it stands, the hotter it gets.",
+      "Moisten the rim of the glass with lime and dip it in chili lime salt.",
+      "Add the lime juice and agave syrup to the shaker and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into the tumbler filled with ice."
+    ],
+    "de": [
+      "Chilischeiben und Basilikumblatt in den Shaker geben, mit der alkoholfreien Tequila-Alternative übergießen und 15 Minuten ziehen lassen. Je länger, desto schärfer.",
+      "Den Glasrand mit Limette befeuchten und in Chili-Limetten-Salz tauchen.",
+      "Limettensaft und Agavendicksaft in den Shaker geben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in den Tumbler mit Eis gießen."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/heat-wave-aka-spicy-marg"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Grapefruit Shrub Soda",
+  "glass": "highball",
+  "color": "#ecedde",
+  "ingredients": [
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "sugar", "amount": 17, "unit": "g" },
+    { "id": "apple-cider-vinegar", "amount": 20, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "A few days before, cut up the grapefruit, mix it with the sugar and leave it in the fridge for a day. It is easiest to make a big jar for all drinks.",
+      "Stir in the vinegar, let it stand for another day or two, then press through a sieve.",
+      "Fill a tall glass with ice, pour in the grapefruit shrub and top up with soda water. Stir gently."
+    ],
+    "de": [
+      "Ein paar Tage vorher die Grapefruit klein schneiden, mit dem Zucker mischen und einen Tag in den Kühlschrank stellen. Am einfachsten gleich ein großes Glas für alle Drinks ansetzen.",
+      "Den Essig einrühren, noch ein bis zwei Tage ziehen lassen, dann durch ein Sieb drücken.",
+      "Ein hohes Glas mit Eis füllen, den Grapefruit-Shrub dazugeben und mit Sodawasser auffüllen. Kurz umrühren."
+    ]
+  },
+  "source": "https://www.thelittleepicurean.com/2018/01/grapefruit-shrub.html"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Matcha Peach Daiquiri",
+  "glass": "wine",
+  "color": "#e9e9c5",
+  "ingredients": [
+    { "id": "peach-slice", "amount": 10, "unit": "piece" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "water", "amount": 120, "unit": "ml" },
+    { "id": "matcha-powder", "amount": 1, "unit": "g" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Whisk the matcha powder with a small splash of the water until there are no lumps.",
+      "Blend the peach slices, lime juice, agave syrup and the rest of the water with a handful of ice until thick and smooth. Frozen peach works best.",
+      "Pour into a chilled wine glass, pour the matcha over it and stir it in at the table."
+    ],
+    "de": [
+      "Matchapulver mit einem kleinen Schuss vom Wasser klümpchenfrei verrühren.",
+      "Pfirsichspalten, Limettensaft, Agavensirup und das restliche Wasser mit einer Handvoll Eis dickflüssig und fein mixen. Am besten klappt es mit gefrorenem Pfirsich.",
+      "In ein gekühltes Weinglas gießen, den Matcha darübergießen und erst beim Trinken unterrühren."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

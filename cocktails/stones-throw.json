@@ -1,0 +1,27 @@
+{
+  "name": "Stone’s Throw",
+  "glass": "coupe",
+  "color": "#8a5d37",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "cynar", "amount": 30, "unit": "ml" },
+    { "id": "orange-curacao", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, Cynar, orange curaçao, lemon juice and mint leaves with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Gin, Cynar, Orange Curaçao, Zitronensaft und Minzblätter mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/stones-throw-from-juniper-and-ivy/"
+}

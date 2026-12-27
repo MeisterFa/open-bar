@@ -1,0 +1,26 @@
+{
+  "name": "Korean Green Plum Cooler",
+  "glass": "highball",
+  "color": "#e1dbb0",
+  "soft": true,
+  "ingredients": [
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "lemon-slice", "amount": 3, "unit": "piece" },
+    { "id": "green-plum-syrup", "amount": 45, "unit": "ml" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lemon slices in the glass. Add the rosemary sprig and press gently.",
+      "Fill the glass with ice and add the green plum syrup.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Zitronenscheiben im Glas zerdrücken. Rosmarinzweig dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen und den Pflaumensirup dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/colorful.palate/korean-green-plum-maesil-iced-tea"
+}

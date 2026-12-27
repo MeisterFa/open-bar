@@ -1,0 +1,27 @@
+{
+  "name": "Going Out West",
+  "glass": "rocks",
+  "color": "#7f4625",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "mezcal", "amount": 15, "unit": "ml" },
+    { "id": "amaro-averna", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the rye whiskey, mezcal, Averna, sugar syrup and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Rye Whiskey, Mezcal, Averna, Zuckersirup und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/1c6ddka/going_out_west/"
+}

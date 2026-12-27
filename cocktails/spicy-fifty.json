@@ -1,0 +1,27 @@
+{
+  "name": "Spicy Fifty",
+  "glass": "martini",
+  "color": "#e8eac6",
+  "classic": true,
+  "ingredients": [
+    { "id": "vodka", "amount": 50, "unit": "ml" },
+    { "id": "st-germain", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 10, "unit": "ml" },
+    { "id": "chili-slice", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, elderflower liqueur, lime juice, honey syrup and chili slices with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled martini glass.",
+      "Garnish with a chili slice."
+    ],
+    "de": [
+      "Wodka, Holunderblütenlikör, Limettensaft, Honigsirup und Chilischeiben mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein gekühltes Martiniglas gießen.",
+      "Mit einer Chilischeibe garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/spicy-fifty/"
+}

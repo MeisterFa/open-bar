@@ -1,0 +1,25 @@
+{
+  "name": "Nigerian Chapman",
+  "glass": "highball",
+  "color": "#f16a3f",
+  "ingredients": [
+    { "id": "grenadine-syrup", "amount": 30, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 5, "unit": "ml" },
+    { "id": "orange-soda", "amount": 90, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 90, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "cucumber-slice", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the grenadine, Angostura bitters, orange soda and lemon-lime soda and stir.",
+      "Garnish with an orange slice and 2 cucumber slices."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Grenadine, Angostura Bitters, Orangenlimonade und Zitronenlimonade dazugeben und umrühren.",
+      "Mit einer Orangenscheibe und 2 Gurkenscheiben garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/nigerian-chapman.json"
+}

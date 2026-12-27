@@ -1,0 +1,27 @@
+{
+  "name": "Virgin Raspberry Painkiller",
+  "glass": "rocks",
+  "color": "#f0a873",
+  "ingredients": [
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "raspberry-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pineapple juice, orange juice, cream of coconut, lime juice and raspberry syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Ananassaft, Orangensaft, Cream of Coconut, Limettensaft und Himbeersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/raspberry-booze-free-painkiller/"
+}

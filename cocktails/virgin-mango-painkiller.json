@@ -1,0 +1,27 @@
+{
+  "name": "Virgin Mango Painkiller",
+  "glass": "rocks",
+  "color": "#f7b555",
+  "ingredients": [
+    { "id": "alcohol-free-rum", "amount": 45, "unit": "ml" },
+    { "id": "mango-juice", "amount": 45, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 30, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free rum, mango nectar, orange juice and cream of coconut with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange slice and a little ground nutmeg."
+    ],
+    "de": [
+      "Alkoholfreien Rum, Mangonektar, Orangensaft und Cream of Coconut mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenscheibe und etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/mango-painkiller"
+}

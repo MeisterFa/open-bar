@@ -1,0 +1,27 @@
+{
+  "name": "Best Friend",
+  "glass": "rocks",
+  "color": "#f78e53",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "campari", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, Campari, pineapple juice, lime juice and cinnamon syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a pineapple slice."
+    ],
+    "de": [
+      "Mezcal, Campari, Ananassaft, Limettensaft und Zimtsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2026/04/best-friend.html"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Dom Pedro",
+  "glass": "rocks",
+  "color": "#ebd4b3",
+  "ingredients": [
+    { "id": "amarula", "amount": 50, "unit": "ml" },
+    { "id": "hazelnut-liqueur", "amount": 25, "unit": "ml" },
+    { "id": "ice-cream", "amount": 100, "unit": "g" },
+    { "id": "cream-of-coconut", "amount": 25, "unit": "ml" },
+    { "id": "cinnamon-powder", "amount": 0.2, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the marula cream liqueur, hazelnut liqueur, vanilla ice cream, cream of coconut and ground cinnamon until smooth.",
+      "Pour into a chilled tumbler."
+    ],
+    "de": [
+      "Marula-Sahnelikör, Haselnusslikör, Vanilleeis, Cream of Coconut und gemahlenen Zimt fein mixen.",
+      "In einen gekühlten Tumbler gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/dom-pedro.json"
+}

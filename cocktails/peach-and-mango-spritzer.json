@@ -1,0 +1,32 @@
+{
+  "name": "Peach and Mango Spritzer",
+  "glass": "highball",
+  "color": "#f3daa7",
+  "ingredients": [
+    { "id": "mango", "amount": 30, "unit": "g" },
+    { "id": "peach-slice", "amount": 2, "unit": "piece" },
+    { "id": "sugar", "amount": 42, "unit": "g" },
+    { "id": "chamomile-tea", "amount": 50, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ginger-slice", "amount": 2, "unit": "piece" },
+    { "id": "turmeric-powder", "amount": 0.1, "unit": "g" },
+    { "id": "salt", "amount": 0.1, "unit": "g" },
+    { "id": "white-wine-vinegar", "amount": 12.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 4, "unit": "ml" },
+    { "id": "soda-water", "amount": 220, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, brew the chamomile tea and heat it with the lemon peel, sugar, turmeric and salt until the sugar has dissolved. Let it stand for 30 minutes and strain. It is easiest to make enough for all drinks at once.",
+      "Simmer the mango, peach and ginger in it for 20 minutes and let it stand for another 30 minutes. Blend, strain and stir in the vinegar and lemon juice.",
+      "Fill a tall glass with ice, pour in the cold fruit syrup and top up with soda water. Stir gently."
+    ],
+    "de": [
+      "Vorher den Kamillentee aufbrühen und mit Zitronenschale, Zucker, Kurkuma und Salz erhitzen, bis der Zucker gelöst ist. 30 Minuten ziehen lassen und abseihen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Mango, Pfirsich und Ingwer darin 20 Minuten köcheln und noch einmal 30 Minuten ziehen lassen. Mixen, abseihen und Essig und Zitronensaft einrühren.",
+      "Ein hohes Glas mit Eis füllen, den kalten Fruchtsirup dazugeben und mit Sodawasser auffüllen. Kurz umrühren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

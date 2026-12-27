@@ -1,0 +1,25 @@
+{
+  "name": "Hot Spiced Apple Cider",
+  "glass": "mug",
+  "color": "#e9c658",
+  "soft": true,
+  "ingredients": [
+    { "id": "apple-juice", "amount": 250, "unit": "ml" },
+    { "id": "allspice-berry", "amount": 4, "unit": "piece" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "clove", "amount": 0.25, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 0.25, "unit": "piece" },
+    { "id": "vanilla-extract", "amount": 1, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Slowly warm cloudy apple juice with the allspice, nutmeg, clove, cinnamon stick and vanilla for about an hour. It must not boil. It is easiest to make enough for all drinks at once.",
+      "Strain into a mug and serve warm."
+    ],
+    "de": [
+      "Naturtrüben Apfelsaft mit Piment, Muskat, Gewürznelke, Zimtstange und Vanille etwa eine Stunde sanft erwärmen. Er darf nicht kochen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "In einen Becher abseihen und warm servieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

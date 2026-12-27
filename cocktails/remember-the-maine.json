@@ -1,0 +1,26 @@
+{
+  "name": "Remember the Maine",
+  "glass": "coupe",
+  "color": "#b1472f",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 60, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "cherry-heering", "amount": 10, "unit": "ml" },
+    { "id": "absinthe", "amount": 1, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the rye whiskey, red vermouth, Cherry Heering and absinthe with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Rye Whiskey, roten Wermut, Cherry Heering und Absinth mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/remember-the-maine/"
+}

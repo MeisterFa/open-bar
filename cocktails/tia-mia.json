@@ -1,0 +1,29 @@
+{
+  "name": "Tia Mia",
+  "glass": "rocks",
+  "color": "#dfc998",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 30, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, Jamaican rum, Cointreau, almond syrup and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lime slice, mint and an edible flower."
+    ],
+    "de": [
+      "Mezcal, Jamaika-Rum, Cointreau, Mandelsirup und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Limettenscheibe, Minze und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://www.liquor.com/tia-mia-cocktail-recipe-7484869"
+}

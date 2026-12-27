@@ -1,0 +1,26 @@
+{
+  "name": "Hibiscus Pineapple Refresher",
+  "glass": "highball",
+  "color": "#c3424d",
+  "soft": true,
+  "ingredients": [
+    { "id": "hibiscus-tea", "amount": 120, "unit": "ml" },
+    { "id": "coconut-water", "amount": 120, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 60, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 10, "unit": "ml" },
+    { "id": "lime-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "salt", "amount": 0.3, "unit": "g" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the hibiscus tea strong in advance and let it go cold.",
+      "Fill a tall glass with ice. Pour in the hibiscus tea, coconut water, pineapple juice, honey syrup, lime juice and salt and stir."
+    ],
+    "de": [
+      "Hibiskustee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Ein hohes Glas mit Eis füllen. Hibiskustee, Kokoswasser, Ananassaft, Honigsirup, Limettensaft und Salz dazugeben und umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/alexinherkitchen/hibiscus-pineapple-electrolyte-refresher"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Cherry Lime Rickey",
+  "glass": "highball",
+  "color": "#c7485c",
+  "soft": true,
+  "ingredients": [
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "cherry-syrup", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with crushed ice. Pour in the lime juice and cherry syrup.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Crushed Ice füllen. Limettensaft und Kirschsirup dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/sipn-sodas-cherry-lime-rickey/"
+}

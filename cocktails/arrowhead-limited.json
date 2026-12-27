@@ -1,0 +1,26 @@
+{
+  "name": "Arrowhead Limited",
+  "glass": "highball",
+  "color": "#e76f38",
+  "ingredients": [
+    { "id": "mezcal", "amount": 15, "unit": "ml" },
+    { "id": "campari", "amount": 15, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "beer", "amount": 90, "unit": "ml" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the mezcal, Campari and red vermouth.",
+      "Top up with beer and stir gently.",
+      "Garnish with a grapefruit slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Mezcal, Campari und roten Wermut dazugeben.",
+      "Mit Bier auffüllen und kurz umrühren.",
+      "Mit einer Grapefruitscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/arrowhead-limited/"
+}

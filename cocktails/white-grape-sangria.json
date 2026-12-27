@@ -1,0 +1,28 @@
+{
+  "name": "White Grape Sangria",
+  "glass": "wine",
+  "color": "#eeedd9",
+  "soft": true,
+  "ingredients": [
+    { "id": "white-grape-juice", "amount": 120, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "pear-slice", "amount": 1, "unit": "piece" },
+    { "id": "apple-slice", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the white grape juice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with an orange slice, a pear slice, an apple slice and a cinnamon stick."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Traubensaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Orangenscheibe, einer Birnenscheibe, einer Apfelscheibe und einer Zimtstange garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/therainboweatery/fruity-sangria-with-grape-juice"
+}

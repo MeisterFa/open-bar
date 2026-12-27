@@ -1,0 +1,24 @@
+{
+  "name": "Virgin Aperitif Sour",
+  "glass": "coupe",
+  "color": "#f88867",
+  "ingredients": [
+    { "id": "alcohol-free-aperitif", "amount": 45, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "aquafaba", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free bitter aperitif, sugar syrup, grapefruit juice, lime juice and aquafaba hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Alkoholfreien Bitter-Aperitif, Zuckersirup, Grapefruitsaft, Limettensaft und Aquafaba ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/aperitif-sour"
+}

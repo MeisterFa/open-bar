@@ -1,0 +1,26 @@
+{
+  "name": "Hundred Acre Wood",
+  "glass": "rocks",
+  "color": "#ba8048",
+  "ingredients": [
+    { "id": "smoked-tea", "amount": 90, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the smoked tea strong in advance and let it go cold.",
+      "Shake the smoked black tea, pineapple juice, honey syrup, lime juice and cream of coconut with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Rauchtee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Rauchtee, Ananassaft, Honigsirup, Limettensaft und Cream of Coconut mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/hundred-acre-wood-a-spirit-free-tea-cocktail/"
+}

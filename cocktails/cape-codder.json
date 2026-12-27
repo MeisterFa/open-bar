@@ -1,0 +1,22 @@
+{
+  "name": "Cape Codder",
+  "glass": "highball",
+  "color": "#c81f3d",
+  "ingredients": [
+    { "id": "vodka", "amount": 60, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 120, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka and cranberry juice and stir.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka und Cranberrysaft dazugeben und umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/cape-codder.json"
+}

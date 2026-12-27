@@ -1,0 +1,29 @@
+{
+  "name": "Roman Holiday",
+  "glass": "rocks",
+  "color": "#955033",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "amaro-averna", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "cold-brew-coffee", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, Averna, Campari, pineapple juice, lime juice and cold brew coffee with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with a pineapple slice and a cinnamon stick."
+    ],
+    "de": [
+      "Gin, Averna, Campari, Ananassaft, Limettensaft und Cold-Brew-Kaffee mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit einer Ananasscheibe und einer Zimtstange garnieren."
+    ]
+  },
+  "source": "https://www.tastingtable.com/1494377/roman-holiday-cocktail-a-jungle-bird-twist-recipe/"
+}

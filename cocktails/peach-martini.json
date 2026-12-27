@@ -1,0 +1,27 @@
+{
+  "name": "Peach Martini",
+  "glass": "martini",
+  "color": "#f7be64",
+  "ingredients": [
+    { "id": "peach-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "triple-sec", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "peach-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the peach liqueur, vodka, orange juice, triple sec and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a peach slice."
+    ],
+    "de": [
+      "Pfirsichlikör, Wodka, Orangensaft, Triple Sec und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Pfirsichspalte garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/peach-martini.json"
+}

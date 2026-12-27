@@ -1,0 +1,27 @@
+{
+  "name": "Absinthe Colada",
+  "glass": "highball",
+  "color": "#d1e09a",
+  "ingredients": [
+    { "id": "absinthe", "amount": 30, "unit": "ml" },
+    { "id": "rhum-agricole", "amount": 15, "unit": "ml" },
+    { "id": "coconut-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "creme-de-menthe", "amount": 5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the absinthe, rhum agricole, coconut syrup, crème de menthe and pineapple juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Absinth, Rhum Agricole, Kokossirup, Pfefferminzlikör und Ananassaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/absinthe-colada"
+}

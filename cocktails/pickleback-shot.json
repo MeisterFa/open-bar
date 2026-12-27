@@ -1,0 +1,18 @@
+{
+  "name": "Pickleback Shot",
+  "glass": "shot",
+  "color": "#dcb078",
+  "ingredients": [
+    { "id": "whiskey", "amount": 45, "unit": "ml" },
+    { "id": "pickle-brine", "amount": 45, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the whiskey and pickle brine into a shot glass."
+    ],
+    "de": [
+      "Whiskey und Gurkenwasser in ein Shotglas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/pickleback-shot.json"
+}

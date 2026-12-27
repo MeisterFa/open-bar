@@ -1,0 +1,30 @@
+{
+  "name": "Thief of Hearts",
+  "glass": "coupe",
+  "color": "#e1b679",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 15, "unit": "ml" },
+    { "id": "maraschino", "amount": 7.5, "unit": "ml" },
+    { "id": "pear-brandy", "amount": 7.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 5, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 1, "unit": "ml" },
+    { "id": "islay-scotch-whiskey", "amount": 0.3, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Scotch whisky, dry vermouth, apple brandy, maraschino liqueur, pear brandy, honey syrup, orange bitters and Islay Scotch whisky with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a cucumber slice."
+    ],
+    "de": [
+      "Scotch Whisky, trockenen Wermut, Apfelbrand, Maraschinolikör, Birnenbrand, Honigsirup, Orangen-Bitters und Islay Scotch Whisky mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/thief-of-hearts-winter-cocktail/"
+}

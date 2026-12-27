@@ -1,0 +1,26 @@
+{
+  "name": "Island Time",
+  "glass": "rocks",
+  "color": "#d85e37",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 15, "unit": "ml" },
+    { "id": "creme-de-banane", "amount": 15, "unit": "ml" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the dark rum, red vermouth, Campari and banana liqueur with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lime twist."
+    ],
+    "de": [
+      "Dunklen Rum, roten Wermut, Campari und Bananenlikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Limettenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/island-time-a-rum-negroni/"
+}

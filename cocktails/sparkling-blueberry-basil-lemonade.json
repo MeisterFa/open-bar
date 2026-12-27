@@ -1,0 +1,26 @@
+{
+  "name": "Sparkling Blueberry Basil Lemonade",
+  "glass": "highball",
+  "color": "#846d99",
+  "soft": true,
+  "ingredients": [
+    { "id": "blueberry-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 40, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "basil-leaf", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the blueberry syrup and lemon juice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with basil leaves."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Heidelbeersirup und Zitronensaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit Basilikumblättern garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/chlo.peters/sparkling-blueberry-lemonade-with-basil"
+}

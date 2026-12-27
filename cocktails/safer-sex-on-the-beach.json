@@ -1,0 +1,26 @@
+{
+  "name": "Safer Sex on the Beach",
+  "glass": "highball",
+  "color": "#dd5742",
+  "soft": true,
+  "ingredients": [
+    { "id": "orange-juice", "amount": 80, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 80, "unit": "ml" },
+    { "id": "peach-juice", "amount": 40, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the orange juice, cranberry juice and peach nectar with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Orangensaft, Cranberrysaft und Pfirsichnektar mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.fuersie.de/kochen-backen/sex-beach-alkoholfrei-15485.html"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Daiquiri #4",
+  "glass": "coupe",
+  "color": "#e7e8b7",
+  "ingredients": [
+    { "id": "white-rum", "amount": 45, "unit": "ml" },
+    { "id": "maraschino", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar", "amount": 2, "unit": "g" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the white rum, maraschino liqueur, lime juice and sugar with a handful of ice until smooth.",
+      "Pour into a chilled coupe glass."
+    ],
+    "de": [
+      "Weißen Rum, Maraschinolikör, Limettensaft und Zucker mit einer Handvoll Eis fein mixen.",
+      "In eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/daiquiri-4-daiquiri-floridita-hemingway-daiquiri/"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Lemon drop Martini",
+  "glass": "martini",
+  "color": "#f4ecc1",
+  "classic": true,
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "triple-sec", "amount": 20, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lemon and dip it in sugar.",
+      "Shake the vodka, triple sec and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Den Glasrand mit Zitrone befeuchten und in Zucker tauchen.",
+      "Wodka, Triple Sec und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/lemon-drop-martini/"
+}

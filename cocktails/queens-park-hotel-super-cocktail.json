@@ -1,0 +1,27 @@
+{
+  "name": "Queen's Park Hotel Super Cocktail",
+  "glass": "coupe",
+  "color": "#d94f4b",
+  "ingredients": [
+    { "id": "white-rum", "amount": 45, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, red vermouth, grenadine, lime juice and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lime twist."
+    ],
+    "de": [
+      "Weißen Rum, roten Wermut, Grenadine, Limettensaft und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Limettenzeste garnieren."
+    ]
+  },
+  "source": "https://www.cocktailexplorer.co/cocktails/queens-park-hotel-super-cocktail/anders-erickson/"
+}

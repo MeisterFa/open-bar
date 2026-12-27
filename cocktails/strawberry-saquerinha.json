@@ -1,0 +1,22 @@
+{
+  "name": "Strawberry Saquerinha",
+  "glass": "rocks",
+  "color": "#eb8685",
+  "ingredients": [
+    { "id": "strawberry", "amount": 6, "unit": "piece" },
+    { "id": "sugar", "amount": 8, "unit": "g" },
+    { "id": "sake", "amount": 75, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the strawberries and sugar in the glass.",
+      "Fill the glass with crushed ice, add the sake and stir."
+    ],
+    "de": [
+      "Erdbeeren und Zucker im Glas zerdrücken.",
+      "Das Glas mit Crushed Ice füllen, Sake dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/strawberry-saquerinha.json"
+}

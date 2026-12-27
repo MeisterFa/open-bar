@@ -1,0 +1,26 @@
+{
+  "name": "Jungle Spritz",
+  "glass": "wine",
+  "color": "#fe5b42",
+  "ingredients": [
+    { "id": "prosecco", "amount": 90, "unit": "ml" },
+    { "id": "campari", "amount": 45, "unit": "ml" },
+    { "id": "soda-water", "amount": 50, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the Campari and pineapple juice.",
+      "Top up with prosecco and soda water and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Campari und Ananassaft dazugeben.",
+      "Mit Prosecco und Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/jungle-spritz"
+}

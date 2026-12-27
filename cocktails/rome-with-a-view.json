@@ -1,0 +1,29 @@
+{
+  "name": "Rome With a View",
+  "glass": "highball",
+  "color": "#f76f5b",
+  "ingredients": [
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 100, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Campari, dry vermouth, lime juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Campari, trockenen Wermut, Limettensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/rome-with-a-view/"
+}

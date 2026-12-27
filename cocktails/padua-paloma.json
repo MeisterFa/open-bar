@@ -1,0 +1,29 @@
+{
+  "name": "Padua Paloma",
+  "glass": "highball",
+  "color": "#f9a475",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "aperol", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 90, "unit": "ml" },
+    { "id": "soda-water", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the white tequila, Aperol, lime juice and grapefruit juice with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a grapefruit slice."
+    ],
+    "de": [
+      "Weißen Tequila, Aperol, Limettensaft und Grapefruitsaft mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Grapefruitscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/padua-paloma/"
+}

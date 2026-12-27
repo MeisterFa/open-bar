@@ -1,0 +1,23 @@
+{
+  "name": "Brasserie Special",
+  "glass": "coupe",
+  "color": "#e8b157",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "cointreau", "amount": 22.5, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, lemon juice, Cointreau and passion fruit syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Bourbon, Zitronensaft, Cointreau und Maracujasirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/brasserie-special"
+}

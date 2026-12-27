@@ -1,0 +1,26 @@
+{
+  "name": "Virgin Colada",
+  "glass": "highball",
+  "color": "#fdea99",
+  "ingredients": [
+    { "id": "pineapple-juice", "amount": 120, "unit": "ml" },
+    { "id": "coconut-milk", "amount": 40, "unit": "ml" },
+    { "id": "cream", "amount": 20, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pineapple juice, coconut milk and cream with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a pineapple slice and a cocktail cherry."
+    ],
+    "de": [
+      "Ananassaft, Kokosmilch und Sahne mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Ananasscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.party-spiele.com/cocktails/virgin-colada/"
+}

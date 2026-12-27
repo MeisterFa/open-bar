@@ -1,0 +1,23 @@
+{
+  "name": "Rusty Nail",
+  "glass": "rocks",
+  "color": "#da9c49",
+  "classic": true,
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "drambuie", "amount": 25, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the Scotch whisky and Drambuie and stir.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Scotch Whisky und Drambuie dazugeben und umrühren.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/rusty-nail/"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Save the Robots",
+  "glass": "rocks",
+  "color": "#7d4f27",
+  "ingredients": [
+    { "id": "gin", "amount": 37.5, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 15, "unit": "ml" },
+    { "id": "cynar", "amount": 22.5, "unit": "ml" },
+    { "id": "yellow-chartreuse", "amount": 15, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 1, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, apple brandy, Cynar, yellow Chartreuse and orange bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Gin, Apfelbrand, Cynar, gelbe Chartreuse und Orangen-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2025/12/save-robots.html"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Thad Vogler’s El Presidente",
+  "glass": "martini",
+  "color": "#ea7c76",
+  "ingredients": [
+    { "id": "white-rum", "amount": 60, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "cointreau", "amount": 5, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the white rum, white vermouth, grenadine, Cointreau and orange bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Weißen Rum, weißen Wermut, Grenadine, Cointreau und Orangen-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/thad-voglers-el-presidente/"
+}

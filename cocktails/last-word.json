@@ -1,0 +1,27 @@
+{
+  "name": "Last word",
+  "glass": "coupe",
+  "color": "#d2e1a1",
+  "classic": true,
+  "ingredients": [
+    { "id": "gin", "amount": 22.5, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "maraschino", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, green Chartreuse, maraschino liqueur and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Gin, grüne Chartreuse, Maraschinolikör und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/last-word/"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Halekulani",
+  "glass": "coupe",
+  "color": "#e6914e",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "orange-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, demerara syrup, grenadine, orange juice, lemon juice, Angostura bitters and pineapple juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a pineapple slice."
+    ],
+    "de": [
+      "Bourbon, Rohrzuckersirup, Grenadine, Orangensaft, Zitronensaft, Angostura Bitters und Ananassaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://tuxedono2.com/halekulani-cocktail-recipe"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Baltimore Southside",
+  "glass": "rocks",
+  "color": "#f3ecc4",
+  "ingredients": [
+    { "id": "white-rum", "amount": 60, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 14, "unit": "piece" },
+    { "id": "soda-water", "amount": 50, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, lemon juice, sugar syrup and mint leaves with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon slice and mint."
+    ],
+    "de": [
+      "Weißen Rum, Zitronensaft, Zuckersirup und Minzblätter mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe und Minze garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/aaron-josephs-southside/"
+}

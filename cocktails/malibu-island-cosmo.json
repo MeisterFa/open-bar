@@ -1,0 +1,26 @@
+{
+  "name": "Malibu Island Cosmo",
+  "glass": "martini",
+  "color": "#c64252",
+  "ingredients": [
+    { "id": "coconut-rum", "amount": 45, "unit": "ml" },
+    { "id": "lemon-vodka", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "pomegranate-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the coconut rum, lemon vodka, lime juice and pomegranate juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Kokoslikör mit Rum, Zitronen-Wodka, Limettensaft und Granatapfelsaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/malibu-island-cosmo.json"
+}

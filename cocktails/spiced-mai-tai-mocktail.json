@@ -1,0 +1,29 @@
+{
+  "name": "Spiced Mai Tai Mocktail",
+  "glass": "rocks",
+  "color": "#ecb150",
+  "ingredients": [
+    { "id": "spiced-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orange-juice", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the spiced syrup, boil equal parts sugar and water with a cinnamon stick, a few cloves and a star anise. Let it stand for 30 minutes, then strain.",
+      "Shake the spiced syrup, orange juice, pineapple juice, lime juice and almond syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Für den Gewürzsirup gleich viel Zucker und Wasser mit einer Zimtstange, ein paar Nelken und einem Sternanis aufkochen, 30 Minuten ziehen lassen und abseihen.",
+      "Gewürzsirup, Orangensaft, Ananassaft, Limettensaft und Mandelsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/melissacooksitall/mai-tai-mocktail"
+}

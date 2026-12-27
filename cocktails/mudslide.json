@@ -1,0 +1,23 @@
+{
+  "name": "Mudslide",
+  "glass": "rocks",
+  "color": "#a9856a",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 30, "unit": "ml" },
+    { "id": "cream", "amount": 45, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, coffee liqueur, Irish cream and cream with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Wodka, Kaffeelikör, Irish Cream und Sahne mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/mudslide.json"
+}

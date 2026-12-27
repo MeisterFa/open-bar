@@ -1,0 +1,26 @@
+{
+  "name": "Needle in the Hay",
+  "glass": "rocks",
+  "color": "#d7a157",
+  "ingredients": [
+    { "id": "islay-scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 22.5, "unit": "ml" },
+    { "id": "maple-syrup", "amount": 5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Islay Scotch whisky, apple brandy, maple syrup and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Islay Scotch Whisky, Apfelbrand, Ahornsirup und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/needle-in-the-hay-smoky-autumn-cocktail-recipe/"
+}

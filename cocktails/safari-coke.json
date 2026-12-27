@@ -1,0 +1,22 @@
+{
+  "name": "Safari Coke",
+  "glass": "highball",
+  "color": "#512a15",
+  "ingredients": [
+    { "id": "exotic-fruit-liqueur", "amount": 40, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 1, "unit": "ml" },
+    { "id": "cola", "amount": 135, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the exotic fruit liqueur and lemon juice.",
+      "Top up with cola and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Exotischen Fruchtlikör und Zitronensaft dazugeben.",
+      "Mit Cola auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/safari-coke.json"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Carajillo",
+  "glass": "rocks",
+  "color": "#50341a",
+  "ingredients": [
+    { "id": "licor-43", "amount": 90, "unit": "ml" },
+    { "id": "espresso", "amount": 90, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Licor 43 and espresso with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Licor 43 und Espresso mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/carajillo/"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Virgin Strawberry Mint Smash",
+  "glass": "rocks",
+  "color": "#db9e78",
+  "ingredients": [
+    { "id": "strawberry", "amount": 3, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 7, "unit": "piece" },
+    { "id": "alcohol-free-rum", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the strawberries in the shaker. Add the mint leaves and press gently.",
+      "Add the alcohol-free rum, lime juice and agave syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Erdbeeren im Shaker zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Alkoholfreien Rum, Limettensaft und Agavendicksaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/___pilar/strawberry-mocktail"
+}

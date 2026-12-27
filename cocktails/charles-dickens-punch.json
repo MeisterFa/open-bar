@@ -1,0 +1,31 @@
+{
+  "name": "Charles Dickens’ Punch",
+  "glass": "mug",
+  "color": "#dcb481",
+  "ingredients": [
+    { "id": "brown-rum", "amount": 21.4, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 21.4, "unit": "ml" },
+    { "id": "cognac", "amount": 17.1, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 12.9, "unit": "ml" },
+    { "id": "sugar", "amount": 10.7, "unit": "g" },
+    { "id": "lemon", "amount": 0.29, "unit": "piece" },
+    { "id": "water", "amount": 68.6, "unit": "ml" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 50, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Best made in a big pot for many guests. The amounts are for one glass.",
+      "Peel the lemons, crush the peel with the sugar and leave it for a few hours. Squeeze the lemons.",
+      "Warm the rum and cognac gently with the sugared peel, then add the lemon juice and hot water.",
+      "Take out the peel. Serve hot in a mug or chilled on ice, with a little ground nutmeg."
+    ],
+    "de": [
+      "Am besten in einem großen Topf für viele Gäste zubereiten. Die Mengen gelten für ein Glas.",
+      "Zitronen schälen, die Schale mit dem Zucker zerdrücken und einige Stunden ziehen lassen. Zitronen auspressen.",
+      "Rum und Cognac mit der gezuckerten Schale vorsichtig erwärmen, dann Zitronensaft und heißes Wasser dazugeben.",
+      "Schale herausnehmen. Heiß im Becher oder gekühlt auf Eis servieren, mit etwas gemahlener Muskatnuss."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/charles-dickens-punch/"
+}

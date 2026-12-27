@@ -1,0 +1,26 @@
+{
+  "name": "The Last Chateau",
+  "glass": "wine",
+  "color": "#e5e9bc",
+  "ingredients": [
+    { "id": "italicus-rosolio-di-bergamotto", "amount": 45, "unit": "ml" },
+    { "id": "white-wine", "amount": 45, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sparkling-wine", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Italicus, white wine, green Chartreuse and lime juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a wine glass filled with ice.",
+      "Top up with sparkling wine and stir gently."
+    ],
+    "de": [
+      "Italicus, Weißwein, grüne Chartreuse und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein Weinglas mit Eis gießen.",
+      "Mit Sekt auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/1k9trwp/the_last_chateau/"
+}

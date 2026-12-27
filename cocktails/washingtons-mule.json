@@ -1,0 +1,26 @@
+{
+  "name": "Washington's Mule",
+  "glass": "highball",
+  "color": "#e1ca97",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 3, "unit": "ml" },
+    { "id": "soda-water", "amount": 110, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the apple brandy, lime juice, ginger syrup and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Apfelbrand, Limettensaft, Ingwersirup und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/washingtons-mule"
+}

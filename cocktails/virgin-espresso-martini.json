@@ -1,0 +1,26 @@
+{
+  "name": "Virgin Espresso Martini",
+  "glass": "martini",
+  "color": "#3c2316",
+  "ingredients": [
+    { "id": "espresso", "amount": 50, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 25, "unit": "ml" },
+    { "id": "water", "amount": 25, "unit": "ml" },
+    { "id": "salt", "amount": 0.3, "unit": "g" },
+    { "id": "coffee-bean", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the espresso, vanilla syrup, water and salt with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with 2 coffee beans."
+    ],
+    "de": [
+      "Espresso, Vanillesirup, Wasser und Salz mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit 2 Kaffeebohnen garnieren."
+    ]
+  },
+  "source": "https://www.tassimo.com/chde/cp/die-welt-von-tassimo/kaffee-rezepte/alkoholfreien-espresso-martini"
+}

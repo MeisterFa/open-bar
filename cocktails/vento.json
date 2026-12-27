@@ -1,0 +1,28 @@
+{
+  "name": "VE.N.TO",
+  "glass": "rocks",
+  "color": "#f2ebb8",
+  "classic": true,
+  "ingredients": [
+    { "id": "grappa", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "chamomile-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "grape", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the grappa, lemon juice, honey syrup and chamomile liqueur with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon twist and 2 grapes."
+    ],
+    "de": [
+      "Grappa, Zitronensaft, Honigsirup und Kamillenlikör mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenzeste und 2 Weintrauben garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/ve-n-to/"
+}

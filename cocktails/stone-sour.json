@@ -1,0 +1,27 @@
+{
+  "name": "Stone Sour",
+  "glass": "rocks",
+  "color": "#f0b056",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, orange juice, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a cocktail cherry and an orange slice."
+    ],
+    "de": [
+      "Bourbon, Orangensaft, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Cocktailkirsche und einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/stone-sour.json"
+}

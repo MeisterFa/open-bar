@@ -1,0 +1,30 @@
+{
+  "name": "Calamity Jane",
+  "glass": "rocks",
+  "color": "#cc5544",
+  "ingredients": [
+    { "id": "strawberry", "amount": 1, "unit": "piece" },
+    { "id": "chili-slice", "amount": 2, "unit": "piece" },
+    { "id": "basil-leaf", "amount": 1, "unit": "piece" },
+    { "id": "tequila", "amount": 37.5, "unit": "ml" },
+    { "id": "triple-sec", "amount": 30, "unit": "ml" },
+    { "id": "ancho-reyes", "amount": 15, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the strawberries and chili slices in the shaker. Add the basil leaves and press gently.",
+      "Add the tequila, triple sec and Ancho Reyes and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Erdbeeren und Chilischeiben im Shaker zerdrücken. Basilikumblätter dazugeben und leicht andrücken.",
+      "Tequila, Triple Sec und Ancho Reyes dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/calamity-jane.json"
+}

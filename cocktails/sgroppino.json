@@ -1,0 +1,21 @@
+{
+  "name": "Sgroppino",
+  "glass": "flute",
+  "color": "#f8f3d1",
+  "ingredients": [
+    { "id": "lemon-sorbet", "amount": 60, "unit": "g" },
+    { "id": "vodka", "amount": 15, "unit": "ml" },
+    { "id": "prosecco", "amount": 60, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the lemon sorbet, vodka and prosecco until smooth.",
+      "Pour into a chilled champagne flute."
+    ],
+    "de": [
+      "Zitronensorbet, Wodka und Prosecco fein mixen.",
+      "In eine gekühlte Sektflöte gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/sgroppino.json"
+}

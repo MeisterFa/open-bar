@@ -1,0 +1,25 @@
+{
+  "name": "Bee's Kiss",
+  "glass": "coupe",
+  "color": "#fbe8c2",
+  "ingredients": [
+    { "id": "white-rum", "amount": 40, "unit": "ml" },
+    { "id": "cream", "amount": 30, "unit": "ml" },
+    { "id": "honey", "amount": 14, "unit": "g" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, cream and honey with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a little ground nutmeg."
+    ],
+    "de": [
+      "Weißen Rum, Sahne und Honig mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/bees-kiss.json"
+}

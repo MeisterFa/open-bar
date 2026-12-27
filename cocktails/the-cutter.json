@@ -1,0 +1,25 @@
+{
+  "name": "The Cutter",
+  "glass": "coupe",
+  "color": "#ec6e4c",
+  "ingredients": [
+    { "id": "whiskey", "amount": 37.5, "unit": "ml" },
+    { "id": "campari", "amount": 22.5, "unit": "ml" },
+    { "id": "amaro-montenegro", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the whiskey, Campari, Amaro Montenegro, lemon juice, sugar syrup and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Whiskey, Campari, Amaro Montenegro, Zitronensaft, Zuckersirup und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/the-cutter/"
+}

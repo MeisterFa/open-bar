@@ -1,0 +1,25 @@
+{
+  "name": "Step Into Liquid",
+  "glass": "rocks",
+  "color": "#e2523a",
+  "ingredients": [
+    { "id": "pineapple-rum", "amount": 45, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "punt-e-mes", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the pineapple rum, Campari and Punt e Mes with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Ananas-Rum, Campari und Punt e Mes mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2025/07/step-into-liquid.html"
+}

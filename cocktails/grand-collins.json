@@ -1,0 +1,29 @@
+{
+  "name": "Grand Collins",
+  "glass": "highball",
+  "color": "#edd2a2",
+  "ingredients": [
+    { "id": "grand-marnier", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 5, "unit": "ml" },
+    { "id": "soda-water", "amount": 140, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "raspberry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Grand Marnier, lemon juice and sugar syrup with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with an orange twist and a raspberry."
+    ],
+    "de": [
+      "Grand Marnier, Zitronensaft und Zuckersirup mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Orangenzeste und einer Himbeere garnieren."
+    ]
+  },
+  "source": "https://cocktailsdistilled.com/recipe/grand-collins/"
+}

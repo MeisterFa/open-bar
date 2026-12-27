@@ -1,0 +1,27 @@
+{
+  "name": "Appetizer à l’Italienne",
+  "glass": "coupe",
+  "color": "#8d4829",
+  "ingredients": [
+    { "id": "red-vermouth", "amount": 60, "unit": "ml" },
+    { "id": "fernet-branca", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 5, "unit": "ml" },
+    { "id": "absinthe", "amount": 5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the red vermouth, Fernet-Branca, sugar syrup and absinthe with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist and an orange twist."
+    ],
+    "de": [
+      "Roten Wermut, Fernet-Branca, Zuckersirup und Absinth mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste und einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/anatomy-of-a-drink-appetizer-a-litalienne/"
+}

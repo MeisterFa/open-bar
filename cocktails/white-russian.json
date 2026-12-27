@@ -1,0 +1,27 @@
+{
+  "name": "White Russian",
+  "glass": "rocks",
+  "color": "#966f56",
+  "ingredients": [
+    { "id": "vodka", "amount": 60, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "cream", "amount": 30, "unit": "ml" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka and coffee liqueur with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Lightly whip the cream and spoon it on top.",
+      "Garnish with a little ground nutmeg."
+    ],
+    "de": [
+      "Wodka und Kaffeelikör mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Sahne leicht anschlagen und vorsichtig obenauf geben.",
+      "Mit etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://www.sainsburysmagazine.co.uk/recipes/drinks/white-russian"
+}

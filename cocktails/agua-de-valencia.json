@@ -1,0 +1,26 @@
+{
+  "name": "Agua de valencia",
+  "glass": "wine",
+  "color": "#feac40",
+  "ingredients": [
+    { "id": "orange-juice", "amount": 100, "unit": "ml" },
+    { "id": "gin", "amount": 20, "unit": "ml" },
+    { "id": "vodka", "amount": 20, "unit": "ml" },
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "sparkling-wine", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the orange juice, gin, vodka and sugar with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled wine glass.",
+      "Top up with sparkling wine and stir gently."
+    ],
+    "de": [
+      "Orangensaft, Gin, Wodka und Zucker mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein gekühltes Weinglas abseihen.",
+      "Mit Sekt auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/agua-de-valencia.json"
+}

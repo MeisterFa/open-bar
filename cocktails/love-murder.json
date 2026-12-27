@@ -1,0 +1,24 @@
+{
+  "name": "Love & Murder",
+  "glass": "coupe",
+  "color": "#f07554",
+  "ingredients": [
+    { "id": "green-chartreuse", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "saline-solution", "amount": 0.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the green Chartreuse, Campari, lime juice, sugar syrup and salt solution with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass."
+    ],
+    "de": [
+      "Grüne Chartreuse, Campari, Limettensaft, Zuckersirup und Salzlösung mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/love-murder-cocktail-recipe/"
+}

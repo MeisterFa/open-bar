@@ -1,0 +1,28 @@
+{
+  "name": "Zero Proof Mai Tai",
+  "glass": "rocks",
+  "color": "#ecbd68",
+  "ingredients": [
+    { "id": "alcohol-free-rum", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 2, "unit": "piece" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free rum, pineapple juice, orange juice, lime juice and almond syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with mint and a lime slice."
+    ],
+    "de": [
+      "Alkoholfreien Rum, Ananassaft, Orangensaft, Limettensaft und Mandelsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit Minze und einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://mindfulmocktail.com/virgin-mai-tai-mocktail/"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Golden Dream",
+  "glass": "coupe",
+  "color": "#fdbf58",
+  "classic": true,
+  "ingredients": [
+    { "id": "galliano", "amount": 20, "unit": "ml" },
+    { "id": "triple-sec", "amount": 20, "unit": "ml" },
+    { "id": "orange-juice", "amount": 20, "unit": "ml" },
+    { "id": "cream", "amount": 10, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Galliano, triple sec, orange juice and cream with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Galliano, Triple Sec, Orangensaft und Sahne mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/golden-dream/"
+}

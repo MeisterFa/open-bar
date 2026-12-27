@@ -1,0 +1,19 @@
+{
+  "name": "Whiskey Apple Highball",
+  "glass": "highball",
+  "color": "#e2b653",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "apple-juice", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the rye whiskey and apple juice and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Rye Whiskey und Apfelsaft dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/whiskey-apple-highball/data.json"
+}

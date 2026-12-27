@@ -1,0 +1,25 @@
+{
+  "name": "Berry Kombucha Float",
+  "glass": "highball",
+  "color": "#eab78f",
+  "ingredients": [
+    { "id": "strawberry", "amount": 2, "unit": "piece" },
+    { "id": "raspberry", "amount": 4, "unit": "piece" },
+    { "id": "basil-leaf", "amount": 2, "unit": "piece" },
+    { "id": "kombucha", "amount": 200, "unit": "ml" },
+    { "id": "ice-cream", "amount": 50, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the strawberries and raspberries in a tall glass. Add the basil leaves and press gently.",
+      "Pour in the cold kombucha.",
+      "Put a scoop of ice cream on top and serve right away. It foams a lot."
+    ],
+    "de": [
+      "Erdbeeren und Himbeeren in einem hohen Glas zerdrücken. Basilikumblätter dazugeben und leicht andrücken.",
+      "Den kalten Kombucha dazugießen.",
+      "Eine Kugel Eis obenauf setzen und sofort servieren. Es schäumt stark."
+    ]
+  },
+  "source": "http://golubkakitchen.com/berry-kombucha-float/"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Orgasm",
+  "glass": "rocks",
+  "color": "#a57b5d",
+  "ingredients": [
+    { "id": "baileys-irish-cream", "amount": 30, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "amaretto", "amount": 30, "unit": "ml" },
+    { "id": "cream", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Irish cream, coffee liqueur, vodka, amaretto and cream with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Irish Cream, Kaffeelikör, Wodka, Amaretto und Sahne mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/orgasm.json"
+}

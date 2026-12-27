@@ -1,0 +1,26 @@
+{
+  "name": "Sommer-Mix",
+  "glass": "highball",
+  "color": "#d76576",
+  "soft": true,
+  "ingredients": [
+    { "id": "lime-juice", "amount": 20, "unit": "ml" },
+    { "id": "raspberry-syrup", "amount": 20, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "raspberry", "amount": 4, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the lime juice and raspberry syrup.",
+      "Top up with soda water and stir gently.",
+      "Garnish with 4 raspberries."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Limettensaft und Himbeersirup dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit 4 Himbeeren garnieren."
+    ]
+  },
+  "source": "https://www.landratsamt-roth.de/uwao-api/web/files/bypath/Subportal%20-%20KJR/Service/Service%20-%20Verleih/Cocktails_ohne_Alkohol_BzgA.pdf"
+}

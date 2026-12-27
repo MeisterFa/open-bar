@@ -1,0 +1,22 @@
+{
+  "name": "Comfort Collins",
+  "glass": "highball",
+  "color": "#e7cca0",
+  "ingredients": [
+    { "id": "southern-comfort", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 1.5, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the Southern Comfort and lime juice.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Southern Comfort und Limettensaft dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/comfort-colllins.json"
+}

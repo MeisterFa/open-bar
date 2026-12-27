@@ -1,0 +1,29 @@
+{
+  "name": "Bloody Mary",
+  "glass": "rocks",
+  "color": "#e14c34",
+  "classic": true,
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "tomato-juice", "amount": 90, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "worcestershire-sauce", "amount": 2, "unit": "ml" },
+    { "id": "tabasco", "amount": 1, "unit": "ml" },
+    { "id": "pepper", "amount": 0.3, "unit": "g" },
+    { "id": "salt", "amount": 0.3, "unit": "g" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "celery-stalk", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the vodka, tomato juice, lemon juice, Worcestershire sauce, Tabasco, pepper and salt and stir.",
+      "Garnish with a lemon slice and a celery stalk."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Wodka, Tomatensaft, Zitronensaft, Worcestersauce, Tabasco, Pfeffer und Salz dazugeben und umrühren.",
+      "Mit einer Zitronenscheibe und einer Selleriestange garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/bloody-mary/"
+}

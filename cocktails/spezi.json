@@ -1,0 +1,21 @@
+{
+  "name": "Spezi",
+  "glass": "highball",
+  "color": "#824b21",
+  "soft": true,
+  "ingredients": [
+    { "id": "cola", "amount": 120, "unit": "ml" },
+    { "id": "orange-soda", "amount": 120, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 5, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the cola, orange soda and lemon juice and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Cola, Orangenlimonade und Zitronensaft dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/spezi.json"
+}

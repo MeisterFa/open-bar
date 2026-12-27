@@ -1,0 +1,29 @@
+{
+  "name": "Gin Fizz with Pomegranate",
+  "glass": "highball",
+  "color": "#d0696d",
+  "ingredients": [
+    { "id": "gin", "amount": 50, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 40, "unit": "ml" },
+    { "id": "sugar", "amount": 12, "unit": "g" },
+    { "id": "pomegranate-juice", "amount": 25, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, lemon juice, sugar and pomegranate juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a rosemary sprig."
+    ],
+    "de": [
+      "Gin, Zitronensaft, Zucker und Granatapfelsaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/gin-fizz-with-pomegranate.json"
+}

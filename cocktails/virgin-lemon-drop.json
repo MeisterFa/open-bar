@@ -1,0 +1,25 @@
+{
+  "name": "Virgin Lemon Drop",
+  "glass": "martini",
+  "color": "#f0ebc8",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 90, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free gin, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Alkoholfreien Gin, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/lemon-drop"
+}

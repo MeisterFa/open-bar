@@ -1,0 +1,22 @@
+{
+  "name": "Wardman Park",
+  "glass": "martini",
+  "color": "#d2934a",
+  "ingredients": [
+    { "id": "sherry", "amount": 37.5, "unit": "ml" },
+    { "id": "brandy", "amount": 22.5, "unit": "ml" },
+    { "id": "drambuie", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the sherry, brandy and Drambuie with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Sherry, Weinbrand und Drambuie mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/wardman-park/data.json"
+}

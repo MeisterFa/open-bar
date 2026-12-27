@@ -1,0 +1,22 @@
+{
+  "name": "Cardinale",
+  "glass": "rocks",
+  "color": "#fd4c40",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, Campari and dry vermouth with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Gin, Campari und trockenen Wermut mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/cardinale-negroni/"
+}

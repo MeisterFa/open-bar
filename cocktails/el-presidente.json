@@ -1,0 +1,23 @@
+{
+  "name": "El Presidente",
+  "glass": "martini",
+  "color": "#e9766b",
+  "ingredients": [
+    { "id": "white-rum", "amount": 45, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-curacao", "amount": 7.5, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the white rum, dry vermouth, orange curaçao and grenadine with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Weißen Rum, trockenen Wermut, Orange Curaçao und Grenadine mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://www.liquor.com/recipes/el-presidente/"
+}

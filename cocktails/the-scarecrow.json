@@ -1,0 +1,27 @@
+{
+  "name": "The Scarecrow",
+  "glass": "rocks",
+  "color": "#fad096",
+  "ingredients": [
+    { "id": "cantaloupe", "amount": 80, "unit": "g" },
+    { "id": "chamomile-tea", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 20, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the chamomile tea strong in advance and let it go cold.",
+      "Crush the cantaloupe melon in the shaker.",
+      "Add the chamomile tea, sugar syrup and lemon juice and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice."
+    ],
+    "de": [
+      "Kamillentee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Cantaloupe-Melone im Shaker zerdrücken.",
+      "Kamillentee, Zuckersirup und Zitronensaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/the-scarecrow/"
+}

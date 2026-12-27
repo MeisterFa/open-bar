@@ -1,0 +1,29 @@
+{
+  "name": "Elusive Dreams",
+  "glass": "coupe",
+  "color": "#e9cd76",
+  "ingredients": [
+    { "id": "pineapple-rum", "amount": 30, "unit": "ml" },
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "creme-de-banane", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pineapple rum, white rum, pineapple juice, lime juice, cinnamon syrup and banana liqueur with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a pineapple slice and an edible flower."
+    ],
+    "de": [
+      "Ananas-Rum, weißen Rum, Ananassaft, Limettensaft, Zimtsirup und Bananenlikör mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Ananasscheibe und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/elusive-dreams/"
+}

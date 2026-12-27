@@ -1,0 +1,34 @@
+{
+  "name": "Cranberry-Maple Mule",
+  "glass": "highball",
+  "color": "#ce454c",
+  "ingredients": [
+    { "id": "maple-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "cinnamon-stick", "amount": 0.5, "unit": "piece" },
+    { "id": "star-anise", "amount": 0.5, "unit": "piece" },
+    { "id": "water", "amount": 30, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 105, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "salt", "amount": 0.1, "unit": "g" },
+    { "id": "ginger-beer", "amount": 90, "unit": "ml" },
+    { "id": "cranberries", "amount": 5, "unit": "g" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, simmer the maple syrup with the cinnamon stick and star anise for 6 to 8 minutes. Carefully stir in the water, let it cool and strain. It is easiest to make enough for all drinks at once.",
+      "Fill a tall glass with ice. Pour in the spiced maple syrup, cranberry juice and lime juice and add the salt.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with cranberries, a lime slice and a rosemary sprig."
+    ],
+    "de": [
+      "Vorher den Ahornsirup mit Zimtstange und Sternanis 6 bis 8 Minuten köcheln. Vorsichtig das Wasser einrühren, abkühlen lassen und abseihen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Ein hohes Glas mit Eis füllen. Gewürzten Ahornsirup, Cranberrysaft und Limettensaft dazugeben und salzen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit Cranberrys, einer Limettenscheibe und einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

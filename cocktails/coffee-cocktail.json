@@ -1,0 +1,26 @@
+{
+  "name": "Coffee Cocktail",
+  "glass": "coupe",
+  "color": "#c87c3e",
+  "ingredients": [
+    { "id": "tawny-port", "amount": 45, "unit": "ml" },
+    { "id": "cognac", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "egg", "amount": 1, "unit": "piece" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the tawny port, cognac, sugar syrup and egg hard without ice until foamy. Then add ice and shake again.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a little ground nutmeg."
+    ],
+    "de": [
+      "Tawny-Portwein, Cognac, Zuckersirup und Ei ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/coffee-cocktail"
+}

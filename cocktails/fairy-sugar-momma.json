@@ -1,0 +1,24 @@
+{
+  "name": "Fairy Sugar Momma",
+  "glass": "coupe",
+  "color": "#eea06a",
+  "ingredients": [
+    { "id": "absinthe", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "campari", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the absinthe, lime juice, almond syrup, Campari and pineapple juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Absinth, Limettensaft, Mandelsirup, Campari und Ananassaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/12lv3c5/absinthe_anyone_made_a_fairy_sugar_momma_and_a/"
+}

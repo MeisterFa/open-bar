@@ -1,0 +1,29 @@
+{
+  "name": "Virgin Raspberry Mango Margarita",
+  "glass": "highball",
+  "color": "#f0c668",
+  "ingredients": [
+    { "id": "mango", "amount": 75, "unit": "g" },
+    { "id": "raspberry", "amount": 15, "unit": "piece" },
+    { "id": "coconut-water", "amount": 90, "unit": "ml" },
+    { "id": "lime-juice", "amount": 60, "unit": "ml" },
+    { "id": "honey", "amount": 14, "unit": "g" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the mango with half of the coconut water, lime juice, honey and ice until smooth. Pour into a chilled tall glass and rinse the blender. Frozen fruit works best.",
+      "Blend the raspberries with the other half until smooth.",
+      "Slowly pour the raspberry layer over the back of a spoon onto the mango.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Mango mit je der Hälfte von Kokoswasser, Limettensaft, Honig und Eis fein mixen. In ein gekühltes hohes Glas gießen und den Mixer ausspülen. Am besten klappt es mit gefrorenen Früchten.",
+      "Himbeeren mit der anderen Hälfte fein mixen.",
+      "Die Himbeerschicht langsam über einen Löffelrücken auf die Mango gießen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://mybartender.com/recipe/virgin-raspberry-mango-margarita-slushie/"
+}

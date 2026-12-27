@@ -1,0 +1,31 @@
+{
+  "name": "Chile Cucumber Agua Fresca",
+  "glass": "rocks",
+  "color": "#b89a5a",
+  "ingredients": [
+    { "id": "spiced-syrup", "amount": 30, "unit": "ml" },
+    { "id": "cucumber-juice", "amount": 50, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 10, "unit": "ml" },
+    { "id": "ginger-slice", "amount": 1, "unit": "piece" },
+    { "id": "chili-slice", "amount": 1, "unit": "piece" },
+    { "id": "cucumber-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the spiced syrup, boil equal parts sugar and water with a cinnamon stick, a few cloves and a star anise. Let it stand for 30 minutes, then strain.",
+      "For the juice, blend a piece of cucumber and press it through a fine sieve.",
+      "Blend the spiced syrup, cucumber juice, lemon juice, ginger slices and chili slices with a handful of ice until smooth.",
+      "Pour into a chilled tumbler.",
+      "Garnish with a cucumber slice."
+    ],
+    "de": [
+      "Für den Gewürzsirup gleich viel Zucker und Wasser mit einer Zimtstange, ein paar Nelken und einem Sternanis aufkochen, 30 Minuten ziehen lassen und abseihen.",
+      "Für den Saft ein Stück Gurke mixen und durch ein feines Sieb drücken.",
+      "Gewürzsirup, Gurkensaft, Zitronensaft, Ingwerscheiben und Chilischeiben mit einer Handvoll Eis fein mixen.",
+      "In einen gekühlten Tumbler gießen.",
+      "Mit einer Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://blog.sectionyellow.com/mocktail-recipes/"
+}

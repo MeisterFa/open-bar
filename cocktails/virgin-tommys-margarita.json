@@ -1,0 +1,25 @@
+{
+  "name": "Virgin Tommy’s Margarita",
+  "glass": "rocks",
+  "color": "#e4e9bc",
+  "ingredients": [
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "alcohol-free-tequila", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Shake the alcohol-free tequila alternative, lime juice and agave syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Alkoholfreie Tequila-Alternative, Limettensaft und Agavendicksaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/ritual-zero-proof-all-day-margarita"
+}

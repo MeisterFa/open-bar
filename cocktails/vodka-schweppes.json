@@ -1,0 +1,21 @@
+{
+  "name": "Vodka Lemon",
+  "glass": "highball",
+  "color": "#f2efd9",
+  "ingredients": [
+    { "id": "vodka", "amount": 40, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 180, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/vodka-schweppes.json"
+}

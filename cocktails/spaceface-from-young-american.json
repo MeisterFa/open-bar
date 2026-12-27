@@ -1,0 +1,30 @@
+{
+  "name": "Spaceface from Young American",
+  "glass": "rocks",
+  "color": "#ceda9c",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "honey", "amount": 8.3, "unit": "g" },
+    { "id": "creme-de-menthe", "amount": 5, "unit": "ml" },
+    { "id": "lime", "amount": 0.13, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 11, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lime pieces in the shaker. Add the mint leaves and press gently.",
+      "Add the white tequila, pineapple syrup, lime juice, honey and crème de menthe and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Limettenstücke im Shaker zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Weißen Tequila, Ananassirup, Limettensaft, Honig und Pfefferminzlikör dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/spaceface-from-young-american/"
+}

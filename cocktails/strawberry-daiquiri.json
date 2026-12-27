@@ -1,0 +1,25 @@
+{
+  "name": "Strawberry Daiquiri",
+  "glass": "coupe",
+  "color": "#e89b86",
+  "ingredients": [
+    { "id": "white-rum", "amount": 45, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "strawberry", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, sugar syrup, lime juice and strawberries with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a strawberry."
+    ],
+    "de": [
+      "Weißen Rum, Zuckersirup, Limettensaft und Erdbeeren mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Erdbeere garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/strawberry-daiquiri-jl-remix/"
+}

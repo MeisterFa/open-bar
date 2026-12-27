@@ -1,0 +1,26 @@
+{
+  "name": "Mezchine Head",
+  "glass": "highball",
+  "color": "#9b7741",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "cynar", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "honey-ginger-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the honey ginger syrup in advance. The original recipe explains how.",
+      "Shake the mezcal, Cynar, pineapple juice, honey ginger syrup and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice."
+    ],
+    "de": [
+      "Honig-Ingwer-Sirup vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Mezcal, Cynar, Ananassaft, Honig-Ingwer-Sirup und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/mezchine-head-tropical-mezcal-cocktail/"
+}

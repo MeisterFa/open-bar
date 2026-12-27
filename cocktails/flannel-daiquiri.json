@@ -1,0 +1,28 @@
+{
+  "name": "Flannel Daiquiri",
+  "glass": "coupe",
+  "color": "#c59259",
+  "ingredients": [
+    { "id": "alcohol-free-rum", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 15, "unit": "ml" },
+    { "id": "spiced-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "star-anise", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the spiced syrup, boil equal parts sugar and water with a cinnamon stick, a few cloves and a star anise. Let it stand for 30 minutes, then strain.",
+      "Shake the alcohol-free rum, lime juice, grapefruit juice and spiced syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a star anise."
+    ],
+    "de": [
+      "Für den Gewürzsirup gleich viel Zucker und Wasser mit einer Zimtstange, ein paar Nelken und einem Sternanis aufkochen, 30 Minuten ziehen lassen und abseihen.",
+      "Alkoholfreien Rum, Limettensaft, Grapefruitsaft und Gewürzsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einem Sternanis garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/flannel-daiquiri"
+}

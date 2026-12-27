@@ -1,0 +1,26 @@
+{
+  "name": "Honey-Berry-Kombucha Spritzer",
+  "glass": "highball",
+  "color": "#d9b689",
+  "ingredients": [
+    { "id": "blackberry", "amount": 4, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "honey", "amount": 4, "unit": "g" },
+    { "id": "salt", "amount": 0.2, "unit": "g" },
+    { "id": "kombucha", "amount": 190, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the blackberries and mint with the honey and salt.",
+      "Pour in the kombucha and stir gently.",
+      "Strain into a tall glass filled with ice."
+    ],
+    "de": [
+      "Brombeeren und Minze mit Honig und Salz zerdrücken.",
+      "Den Kombucha dazugießen und vorsichtig umrühren.",
+      "In ein hohes Glas mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

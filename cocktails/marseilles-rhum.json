@@ -1,0 +1,23 @@
+{
+  "name": "Marseilles Rhum",
+  "glass": "coupe",
+  "color": "#d7d682",
+  "ingredients": [
+    { "id": "rhum-agricole", "amount": 22.5, "unit": "ml" },
+    { "id": "benedictine", "amount": 22.5, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rhum agricole, Bénédictine, green Chartreuse and lime juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass."
+    ],
+    "de": [
+      "Rhum Agricole, Bénédictine, grüne Chartreuse und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://www.foodandwine.com/marseilles-rhum-cocktail-recipe-11763040"
+}

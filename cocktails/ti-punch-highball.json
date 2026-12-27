@@ -1,0 +1,26 @@
+{
+  "name": "Ti’ Punch Highball",
+  "glass": "highball",
+  "color": "#f0ead4",
+  "ingredients": [
+    { "id": "rhum-agricole", "amount": 45, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 3.8, "unit": "ml" },
+    { "id": "coconut-water", "amount": 60, "unit": "ml" },
+    { "id": "tonic-water", "amount": 60, "unit": "ml" },
+    { "id": "lime", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lime pieces in the glass.",
+      "Fill the glass with ice, add the rhum agricole, demerara syrup and coconut water and stir.",
+      "Top up with tonic water and stir gently."
+    ],
+    "de": [
+      "Limettenstücke im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Rhum Agricole, Rohrzuckersirup und Kokoswasser dazugeben und umrühren.",
+      "Mit Tonic Water auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/ti-punch-highball/"
+}

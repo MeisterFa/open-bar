@@ -1,0 +1,22 @@
+{
+  "name": "Gin Coke",
+  "glass": "highball",
+  "color": "#4f2b18",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "cola", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the gin and lime juice.",
+      "Top up with cola and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Gin und Limettensaft dazugeben.",
+      "Mit Cola auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/gin-coke.json"
+}

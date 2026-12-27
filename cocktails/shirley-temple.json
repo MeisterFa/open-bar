@@ -1,0 +1,26 @@
+{
+  "name": "Shirley Temple",
+  "glass": "highball",
+  "color": "#e5b376",
+  "soft": true,
+  "ingredients": [
+    { "id": "ginger-beer", "amount": 150, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the lime juice and grenadine.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with 2 cocktail cherries."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Limettensaft und Grenadine dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit 2 Cocktailkirschen garnieren."
+    ]
+  },
+  "source": "https://en.wikipedia.org/wiki/Shirley_Temple_(drink)"
+}

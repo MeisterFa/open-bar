@@ -1,0 +1,32 @@
+{
+  "name": "8 Amaro Sazerac",
+  "glass": "rocks",
+  "color": "#ac4f30",
+  "ingredients": [
+    { "id": "amaro-meletti", "amount": 7.5, "unit": "ml" },
+    { "id": "aperol", "amount": 7.5, "unit": "ml" },
+    { "id": "amaro-lazzaroni", "amount": 7.5, "unit": "ml" },
+    { "id": "amaro-ramazzotti", "amount": 7.5, "unit": "ml" },
+    { "id": "campari", "amount": 7.5, "unit": "ml" },
+    { "id": "amaro-ciociaro", "amount": 7.5, "unit": "ml" },
+    { "id": "amaro-montenegro", "amount": 7.5, "unit": "ml" },
+    { "id": "amaro-sibilla", "amount": 7.5, "unit": "ml" },
+    { "id": "peychauds-bitters", "amount": 4, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 1, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Amaro Meletti, Aperol, Amaro Lazzaroni, Ramazzotti, Campari, Amaro CioCiaro, Amaro Montenegro, Amaro Sibilla, Peychaud's bitters and orange bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled tumbler.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Amaro Meletti, Aperol, Amaro Lazzaroni, Ramazzotti, Campari, Amaro CioCiaro, Amaro Montenegro, Amaro Sibilla, Peychaud's Bitters und Orangen-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://kindredcocktails.com/cocktail/8-amaro-sazerac"
+}

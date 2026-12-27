@@ -1,0 +1,27 @@
+{
+  "name": "Marigold Mule",
+  "glass": "highball",
+  "color": "#e6c884",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "st-germain", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 90, "unit": "ml" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the white tequila, elderflower liqueur and lime juice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with a lime twist and an edible flower."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Weißen Tequila, Holunderblütenlikör und Limettensaft dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit einer Limettenzeste und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://www.patrontequila.com/global-en/cocktails/patron-silver/marigold-mule.html"
+}

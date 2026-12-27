@@ -1,0 +1,28 @@
+{
+  "name": "Calypso",
+  "glass": "rocks",
+  "color": "#d09c5c",
+  "ingredients": [
+    { "id": "barbados-rum", "amount": 45, "unit": "ml" },
+    { "id": "tawny-port", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "italicus-rosolio-di-bergamotto", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "sage-leaf", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Barbados rum, tawny port, pineapple juice, lime juice, Italicus and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with a sage leaf."
+    ],
+    "de": [
+      "Barbados-Rum, Tawny-Portwein, Ananassaft, Limettensaft, Italicus und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einem Salbeiblatt garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/calypso-tropical-port-cocktail/"
+}

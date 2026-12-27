@@ -1,0 +1,23 @@
+{
+  "name": "Banana Siesta",
+  "glass": "highball",
+  "color": "#f3b672",
+  "soft": true,
+  "ingredients": [
+    { "id": "banana-juice", "amount": 160, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 20, "unit": "ml" },
+    { "id": "cream", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the banana nectar, grenadine and cream with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice."
+    ],
+    "de": [
+      "Bananennektar, Grenadine und Sahne mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.landratsamt-roth.de/uwao-api/web/files/bypath/Subportal%20-%20KJR/Service/Service%20-%20Verleih/Cocktails_ohne_Alkohol_BzgA.pdf"
+}

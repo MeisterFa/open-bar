@@ -1,0 +1,23 @@
+{
+  "name": "Real Charmer’s Daiquiri",
+  "glass": "coupe",
+  "color": "#dfe7af",
+  "ingredients": [
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "coconut-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, lime juice, green Chartreuse and coconut syrup with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass."
+    ],
+    "de": [
+      "Weißen Rum, Limettensaft, grüne Chartreuse und Kokossirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/real-charmers-daiquiri/"
+}

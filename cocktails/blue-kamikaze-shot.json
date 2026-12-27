@@ -1,0 +1,22 @@
+{
+  "name": "Blue Kamikaze Shot",
+  "glass": "shot",
+  "color": "#48ace3",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "blue-curacao", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, blue curaçao and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass."
+    ],
+    "de": [
+      "Wodka, Blue Curaçao und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/blue-kamikaze-shot.json"
+}

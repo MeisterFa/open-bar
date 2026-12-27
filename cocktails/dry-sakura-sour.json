@@ -1,0 +1,24 @@
+{
+  "name": "Dry Sakura Sour",
+  "glass": "coupe",
+  "color": "#e57865",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 45, "unit": "ml" },
+    { "id": "apple-juice", "amount": 45, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "apple-cider-vinegar", "amount": 10, "unit": "ml" },
+    { "id": "aquafaba", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free gin, apple juice, grenadine, apple cider vinegar and aquafaba hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Alkoholfreien Gin, Apfelsaft, Grenadine, Apfelessig und Aquafaba ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://sunset.com/food-wine/wine-pairings/mocktail-recipes"
+}

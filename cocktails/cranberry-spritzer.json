@@ -1,0 +1,24 @@
+{
+  "name": "Cranberry Spritzer",
+  "glass": "highball",
+  "color": "#c92540",
+  "soft": true,
+  "ingredients": [
+    { "id": "cranberry-juice", "amount": 105, "unit": "ml" },
+    { "id": "lime-juice", "amount": 5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 5, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 130, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the cranberry juice, lime juice and lemon juice.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Cranberrysaft, Limettensaft und Zitronensaft dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.tasteandtellblog.com/bunny-birthday-party-cranberry-spritzer-recipe/"
+}

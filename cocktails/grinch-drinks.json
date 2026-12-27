@@ -1,0 +1,24 @@
+{
+  "name": "Grinch",
+  "glass": "highball",
+  "color": "#a0a58a",
+  "ingredients": [
+    { "id": "peach-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 90, "unit": "ml" },
+    { "id": "blue-curacao", "amount": 30, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the peach liqueur, white rum, orange juice and blue curaçao.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Pfirsichlikör, weißen Rum, Orangensaft und Blue Curaçao dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/grinch-drinks.json"
+}

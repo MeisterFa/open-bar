@@ -1,0 +1,25 @@
+{
+  "name": "Virgin Witches Brew Sangria",
+  "glass": "wine",
+  "color": "#9d353f",
+  "ingredients": [
+    { "id": "alcohol-free-red-wine", "amount": 125, "unit": "ml" },
+    { "id": "cherry-juice", "amount": 40, "unit": "ml" },
+    { "id": "pomegranate-juice", "amount": 20, "unit": "ml" },
+    { "id": "orange-juice", "amount": 20, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 10, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 100, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the alcohol-free red wine, cherry juice, pomegranate juice, orange juice and honey syrup.",
+      "Top up with ginger beer and stir gently."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Alkoholfreien Rotwein, Kirschsaft, Granatapfelsaft, Orangensaft und Honigsirup dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://fedandfit.com/witches-brew-black-sangria/"
+}

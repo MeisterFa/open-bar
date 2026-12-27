@@ -1,0 +1,29 @@
+{
+  "name": "Bywater",
+  "glass": "coupe",
+  "color": "#955529",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 52.5, "unit": "ml" },
+    { "id": "amaro-averna", "amount": 22.5, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 15, "unit": "ml" },
+    { "id": "falernum", "amount": 7.5, "unit": "ml" },
+    { "id": "peychauds-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the dark rum, Averna, green Chartreuse, falernum, Peychaud's bitters and orange bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an orange twist and a cocktail cherry."
+    ],
+    "de": [
+      "Dunklen Rum, Averna, grüne Chartreuse, Falernum, Peychaud's Bitters und Orangen-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Orangenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/bywater/"
+}

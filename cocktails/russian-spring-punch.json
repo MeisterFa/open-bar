@@ -1,0 +1,31 @@
+{
+  "name": "Russian Spring Punch",
+  "glass": "highball",
+  "color": "#ae7e7a",
+  "classic": true,
+  "ingredients": [
+    { "id": "vodka", "amount": 25, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 25, "unit": "ml" },
+    { "id": "creme-de-cassis", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 10, "unit": "ml" },
+    { "id": "champagne", "amount": 140, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "blackberry", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, lemon juice, crème de cassis and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with champagne and stir gently.",
+      "Garnish with a lemon slice and 2 blackberries."
+    ],
+    "de": [
+      "Wodka, Zitronensaft, Crème de Cassis und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Champagner auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe und 2 Brombeeren garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/russian-spring-punch/"
+}

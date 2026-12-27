@@ -1,0 +1,25 @@
+{
+  "name": "Virgin Raspberry Mojito",
+  "glass": "highball",
+  "color": "#efe4cd",
+  "ingredients": [
+    { "id": "raspberry", "amount": 8, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 2, "unit": "piece" },
+    { "id": "lime-juice", "amount": 4, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the raspberries in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with ice, add the lime juice and stir.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Himbeeren im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen, Limettensaft dazugeben und umrühren.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://saltandbaker.com/raspberry-mojito-mocktail/"
+}

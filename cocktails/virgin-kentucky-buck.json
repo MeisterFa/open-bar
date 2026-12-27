@@ -1,0 +1,28 @@
+{
+  "name": "Virgin Kentucky Buck",
+  "glass": "highball",
+  "color": "#e3a86d",
+  "ingredients": [
+    { "id": "strawberry", "amount": 1, "unit": "piece" },
+    { "id": "alcohol-free-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the strawberry with the lemon juice in the shaker.",
+      "Add the alcohol-free whiskey and ginger syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with ginger beer and stir gently."
+    ],
+    "de": [
+      "Die Erdbeere mit dem Zitronensaft im Shaker zerdrücken.",
+      "Alkoholfreien Whiskey und Ingwersirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/kentucky-buck"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Blood Orange Grog",
+  "glass": "rocks",
+  "color": "#dd6749",
+  "ingredients": [
+    { "id": "alcohol-free-rum", "amount": 45, "unit": "ml" },
+    { "id": "blood-orange-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free rum, blood orange juice, lime juice, vanilla syrup and grenadine with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Alkoholfreien Rum, Blutorangensaft, Limettensaft, Vanillesirup und Grenadine mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/blood-orange-grog"
+}

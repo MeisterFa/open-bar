@@ -1,0 +1,26 @@
+{
+  "name": "Grasshopper",
+  "glass": "coupe",
+  "color": "#92d6a9",
+  "classic": true,
+  "ingredients": [
+    { "id": "creme-de-cacao-white", "amount": 22.5, "unit": "ml" },
+    { "id": "creme-de-menthe", "amount": 22.5, "unit": "ml" },
+    { "id": "cream", "amount": 22.5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white crème de cacao, crème de menthe and cream with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a mint leaf."
+    ],
+    "de": [
+      "Weiße Crème de Cacao, Pfefferminzlikör und Sahne mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einem Minzblatt garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/grasshopper/"
+}

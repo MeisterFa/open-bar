@@ -1,0 +1,26 @@
+{
+  "name": "Tea-Totaler’s Toddy",
+  "glass": "mug",
+  "color": "#efe5bc",
+  "soft": true,
+  "ingredients": [
+    { "id": "green-tea", "amount": 240, "unit": "ml" },
+    { "id": "honey", "amount": 22, "unit": "g" },
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Steep jasmine green tea with the honey and half of the mint in hot water for 8 minutes, then strain.",
+      "Stir in the lemon juice and pour into a mug.",
+      "Add the lemon slice and the rest of the mint and serve warm."
+    ],
+    "de": [
+      "Grünen Jasmintee mit dem Honig und der Hälfte der Minze 8 Minuten in heißem Wasser ziehen lassen, dann abseihen.",
+      "Den Zitronensaft einrühren und in einen Becher gießen.",
+      "Zitronenscheibe und restliche Minze dazugeben und warm servieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

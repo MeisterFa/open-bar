@@ -1,0 +1,29 @@
+{
+  "name": "Midnight in Paris",
+  "glass": "rocks",
+  "color": "#974b48",
+  "ingredients": [
+    { "id": "cognac", "amount": 45, "unit": "ml" },
+    { "id": "creme-de-cassis", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "raspberry", "amount": 4, "unit": "piece" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the raspberries in the shaker.",
+      "Add the cognac, crème de cassis, lemon juice and sugar syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with crushed ice.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Himbeeren im Shaker zerdrücken.",
+      "Cognac, Crème de Cassis, Zitronensaft und Zuckersirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Crushed Ice gießen.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/midnight-in-paris.json"
+}

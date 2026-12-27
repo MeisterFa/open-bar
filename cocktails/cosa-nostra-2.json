@@ -1,0 +1,26 @@
+{
+  "name": "Cosa Nostra №2",
+  "glass": "highball",
+  "color": "#a2784c",
+  "ingredients": [
+    { "id": "amaro-averna", "amount": 45, "unit": "ml" },
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 110, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Averna, white rum, lemon juice and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice.",
+      "Top up with ginger beer and stir gently."
+    ],
+    "de": [
+      "Averna, weißen Rum, Zitronensaft und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/17p3tyu/cosa_nostra_2/"
+}

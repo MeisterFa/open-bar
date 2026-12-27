@@ -1,0 +1,29 @@
+{
+  "name": "Sparkling Tangawizi",
+  "glass": "highball",
+  "color": "#ebedd6",
+  "soft": true,
+  "ingredients": [
+    { "id": "ginger", "amount": 57, "unit": "g" },
+    { "id": "sugar", "amount": 38, "unit": "g" },
+    { "id": "salt", "amount": 0.5, "unit": "g" },
+    { "id": "water", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, crush the ginger and boil it with the sugar, salt and water for 3 minutes. Let it stand for 15 minutes, strain, stir in the lime juice and let it cool. It is easiest to make enough for all drinks at once.",
+      "Fill a tall glass with ice, pour in the ginger syrup and top up with soda water. Stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Vorher den Ingwer zerstoßen und mit Zucker, Salz und Wasser 3 Minuten kochen. 15 Minuten ziehen lassen, abseihen, den Limettensaft einrühren und abkühlen lassen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Ein hohes Glas mit Eis füllen, den Ingwersirup dazugeben und mit Sodawasser auffüllen. Kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

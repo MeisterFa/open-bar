@@ -1,0 +1,29 @@
+{
+  "name": "Missionary’s Downfall",
+  "glass": "highball",
+  "color": "#ece6a6",
+  "ingredients": [
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 15, "unit": "piece" },
+    { "id": "peach-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the white rum, honey syrup, lime juice, peach liqueur and pineapple juice with a handful of ice until smooth.",
+      "Pour into a chilled tall glass.",
+      "Garnish with mint, a pineapple slice and an edible flower."
+    ],
+    "de": [
+      "Weißen Rum, Honigsirup, Limettensaft, Pfirsichlikör und Ananassaft mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen.",
+      "Mit Minze, einer Ananasscheibe und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/scotty-schuders-missionarys-downfall/"
+}

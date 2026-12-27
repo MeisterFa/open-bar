@@ -1,0 +1,27 @@
+{
+  "name": "Old Flame",
+  "glass": "martini",
+  "color": "#f3723e",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "triple-sec", "amount": 15, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "campari", "amount": 15, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, triple sec, red vermouth, Campari and orange juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled martini glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Gin, Triple Sec, roten Wermut, Campari und Orangensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein gekühltes Martiniglas gießen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/old-flame/data.json"
+}

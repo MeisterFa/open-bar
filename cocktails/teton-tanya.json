@@ -1,0 +1,25 @@
+{
+  "name": "Teton Tanya",
+  "glass": "rocks",
+  "color": "#9b5024",
+  "ingredients": [
+    { "id": "aperol", "amount": 30, "unit": "ml" },
+    { "id": "cynar", "amount": 30, "unit": "ml" },
+    { "id": "rye-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Aperol, Cynar and rye whiskey with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Aperol, Cynar und Rye Whiskey mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/teton-tanya-boulevardier/"
+}

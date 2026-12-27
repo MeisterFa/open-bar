@@ -1,0 +1,23 @@
+{
+  "name": "Virgin Swimming Pool",
+  "glass": "highball",
+  "color": "#93d6d3",
+  "ingredients": [
+    { "id": "pineapple-juice", "amount": 100, "unit": "ml" },
+    { "id": "cream", "amount": 30, "unit": "ml" },
+    { "id": "coconut-syrup", "amount": 20, "unit": "ml" },
+    { "id": "blue-curacao-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pineapple juice, cream, coconut syrup and blue curaçao syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice."
+    ],
+    "de": [
+      "Ananassaft, Sahne, Kokossirup und Blue-Curaçao-Sirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.cocktaildreams.de/cooldrinks/cocktailrezept.virgin-swimming-pool.8129.html"
+}

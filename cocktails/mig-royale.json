@@ -1,0 +1,23 @@
+{
+  "name": "MIG Royale",
+  "glass": "coupe",
+  "color": "#efeac7",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "cointreau", "amount": 22.5, "unit": "ml" },
+    { "id": "maraschino", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, Cointreau, maraschino liqueur and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Gin, Cointreau, Maraschinolikör und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/mig-royale/data.json"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Kir Royale",
+  "glass": "flute",
+  "color": "#8a4658",
+  "ingredients": [
+    { "id": "creme-de-cassis", "amount": 15, "unit": "ml" },
+    { "id": "champagne", "amount": 120, "unit": "ml" },
+    { "id": "raspberry", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the crème de cassis into a chilled champagne flute.",
+      "Top up with champagne.",
+      "Garnish with a raspberry."
+    ],
+    "de": [
+      "Crème de Cassis in eine gekühlte Sektflöte gießen.",
+      "Mit Champagner auffüllen.",
+      "Mit einer Himbeere garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/kir-royale.json"
+}

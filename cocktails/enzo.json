@@ -1,0 +1,23 @@
+{
+  "name": "Enzo",
+  "glass": "highball",
+  "color": "#b4472f",
+  "ingredients": [
+    { "id": "fernet-branca", "amount": 22.5, "unit": "ml" },
+    { "id": "campari", "amount": 22.5, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 45, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the Fernet-Branca, Campari and red vermouth and stir.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Fernet-Branca, Campari und roten Wermut dazugeben und umrühren.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/enzo/"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Sleepy Girl Mocktail",
+  "glass": "highball",
+  "color": "#b3223c",
+  "soft": true,
+  "ingredients": [
+    { "id": "cherry-juice", "amount": 120, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the cherry juice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with mint and a cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Kirschsaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit Minze und einer Kirsche garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/alexawhatsfordinner/sleepy-girl-mocktail"
+}

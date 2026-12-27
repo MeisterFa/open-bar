@@ -1,0 +1,28 @@
+{
+  "name": "Tea-Tini",
+  "glass": "martini",
+  "color": "#c78546",
+  "soft": true,
+  "ingredients": [
+    { "id": "tea", "amount": 90, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the black tea strong in advance and let it go cold.",
+      "Shake the tea, sugar syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Schwarzen Tee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Tee, Zuckersirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://www.foodnetwork.com/recipes/trisha-yearwood/tea-tini-mocktail-3672162"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Espresso Martini",
+  "glass": "martini",
+  "color": "#553321",
+  "classic": true,
+  "ingredients": [
+    { "id": "vodka", "amount": 50, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 10, "unit": "ml" },
+    { "id": "espresso", "amount": 45, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, coffee liqueur, sugar syrup and espresso with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Wodka, Kaffeelikör, Zuckersirup und Espresso mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/espresso-martini/"
+}

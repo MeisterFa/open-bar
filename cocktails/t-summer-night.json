@@ -1,0 +1,29 @@
+{
+  "name": "T. Summer Night",
+  "glass": "wine",
+  "color": "#ebebcb",
+  "ingredients": [
+    { "id": "prosecco", "amount": 90, "unit": "ml" },
+    { "id": "st-germain", "amount": 30, "unit": "ml" },
+    { "id": "gin", "amount": 15, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 11, "unit": "piece" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the mint leaves in the glass.",
+      "Fill the glass with ice, add the elderflower liqueur, gin and lime juice and stir.",
+      "Top up with prosecco and soda water and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Minzblätter im Glas leicht andrücken.",
+      "Das Glas mit Eis füllen, Holunderblütenlikör, Gin und Limettensaft dazugeben und umrühren.",
+      "Mit Prosecco und Sodawasser auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://cocktailclub.com/cocktails/hugo-summertime"
+}

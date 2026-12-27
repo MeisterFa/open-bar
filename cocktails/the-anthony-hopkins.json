@@ -1,0 +1,30 @@
+{
+  "name": "The Anthony Hopkins",
+  "glass": "wine",
+  "color": "#f7b05a",
+  "ingredients": [
+    { "id": "rose-syrup", "amount": 30, "unit": "ml" },
+    { "id": "mango-puree", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 37.5, "unit": "ml" },
+    { "id": "orange-juice", "amount": 37.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 30, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rose syrup, mango purée, lime juice and orange juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled wine glass.",
+      "Top up with soda water and stir gently.",
+      "Garnish with an orange slice and a cocktail cherry."
+    ],
+    "de": [
+      "Rosensirup, Mangopüree, Limettensaft und Orangensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Weinglas abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Orangenscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/anthony-hopkins/"
+}

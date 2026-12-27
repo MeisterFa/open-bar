@@ -1,0 +1,27 @@
+{
+  "name": "El Borracho",
+  "glass": "rocks",
+  "color": "#eac676",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Scotch whisky, pineapple juice, Cointreau, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Drip the Angostura bitters on top."
+    ],
+    "de": [
+      "Scotch Whisky, Ananassaft, Cointreau, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Angostura Bitters obenauf tropfen."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2026/10/el-borracho.html"
+}

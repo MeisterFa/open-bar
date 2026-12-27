@@ -1,0 +1,25 @@
+{
+  "name": "Maracuya Caipirinha",
+  "glass": "rocks",
+  "color": "#f0b743",
+  "ingredients": [
+    { "id": "cachaca", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "passionfruit-puree", "amount": 15, "unit": "ml" },
+    { "id": "peach-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "absinthe", "amount": 4, "unit": "ml" },
+    { "id": "lime-slice", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cachaça, lime juice, passion fruit purée, peach liqueur, absinthe and lime slices with plenty of ice for about 15 seconds.",
+      "Strain into a chilled tumbler."
+    ],
+    "de": [
+      "Cachaça, Limettensaft, Maracujapüree, Pfirsichlikör, Absinth und Limettenscheiben mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen gekühlten Tumbler abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/maracuya-caipirinha/"
+}

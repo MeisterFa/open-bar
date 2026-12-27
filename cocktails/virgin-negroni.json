@@ -1,0 +1,25 @@
+{
+  "name": "Virgin Negroni",
+  "glass": "rocks",
+  "color": "#c54635",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 30, "unit": "ml" },
+    { "id": "alcohol-free-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "alcohol-free-aperitif", "amount": 30, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the alcohol-free gin, alcohol-free vermouth and alcohol-free bitter aperitif with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Alkoholfreien Gin, alkoholfreien Wermut und alkoholfreien Bitter-Aperitif mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://lyres.com/products/negroni-mocktail-recipe"
+}

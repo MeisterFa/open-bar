@@ -1,0 +1,27 @@
+{
+  "name": "House of Gucci Mane",
+  "glass": "coupe",
+  "color": "#b26445",
+  "ingredients": [
+    { "id": "amaro-montenegro", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "fino", "amount": 15, "unit": "ml" },
+    { "id": "chambord", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "raspberry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Amaro Montenegro, pineapple juice, fino sherry, Chambord and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a raspberry."
+    ],
+    "de": [
+      "Amaro Montenegro, Ananassaft, Fino-Sherry, Chambord und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Himbeere garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/house-of-gucci-mane-french-martini/"
+}

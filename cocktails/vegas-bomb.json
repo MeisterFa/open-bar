@@ -1,0 +1,25 @@
+{
+  "name": "Vegas Bomb",
+  "glass": "shot",
+  "color": "#e9c87c",
+  "ingredients": [
+    { "id": "whiskey", "amount": 15, "unit": "ml" },
+    { "id": "peach-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "coconut-rum", "amount": 15, "unit": "ml" },
+    { "id": "energy-drink", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the whiskey, peach liqueur and coconut rum with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass.",
+      "Top up with energy drink and stir gently."
+    ],
+    "de": [
+      "Whiskey, Pfirsichlikör und Kokoslikör mit Rum mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen.",
+      "Mit Energydrink auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/vegas-bomb.json"
+}

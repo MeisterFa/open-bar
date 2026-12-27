@@ -1,0 +1,27 @@
+{
+  "name": "Man O' War",
+  "glass": "coupe",
+  "color": "#d68c50",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "orange-curacao", "amount": 15, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, orange curaçao, red vermouth and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lemon twist and a cocktail cherry."
+    ],
+    "de": [
+      "Bourbon, Orange Curaçao, roten Wermut und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Zitronenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/man-o-war/data.json"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Sparkling Peach Lemonade",
+  "glass": "highball",
+  "color": "#f0ebca",
+  "soft": true,
+  "ingredients": [
+    { "id": "peach-slice", "amount": 6, "unit": "piece" },
+    { "id": "honey-syrup", "amount": 35, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the peach slices in the glass.",
+      "Fill the glass with ice, add the honey syrup and lemon juice and stir.",
+      "Top up with soda water and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Pfirsichspalten im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Honigsirup und Zitronensaft dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://allthehealthythings.com/sparkling-peach-lemonade/"
+}

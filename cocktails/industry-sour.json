@@ -1,0 +1,26 @@
+{
+  "name": "Industry Sour",
+  "glass": "coupe",
+  "color": "#7b663a",
+  "ingredients": [
+    { "id": "fernet-branca", "amount": 30, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Fernet-Branca, green Chartreuse, sugar syrup and lime juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Fernet-Branca, grüne Chartreuse, Zuckersirup und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.theeducatedbarfly.com/industry-sour/"
+}

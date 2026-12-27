@@ -1,0 +1,28 @@
+{
+  "name": "Cucumber Sekanjabin Sharbat",
+  "glass": "highball",
+  "color": "#eeeed8",
+  "ingredients": [
+    { "id": "sugar", "amount": 50, "unit": "g" },
+    { "id": "water", "amount": 70, "unit": "ml" },
+    { "id": "salt", "amount": 0.3, "unit": "g" },
+    { "id": "mint-leaf", "amount": 10, "unit": "piece" },
+    { "id": "apple-cider-vinegar", "amount": 11, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 14, "unit": "piece" },
+    { "id": "whey", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, simmer the sugar and salt with a little more than half of the water for 3 minutes. Take it off the heat, add the vinegar and most of the mint, let it cool and strain. It is easiest to make enough for all drinks at once.",
+      "Grate the cucumber and chop the rest of the mint.",
+      "Fill a tall glass with ice. Add the mint syrup, cucumber, mint, whey and the rest of the water and stir well."
+    ],
+    "de": [
+      "Vorher Zucker und Salz mit etwas mehr als der Hälfte des Wassers 3 Minuten köcheln. Vom Herd nehmen, Essig und den Großteil der Minze dazugeben, abkühlen lassen und abseihen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Die Gurke raspeln und die restliche Minze hacken.",
+      "Ein hohes Glas mit Eis füllen. Minzsirup, Gurke, Minze, Molke und das restliche Wasser dazugeben und gut umrühren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

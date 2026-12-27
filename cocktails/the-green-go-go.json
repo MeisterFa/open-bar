@@ -1,0 +1,31 @@
+{
+  "name": "The Green Go-Go",
+  "glass": "rocks",
+  "color": "#a3dda6",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 60, "unit": "ml" },
+    { "id": "cucumber-juice", "amount": 30, "unit": "ml" },
+    { "id": "green-tea", "amount": 30, "unit": "ml" },
+    { "id": "mint-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the juice, blend a piece of cucumber and press it through a fine sieve.",
+      "Brew the green tea strong in advance and let it go cold.",
+      "Shake the alcohol-free gin, cucumber juice, green tea, mint syrup and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a cucumber slice."
+    ],
+    "de": [
+      "Für den Saft ein Stück Gurke mixen und durch ein feines Sieb drücken.",
+      "Grünen Tee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Alkoholfreien Gin, Gurkensaft, grünen Tee, Minzsirup und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/the-green-go-go"
+}

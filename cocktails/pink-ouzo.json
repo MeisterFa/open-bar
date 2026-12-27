@@ -1,0 +1,24 @@
+{
+  "name": "Pink cocktail with Ouzo",
+  "glass": "highball",
+  "color": "#e7cdcf",
+  "ingredients": [
+    { "id": "ouzo", "amount": 60, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "water", "amount": 185, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 6, "unit": "piece" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the ouzo, grenadine and water and stir.",
+      "Garnish with mint and a lime slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Ouzo, Grenadine und Wasser dazugeben und umrühren.",
+      "Mit Minze und einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/pink-ouzo.json"
+}

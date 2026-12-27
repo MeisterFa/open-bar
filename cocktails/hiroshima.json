@@ -1,0 +1,20 @@
+{
+  "name": "Hiroshima",
+  "glass": "shot",
+  "color": "#cf7d67",
+  "ingredients": [
+    { "id": "sambuca", "amount": 22.5, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 10, "unit": "ml" },
+    { "id": "absinthe", "amount": 22.5, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Slowly pour the sambuca, Irish cream, absinthe and grenadine into a shot glass one after the other, over the back of a spoon, so that layers form."
+    ],
+    "de": [
+      "Sambuca, Irish Cream, Absinth und Grenadine nacheinander langsam über einen Löffelrücken in ein Shotglas gießen, sodass Schichten entstehen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/hiroshima.json"
+}

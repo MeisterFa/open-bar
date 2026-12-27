@@ -1,0 +1,25 @@
+{
+  "name": "Rabo de Galo",
+  "glass": "rocks",
+  "color": "#a15030",
+  "ingredients": [
+    { "id": "cachaca", "amount": 45, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "cynar", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the cachaça, red vermouth and Cynar with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lime twist."
+    ],
+    "de": [
+      "Cachaça, roten Wermut und Cynar mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Limettenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/rabo-de-galo/"
+}

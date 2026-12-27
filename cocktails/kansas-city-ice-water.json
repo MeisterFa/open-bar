@@ -1,0 +1,24 @@
+{
+  "name": "Kansas City Ice Water",
+  "glass": "highball",
+  "color": "#eaebcf",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "triple-sec", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the gin, vodka, triple sec and lime juice.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Gin, Wodka, Triple Sec und Limettensaft dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/kansas-city-ice-water.json"
+}

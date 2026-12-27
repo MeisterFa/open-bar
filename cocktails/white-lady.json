@@ -1,0 +1,23 @@
+{
+  "name": "White Lady",
+  "glass": "coupe",
+  "color": "#efe9c2",
+  "classic": true,
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "triple-sec", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, triple sec and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Gin, Triple Sec und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/white-lady/"
+}

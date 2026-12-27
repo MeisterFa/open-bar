@@ -1,0 +1,26 @@
+{
+  "name": "Jakartian Peardition",
+  "glass": "coupe",
+  "color": "#e1c08c",
+  "ingredients": [
+    { "id": "arrack", "amount": 30, "unit": "ml" },
+    { "id": "sherry", "amount": 22.5, "unit": "ml" },
+    { "id": "pear-brandy", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the arrack, sherry, pear brandy, lime juice, grapefruit juice, almond syrup and cinnamon syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Arrak, Sherry, Birnenbrand, Limettensaft, Grapefruitsaft, Mandelsirup und Zimtsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/jakartian-peardition/"
+}

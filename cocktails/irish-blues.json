@@ -1,0 +1,26 @@
+{
+  "name": "Irish Blues",
+  "glass": "martini",
+  "color": "#e5cfb2",
+  "ingredients": [
+    { "id": "blueberry-vodka", "amount": 30, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 30, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "cream", "amount": 7.5, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the blueberry vodka, Irish cream, Cointreau and cream with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Heidelbeer-Wodka, Irish Cream, Cointreau und Sahne mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/irish-blues.json"
+}

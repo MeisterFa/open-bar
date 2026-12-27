@@ -1,0 +1,23 @@
+{
+  "name": "Frozen Mudslide",
+  "glass": "highball",
+  "color": "#ba9b7e",
+  "ingredients": [
+    { "id": "coffee-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 45, "unit": "ml" },
+    { "id": "ice-cream", "amount": 150, "unit": "g" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the coffee liqueur, vodka, Irish cream and vanilla ice cream with a handful of ice until smooth.",
+      "Pour into a chilled tall glass."
+    ],
+    "de": [
+      "Kaffeelikör, Wodka, Irish Cream und Vanilleeis mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/frozen-mudslide/"
+}

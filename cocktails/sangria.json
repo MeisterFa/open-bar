@@ -1,0 +1,30 @@
+{
+  "name": "Sangria",
+  "glass": "wine",
+  "color": "#8a1a2e",
+  "ingredients": [
+    { "id": "red-wine", "amount": 150, "unit": "ml" },
+    { "id": "orange", "amount": 0.2, "unit": "piece" },
+    { "id": "apple", "amount": 0.2, "unit": "piece" },
+    { "id": "sugar", "amount": 7.2, "unit": "g" },
+    { "id": "brandy", "amount": 2, "unit": "ml" },
+    { "id": "cointreau", "amount": 2, "unit": "ml" },
+    { "id": "lemon", "amount": 0.2, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Best made in a jug for many guests. The amounts are for one glass.",
+      "Cut the fruit into bite-sized pieces, sprinkle with the sugar and leave for 20 minutes.",
+      "Add the red wine, brandy and Cointreau and chill for 1 to 4 hours.",
+      "Serve in wine glasses filled with ice."
+    ],
+    "de": [
+      "Am besten in einem Krug für viele Gäste zubereiten. Die Mengen gelten für ein Glas.",
+      "Das Obst in mundgerechte Stücke schneiden, mit dem Zucker bestreuen und 20 Minuten ziehen lassen.",
+      "Rotwein, Weinbrand und Cointreau dazugeben und 1 bis 4 Stunden kühlen.",
+      "In Weingläsern mit Eis servieren."
+    ]
+  },
+  "source": "https://www.acouplecooks.com/gin-gimlet-cocktail/"
+}

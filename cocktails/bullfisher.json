@@ -1,0 +1,25 @@
+{
+  "name": "Bullfisher",
+  "glass": "highball",
+  "color": "#eccc75",
+  "ingredients": [
+    { "id": "coconut-rum", "amount": 45, "unit": "ml" },
+    { "id": "apple-juice", "amount": 120, "unit": "ml" },
+    { "id": "ginger-ale", "amount": 100, "unit": "ml" },
+    { "id": "apple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the coconut rum and apple juice.",
+      "Top up with ginger ale and stir gently.",
+      "Garnish with an apple slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Kokoslikör mit Rum und Apfelsaft dazugeben.",
+      "Mit Ginger Ale auffüllen und kurz umrühren.",
+      "Mit einer Apfelscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/bullfisher.json"
+}

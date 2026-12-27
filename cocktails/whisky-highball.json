@@ -1,0 +1,24 @@
+{
+  "name": "Whisky Highball",
+  "glass": "highball",
+  "color": "#dfbf94",
+  "ingredients": [
+    { "id": "whiskey", "amount": 60, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the whiskey.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Whiskey dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://cocktailclub.com/cocktails/whisky-highball-2"
+}

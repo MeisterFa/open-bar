@@ -1,0 +1,23 @@
+{
+  "name": "More Supreme",
+  "glass": "coupe",
+  "color": "#ec926d",
+  "ingredients": [
+    { "id": "rhum-agricole", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 15, "unit": "ml" },
+    { "id": "campari", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rhum agricole, lime juice, demerara syrup and Campari with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Rhum Agricole, Limettensaft, Rohrzuckersirup und Campari mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/more-supreme/"
+}

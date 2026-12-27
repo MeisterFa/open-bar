@@ -1,0 +1,23 @@
+{
+  "name": "Strawberry Watermelon Cooler",
+  "glass": "highball",
+  "color": "#f15b5a",
+  "soft": true,
+  "ingredients": [
+    { "id": "strawberry", "amount": 6, "unit": "piece" },
+    { "id": "melon", "amount": 170, "unit": "g" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the strawberries, watermelon and lemon juice with a handful of ice until smooth.",
+      "Pour into a chilled tall glass."
+    ],
+    "de": [
+      "Erdbeeren, Wassermelone und Zitronensaft mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/strawberry-watermelon-juice.json"
+}

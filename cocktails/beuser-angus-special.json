@@ -1,0 +1,28 @@
+{
+  "name": "Beuser & Angus Special",
+  "glass": "rocks",
+  "color": "#d5e5a3",
+  "ingredients": [
+    { "id": "green-chartreuse", "amount": 52.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "maraschino", "amount": 10, "unit": "ml" },
+    { "id": "egg-white", "amount": 1, "unit": "piece" },
+    { "id": "sugar-syrup", "amount": 2.5, "unit": "ml" },
+    { "id": "orange-flower-water", "amount": 5, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the green Chartreuse, lime juice, maraschino liqueur, egg white, sugar syrup and orange flower water hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Grüne Chartreuse, Limettensaft, Maraschinolikör, Eiweiß, Zuckersirup und Orangenblütenwasser ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/beuser-angus-special/"
+}

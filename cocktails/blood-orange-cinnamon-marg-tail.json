@@ -1,0 +1,32 @@
+{
+  "name": "Blood Orange Cinnamon Marg-Tail",
+  "glass": "rocks",
+  "color": "#e57054",
+  "ingredients": [
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "blood-orange-juice", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-powder", "amount": 0.2, "unit": "g" },
+    { "id": "soda-water", "amount": 100, "unit": "ml" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lemon and dip it in sugar.",
+      "Shake the blood orange juice, lime juice, agave syrup and ground cinnamon with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a cinnamon stick."
+    ],
+    "de": [
+      "Den Glasrand mit Zitrone befeuchten und in Zucker tauchen.",
+      "Blutorangensaft, Limettensaft, Agavendicksaft und gemahlenen Zimt mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zimtstange garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/ClaireGibaut/blood-orange-cinnamon-marg-tail"
+}

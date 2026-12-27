@@ -1,0 +1,21 @@
+{
+  "name": "Peach Tea Lemonade",
+  "glass": "highball",
+  "color": "#d7a669",
+  "soft": true,
+  "ingredients": [
+    { "id": "tea", "amount": 100, "unit": "ml" },
+    { "id": "lemonade", "amount": 100, "unit": "ml" },
+    { "id": "peach-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the cold green tea, still lemonade and peach syrup and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Kalten grünen Tee, stille Zitronenlimonade und Pfirsichsirup dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/peach-green-tea-lemonade.json"
+}

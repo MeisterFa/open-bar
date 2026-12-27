@@ -1,0 +1,27 @@
+{
+  "name": "Trader Vic's Sour",
+  "glass": "rocks",
+  "color": "#e6c181",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 60, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Scotch whisky, lemon juice, almond syrup and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon slice and an edible flower."
+    ],
+    "de": [
+      "Scotch Whisky, Zitronensaft, Mandelsirup und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenscheibe und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/trader-vics-sour/"
+}

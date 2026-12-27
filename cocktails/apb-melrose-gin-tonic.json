@@ -1,0 +1,28 @@
+{
+  "name": "APB Melrose Gin & Tonic",
+  "glass": "highball",
+  "color": "#e3e9c4",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "st-germain", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "tonic-water", "amount": 45, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with crushed ice. Pour in the gin, elderflower liqueur, lime juice and sugar syrup.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a lemon slice and an edible flower."
+    ],
+    "de": [
+      "Ein hohes Glas mit Crushed Ice füllen. Gin, Holunderblütenlikör, Limettensaft und Zuckersirup dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/gin-and-tonic-from-apb-melrose/"
+}

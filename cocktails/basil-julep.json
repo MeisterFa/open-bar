@@ -1,0 +1,24 @@
+{
+  "name": "Basil Julep",
+  "glass": "rocks",
+  "color": "#e0a85e",
+  "ingredients": [
+    { "id": "irish-whiskey", "amount": 60, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "basil-leaf", "amount": 9, "unit": "piece" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the basil leaves in the glass.",
+      "Fill the glass with crushed ice, add the Irish whiskey and sugar syrup and stir.",
+      "Garnish with a basil leaf."
+    ],
+    "de": [
+      "Basilikumblätter im Glas leicht andrücken.",
+      "Das Glas mit Crushed Ice füllen, irischen Whiskey und Zuckersirup dazugeben und umrühren.",
+      "Mit einem Basilikumblatt garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/basil-julep"
+}

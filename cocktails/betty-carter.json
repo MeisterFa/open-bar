@@ -1,0 +1,27 @@
+{
+  "name": "Betty Carter",
+  "glass": "coupe",
+  "color": "#825935",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "pedro-ximenez", "amount": 22.5, "unit": "ml" },
+    { "id": "amaro-nonino", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, Pedro Ximénez sherry, Amaro Nonino and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with an orange twist and mint."
+    ],
+    "de": [
+      "Bourbon, Pedro-Ximénez-Sherry, Amaro Nonino und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Orangenzeste und Minze garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/betty-carter"
+}

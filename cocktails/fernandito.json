@@ -1,0 +1,22 @@
+{
+  "name": "Fernandito",
+  "glass": "rocks",
+  "color": "#4f2914",
+  "classic": true,
+  "ingredients": [
+    { "id": "fernet-branca", "amount": 50, "unit": "ml" },
+    { "id": "cola", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the Fernet-Branca.",
+      "Top up with cola and stir gently."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Fernet-Branca dazugeben.",
+      "Mit Cola auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://iba-world.com/fernandito/"
+}

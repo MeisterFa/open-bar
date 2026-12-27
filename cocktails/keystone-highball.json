@@ -1,0 +1,28 @@
+{
+  "name": "Keystone Highball",
+  "glass": "highball",
+  "color": "#d7ae7f",
+  "ingredients": [
+    { "id": "whiskey", "amount": 45, "unit": "ml" },
+    { "id": "st-germain", "amount": 15, "unit": "ml" },
+    { "id": "tea", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the whiskey, elderflower liqueur and tea with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Whiskey, Holunderblütenlikör und Tee mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/keystone-highball/"
+}

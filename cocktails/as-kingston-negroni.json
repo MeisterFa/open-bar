@@ -1,0 +1,28 @@
+{
+  "name": "A.S. Kingston Negroni",
+  "glass": "rocks",
+  "color": "#ee573c",
+  "ingredients": [
+    { "id": "overproof-rum", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "sherry", "amount": 7.5, "unit": "ml" },
+    { "id": "coffee-bean", "amount": 5, "unit": "piece" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the overproof rum, Campari, red vermouth, sherry and coffee beans with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lime twist and an orange slice."
+    ],
+    "de": [
+      "Overproof-Rum, Campari, roten Wermut, Sherry und Kaffeebohnen mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Limettenzeste und einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/anthony-schmidts-kingston-negroni/"
+}

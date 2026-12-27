@@ -1,0 +1,26 @@
+{
+  "name": "Manager's Meeting",
+  "glass": "rocks",
+  "color": "#c27d4f",
+  "ingredients": [
+    { "id": "mezcal", "amount": 52.5, "unit": "ml" },
+    { "id": "amaro-montenegro", "amount": 22.5, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "mole-bitters", "amount": 1, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, Amaro Montenegro, Cointreau and mole bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Mezcal, Amaro Montenegro, Cointreau und Mole-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/1mwg6mm/managers_meeting/"
+}

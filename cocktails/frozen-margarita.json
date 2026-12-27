@@ -1,0 +1,27 @@
+{
+  "name": "Frozen Margarita",
+  "glass": "rocks",
+  "color": "#ecda9e",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "cointreau", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "ice", "amount": 330, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Blend the white tequila, Cointreau, lime juice, orange juice and agave syrup with a handful of ice until smooth.",
+      "Strain into a tumbler filled with crushed ice."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Weißen Tequila, Cointreau, Limettensaft, Orangensaft und Agavendicksaft mit einer Handvoll Eis fein mixen.",
+      "In einen Tumbler mit Crushed Ice abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/haley-traubs-frozen-margarita/"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Shirley Tonic",
+  "glass": "highball",
+  "color": "#c02240",
+  "ingredients": [
+    { "id": "pomegranate-juice", "amount": 120, "unit": "ml" },
+    { "id": "sugar", "amount": 6, "unit": "g" },
+    { "id": "ginger-slice", "amount": 1, "unit": "piece" },
+    { "id": "clove", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 0.5, "unit": "piece" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, simmer the pomegranate juice with the sugar, ginger, clove and cinnamon stick over low heat until only about 30 ml is left. For more drinks, cook everything in one pot.",
+      "Strain the syrup and let it go cold.",
+      "Fill a tall glass with ice, pour in the syrup and top up with soda water. Stir gently.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Vorher Granatapfelsaft mit Zucker, Ingwer, Nelke und Zimtstange bei kleiner Hitze einkochen, bis nur noch etwa 30 ml übrig sind. Für mehrere Drinks alles zusammen in einem Topf kochen.",
+      "Den Sirup abseihen und kalt werden lassen.",
+      "Ein hohes Glas mit Eis füllen, den Sirup dazugeben und mit Sodawasser auffüllen. Kurz umrühren.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://blog.sectionyellow.com/mocktail-recipes/"
+}

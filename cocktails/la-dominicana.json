@@ -1,0 +1,24 @@
+{
+  "name": "La Dominicana",
+  "glass": "martini",
+  "color": "#98613e",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 45, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 45, "unit": "ml" },
+    { "id": "cream", "amount": 25, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the dark rum and coffee liqueur with ice for about 30 seconds, until very cold.",
+      "Strain into a martini glass filled with ice.",
+      "Lightly whip the cream and spoon it on top."
+    ],
+    "de": [
+      "Dunklen Rum und Kaffeelikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein Martiniglas mit Eis abseihen.",
+      "Sahne leicht anschlagen und vorsichtig obenauf geben."
+    ]
+  },
+  "source": "https://tuxedono2.com/la-dominicana-cocktail-recipe"
+}

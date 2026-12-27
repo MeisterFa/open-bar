@@ -1,0 +1,22 @@
+{
+  "name": "Blue Lady",
+  "glass": "coupe",
+  "color": "#39a6e8",
+  "ingredients": [
+    { "id": "blue-curacao", "amount": 60, "unit": "ml" },
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the blue curaçao, white rum and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Blue Curaçao, weißen Rum und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/blue-lady.json"
+}

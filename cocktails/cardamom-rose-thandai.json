@@ -1,0 +1,34 @@
+{
+  "name": "Cardamom-Rose Thandai",
+  "glass": "rocks",
+  "color": "#f6ecc4",
+  "soft": true,
+  "ingredients": [
+    { "id": "milk", "amount": 120, "unit": "ml" },
+    { "id": "sugar", "amount": 6, "unit": "g" },
+    { "id": "almond", "amount": 2, "unit": "piece" },
+    { "id": "rose-water", "amount": 1.3, "unit": "ml" },
+    { "id": "fennel-seed", "amount": 0.3, "unit": "g" },
+    { "id": "cardamom-pod", "amount": 2, "unit": "piece" },
+    { "id": "turmeric-powder", "amount": 0.2, "unit": "g" },
+    { "id": "salt", "amount": 0.2, "unit": "g" },
+    { "id": "pepper", "amount": 0.1, "unit": "g" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, blend the milk with the sugar, almonds, rose water, fennel seeds, cardamom, turmeric, salt and pepper. It is easiest to make enough for all drinks at once.",
+      "Heat gently without boiling, strain and let it go cold.",
+      "Fill a tumbler with ice and pour in the spiced milk.",
+      "Garnish with an edible flower, ideally rose petals."
+    ],
+    "de": [
+      "Vorher die Milch mit Zucker, Mandeln, Rosenwasser, Fenchelsamen, Kardamom, Kurkuma, Salz und Pfeffer fein mixen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Vorsichtig erhitzen, nicht kochen, dann abseihen und kalt werden lassen.",
+      "Einen Tumbler mit Eis füllen und die Gewürzmilch dazugießen.",
+      "Mit einer essbaren Blüte garnieren, am besten mit Rosenblättern."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

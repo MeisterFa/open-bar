@@ -1,0 +1,26 @@
+{
+  "name": "Parisian Dispatch",
+  "glass": "highball",
+  "color": "#e7e9cc",
+  "ingredients": [
+    { "id": "vermouth-bianco", "amount": 90, "unit": "ml" },
+    { "id": "absinthe", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the white vermouth, absinthe and almond syrup.",
+      "Top up with soda water and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Weißen Wermut, Absinth und Mandelsirup dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/parisian-dispatch-a-blanc-vermouth-cocktail/"
+}

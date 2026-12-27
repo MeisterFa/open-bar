@@ -1,0 +1,28 @@
+{
+  "name": "American Trilogy",
+  "glass": "rocks",
+  "color": "#d28b45",
+  "ingredients": [
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "rye-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the sugar in a mixing glass.",
+      "Add the rye whiskey, apple brandy and orange bitters and stir with ice for about 30 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Zucker im Rührglas zerdrücken.",
+      "Rye Whiskey, Apfelbrand und Orangen-Bitters dazugeben und mit Eis etwa 30 Sekunden rühren.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/american-trilogy.json"
+}

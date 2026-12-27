@@ -1,0 +1,25 @@
+{
+  "name": "Strawberry Shrub Soda",
+  "glass": "highball",
+  "color": "#e9a6a2",
+  "ingredients": [
+    { "id": "strawberry", "amount": 3, "unit": "piece" },
+    { "id": "sugar", "amount": 16, "unit": "g" },
+    { "id": "apple-cider-vinegar", "amount": 18, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Three days before, cut up the strawberries, mix them with the sugar and leave them in the fridge for two days. It is easiest to make a big jar for all drinks.",
+      "Strain, squeeze out the fruit well and stir in the vinegar until the sugar has dissolved.",
+      "Fill a tall glass with ice, pour in the strawberry shrub and top up with soda water. Stir gently."
+    ],
+    "de": [
+      "Drei Tage vorher Erdbeeren klein schneiden, mit dem Zucker mischen und zwei Tage in den Kühlschrank stellen. Am einfachsten gleich ein großes Glas für alle Drinks ansetzen.",
+      "Abseihen, die Früchte gut ausdrücken und den Essig einrühren, bis der Zucker gelöst ist.",
+      "Ein hohes Glas mit Eis füllen, den Erdbeer-Shrub dazugeben und mit Sodawasser auffüllen. Kurz umrühren."
+    ]
+  },
+  "source": "https://www.theflavorbender.com/vanilla-strawberry-shrub-syrup/"
+}

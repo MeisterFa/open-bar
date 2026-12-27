@@ -1,0 +1,28 @@
+{
+  "name": "Hermosillo",
+  "glass": "rocks",
+  "color": "#7d5a3c",
+  "ingredients": [
+    { "id": "brown-rum", "amount": 45, "unit": "ml" },
+    { "id": "espresso", "amount": 60, "unit": "ml" },
+    { "id": "ice-cream", "amount": 30, "unit": "g" },
+    { "id": "basil-leaf", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the brown rum and espresso with plenty of ice for about 15 seconds.",
+      "Strain into a chilled tumbler.",
+      "Add half a scoop of vanilla ice cream.",
+      "Clap the basil leaves between your hands and lay them on top.",
+      "Note: the drink comes from a bar menu that gives no amounts. These are a suggestion, so adjust them to taste."
+    ],
+    "de": [
+      "Braunen Rum und Espresso mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Eine halbe Kugel Vanilleeis dazugeben.",
+      "Basilikumblätter zwischen den Händen anklatschen und obenauf legen.",
+      "Hinweis: Der Drink stammt von einer Barkarte ohne Mengenangaben. Die Mengen sind ein Vorschlag, also nach Geschmack anpassen."
+    ]
+  }
+}

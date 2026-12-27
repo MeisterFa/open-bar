@@ -1,0 +1,27 @@
+{
+  "name": "Spiced Pomegranate Fizz",
+  "glass": "rocks",
+  "color": "#c02542",
+  "ingredients": [
+    { "id": "cardamom-syrup", "amount": 25, "unit": "ml" },
+    { "id": "pomegranate-juice", "amount": 45, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the cardamom syrup, boil equal parts sugar and water with a few crushed cardamom pods. Let it stand for 30 minutes, then strain.",
+      "Fill a tumbler with ice. Pour in the cardamom syrup and pomegranate juice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Für den Kardamomsirup gleich viel Zucker und Wasser mit ein paar angedrückten Kardamomkapseln aufkochen, 30 Minuten ziehen lassen und abseihen.",
+      "Einen Tumbler mit Eis füllen. Kardamomsirup und Granatapfelsaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://www.themediterraneandish.com/pomegranate-fizz-mocktail/"
+}

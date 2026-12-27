@@ -1,0 +1,30 @@
+{
+  "name": "Spiced Blood Orange Shrub",
+  "glass": "highball",
+  "color": "#e98b78",
+  "ingredients": [
+    { "id": "blood-orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar", "amount": 12.5, "unit": "g" },
+    { "id": "water", "amount": 30, "unit": "ml" },
+    { "id": "ginger-slice", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 0.25, "unit": "piece" },
+    { "id": "clove", "amount": 1, "unit": "piece" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "apple-cider-vinegar", "amount": 7.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 135, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, boil the sugar and water with the ginger, cinnamon stick, clove and orange peel until half of it is left. Let it cool and strain. It is easiest to make enough for all drinks at once.",
+      "Stir in the blood orange juice and vinegar.",
+      "Fill a tall glass with ice, pour in the shrub and top up with soda water. Stir gently."
+    ],
+    "de": [
+      "Vorher Zucker und Wasser mit Ingwer, Zimtstange, Gewürznelke und Orangenschale auf die Hälfte einkochen. Abkühlen lassen und abseihen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Blutorangensaft und Essig einrühren.",
+      "Ein hohes Glas mit Eis füllen, den Shrub dazugeben und mit Sodawasser auffüllen. Kurz umrühren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

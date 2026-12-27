@@ -1,0 +1,22 @@
+{
+  "name": "KiBa (Cherry Banana)",
+  "glass": "highball",
+  "color": "#da8b5e",
+  "soft": true,
+  "ingredients": [
+    { "id": "banana-juice", "amount": 150, "unit": "ml" },
+    { "id": "cherry-juice", "amount": 50, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the banana nectar.",
+      "Slowly pour the cherry juice over the back of a spoon so that it floats on top."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Bananennektar dazugeben.",
+      "Kirschsaft langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht."
+    ]
+  },
+  "source": "https://www.cocktaildreams.de/cooldrinks/cocktailrezept.kiba.1239.html"
+}

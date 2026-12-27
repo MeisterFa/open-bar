@@ -1,0 +1,25 @@
+{
+  "name": "Seven Seas Swizzle",
+  "glass": "highball",
+  "color": "#ddc184",
+  "ingredients": [
+    { "id": "arrack", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 1, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with crushed ice. Pour in the arrack, lime juice, sugar syrup and orange bitters and stir.",
+      "Garnish with mint and a little ground nutmeg."
+    ],
+    "de": [
+      "Ein hohes Glas mit Crushed Ice füllen. Arrak, Limettensaft, Zuckersirup und Orangen-Bitters dazugeben und umrühren.",
+      "Mit Minze und etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/seven-seas-swizzle/"
+}

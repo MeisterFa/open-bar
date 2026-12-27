@@ -1,0 +1,27 @@
+{
+  "name": "Insanely Good Gin & Tonic",
+  "glass": "highball",
+  "color": "#e9e7c6",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "suze", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "tonic-water", "amount": 140, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the gin, Suze, lime juice and Angostura bitters.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Gin, Suze, Limettensaft und Angostura Bitters dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/insanely-good-gin-tonic/"
+}

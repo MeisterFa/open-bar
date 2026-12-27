@@ -1,0 +1,28 @@
+{
+  "name": "Lynchburg Lemonade",
+  "glass": "highball",
+  "color": "#ead2a2",
+  "ingredients": [
+    { "id": "whiskey", "amount": 40, "unit": "ml" },
+    { "id": "triple-sec", "amount": 20, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 10, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 100, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the whiskey, triple sec, lemon juice and sugar syrup.",
+      "Top up with lemon-lime soda and stir gently.",
+      "Garnish with a lemon slice and a cocktail cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Whiskey, Triple Sec, Zitronensaft und Zuckersirup dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/lynchburg-lemonade.json"
+}

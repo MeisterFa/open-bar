@@ -1,0 +1,32 @@
+{
+  "name": "Strawberry-Ginger Limeade",
+  "glass": "highball",
+  "color": "#e6c0aa",
+  "soft": true,
+  "ingredients": [
+    { "id": "strawberry", "amount": 8, "unit": "piece" },
+    { "id": "ginger", "amount": 28, "unit": "g" },
+    { "id": "sugar", "amount": 50, "unit": "g" },
+    { "id": "water", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "salt", "amount": 0.3, "unit": "g" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, simmer half of the strawberries with the ginger, sugar and water for 15 to 20 minutes. It is easiest to make enough for all drinks at once.",
+      "Crush the other strawberries and strain the syrup over them. Stir in the lime juice and salt and let it go cold.",
+      "Fill a tall glass with ice, pour in the strawberry mix and top up with soda water. Stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Vorher die Hälfte der Erdbeeren mit Ingwer, Zucker und Wasser 15 bis 20 Minuten köcheln. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Die übrigen Erdbeeren zerdrücken und den Sirup darüber abseihen. Limettensaft und Salz einrühren und kalt werden lassen.",
+      "Ein hohes Glas mit Eis füllen, die Erdbeermischung dazugeben und mit Sodawasser auffüllen. Kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

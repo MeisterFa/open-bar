@@ -1,0 +1,23 @@
+{
+  "name": "Hard Sell",
+  "glass": "coupe",
+  "color": "#e5daaa",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "st-germain", "amount": 30, "unit": "ml" },
+    { "id": "malort", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, elderflower liqueur, Malört and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Gin, Holunderblütenlikör, Malört und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/hard-sell/"
+}

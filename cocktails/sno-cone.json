@@ -1,0 +1,25 @@
+{
+  "name": "Sno-Cone",
+  "glass": "wine",
+  "color": "#64b1d7",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "creme-de-cacao-white", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cocchi-aperitivo-americano", "amount": 15, "unit": "ml" },
+    { "id": "blue-curacao", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, white crème de cacao, lemon juice, Cocchi Americano, blue curaçao and cinnamon syrup with plenty of ice for about 15 seconds.",
+      "Strain into a wine glass filled with crushed ice."
+    ],
+    "de": [
+      "Gin, weiße Crème de Cacao, Zitronensaft, Cocchi Americano, Blue Curaçao und Zimtsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Weinglas mit Crushed Ice abseihen."
+    ]
+  },
+  "source": "https://www.corpserevived.com/post/sno-cone"
+}

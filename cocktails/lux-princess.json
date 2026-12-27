@@ -1,0 +1,33 @@
+{
+  "name": "Lux Princess",
+  "glass": "wine",
+  "color": "#d4837f",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "coconut-water", "amount": 90, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cherry-syrup", "amount": 15, "unit": "ml" },
+    { "id": "saline-solution", "amount": 1, "unit": "ml" },
+    { "id": "soda-water", "amount": 30, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the mint leaves in the shaker.",
+      "Add the coconut water, lime juice, almond syrup, cherry syrup and salt solution and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a wine glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Minzblätter im Shaker leicht andrücken.",
+      "Kokoswasser, Limettensaft, Mandelsirup, Kirschsirup und Salzlösung dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein Weinglas mit Eis gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/lux-princess-from-coltivare-houston/"
+}

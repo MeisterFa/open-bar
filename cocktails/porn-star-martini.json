@@ -1,0 +1,23 @@
+{
+  "name": "Porn Star Martini",
+  "glass": "coupe",
+  "color": "#e8a585",
+  "ingredients": [
+    { "id": "vanilla-vodka", "amount": 60, "unit": "ml" },
+    { "id": "passoa", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vanilla vodka, Passoã, sugar syrup and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Vanille-Wodka, Passoã, Zuckersirup und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/porn-star-martini/data.json"
+}

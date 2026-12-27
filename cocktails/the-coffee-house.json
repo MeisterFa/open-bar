@@ -1,0 +1,25 @@
+{
+  "name": "The Coffee House",
+  "glass": "rocks",
+  "color": "#93552f",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 52.5, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the rye whiskey, coffee liqueur and orange bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Rye Whiskey, Kaffeelikör und Orangen-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/the-coffee-house/"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Aqueduct",
+  "glass": "martini",
+  "color": "#eadcaa",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "apricot-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, Cointreau, apricot liqueur and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Wodka, Cointreau, Aprikosenlikör und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/aqueduct.json"
+}

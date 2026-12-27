@@ -1,0 +1,25 @@
+{
+  "name": "Cucumber Lime Mint Agua Fresca",
+  "glass": "highball",
+  "color": "#e2eabf",
+  "soft": true,
+  "ingredients": [
+    { "id": "cucumber-slice", "amount": 12, "unit": "piece" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 10, "unit": "piece" },
+    { "id": "sugar", "amount": 25, "unit": "g" },
+    { "id": "water", "amount": 75, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the cucumber slices, lime juice, mint leaves, sugar and water until smooth.",
+      "Strain through a fine sieve into a tall glass filled with ice."
+    ],
+    "de": [
+      "Gurkenscheiben, Limettensaft, Minzblätter, Zucker und Wasser fein mixen.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/cucumber-lime-mint-agua-fresca.json"
+}

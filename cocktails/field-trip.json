@@ -1,0 +1,28 @@
+{
+  "name": "Field Trip",
+  "glass": "rocks",
+  "color": "#ebd892",
+  "ingredients": [
+    { "id": "tequila-reposado", "amount": 15, "unit": "ml" },
+    { "id": "mezcal", "amount": 15, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 15, "unit": "ml" },
+    { "id": "suze", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the reposado tequila, mezcal, white vermouth, Suze, lime juice and agave syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled tumbler.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Tequila Reposado, Mezcal, weißen Wermut, Suze, Limettensaft und Agavendicksaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2026/09/field-trip.html"
+}

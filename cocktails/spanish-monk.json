@@ -1,0 +1,24 @@
+{
+  "name": "Spanish Monk",
+  "glass": "coupe",
+  "color": "#ebedc7",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "egg-white", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, lemon juice, green Chartreuse, sugar syrup and egg white hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Gin, Zitronensaft, grüne Chartreuse, Zuckersirup und Eiweiß ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/spanish-monk/"
+}

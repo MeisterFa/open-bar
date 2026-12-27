@@ -1,0 +1,24 @@
+{
+  "name": "Cranberry Tonic",
+  "glass": "highball",
+  "color": "#d03f40",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 90, "unit": "ml" },
+    { "id": "orange-juice", "amount": 45, "unit": "ml" },
+    { "id": "lime-cordial", "amount": 30, "unit": "ml" },
+    { "id": "tonic-water", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the gin, cranberry juice, orange juice and lime cordial.",
+      "Top up with tonic water and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Gin, Cranberrysaft, Orangensaft und Limettensirup dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/cranberry-tonic.json"
+}

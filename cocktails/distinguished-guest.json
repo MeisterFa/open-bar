@@ -1,0 +1,28 @@
+{
+  "name": "Distinguished Guest",
+  "glass": "coupe",
+  "color": "#ca3247",
+  "ingredients": [
+    { "id": "cucumber-slice", "amount": 3, "unit": "piece" },
+    { "id": "cranberry-juice", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "saline-solution", "amount": 0.3, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush 2 cucumber slices in the shaker.",
+      "Add the cranberry juice, lime juice, sugar syrup and salt solution and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with the last cucumber slice."
+    ],
+    "de": [
+      "2 Gurkenscheiben im Shaker zerdrücken.",
+      "Cranberrysaft, Limettensaft, Zuckersirup und Salzlösung dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit der letzten Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://vinepair.com/articles/best-non-alcoholic-cocktail-recipes/"
+}

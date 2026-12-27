@@ -1,0 +1,26 @@
+{
+  "name": "SmokeRoni",
+  "glass": "rocks",
+  "color": "#ee503c",
+  "ingredients": [
+    { "id": "mezcal", "amount": 15, "unit": "ml" },
+    { "id": "tequila-blanco", "amount": 15, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, white tequila, red vermouth and Campari with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Mezcal, weißen Tequila, roten Wermut und Campari mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://cocktailsdistilled.com/recipe/smokeroni/"
+}

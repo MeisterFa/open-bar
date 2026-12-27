@@ -1,0 +1,26 @@
+{
+  "name": "Currently Vibing",
+  "glass": "rocks",
+  "color": "#e8c473",
+  "ingredients": [
+    { "id": "alcohol-free-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free whiskey, pineapple juice, lemon juice and vanilla syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a pineapple slice."
+    ],
+    "de": [
+      "Alkoholfreien Whiskey, Ananassaft, Zitronensaft und Vanillesirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/currently-vibing"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Smooth Kiss",
+  "glass": "wine",
+  "color": "#ead0b1",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 40, "unit": "ml" },
+    { "id": "apple-juice", "amount": 20, "unit": "ml" },
+    { "id": "lime-juice", "amount": 20, "unit": "ml" },
+    { "id": "rose-syrup", "amount": 10, "unit": "ml" },
+    { "id": "soda-water", "amount": 100, "unit": "ml" },
+    { "id": "apple-slice", "amount": 1, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, apple juice, lime juice and rose syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled wine glass.",
+      "Top up with soda water and stir gently.",
+      "Garnish with an apple slice and an edible flower."
+    ],
+    "de": [
+      "Weißen Tequila, Apfelsaft, Limettensaft und Rosensirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Weinglas abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Apfelscheibe und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://botanica.hr/index.php?route=recipe/recipe&recipe_id=105"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "The Warday’s",
+  "glass": "coupe",
+  "color": "#cd7643",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "yellow-chartreuse", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the apple brandy, gin, red vermouth and yellow Chartreuse with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Apfelbrand, Gin, roten Wermut und gelbe Chartreuse mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/blog-post-the-wardays"
+}

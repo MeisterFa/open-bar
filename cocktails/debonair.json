@@ -1,0 +1,21 @@
+{
+  "name": "Debonair",
+  "glass": "coupe",
+  "color": "#dca453",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 75, "unit": "ml" },
+    { "id": "ginger-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Scotch whisky and ginger liqueur with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Scotch Whisky und Ingwerlikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/debonair.json"
+}

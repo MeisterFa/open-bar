@@ -1,0 +1,26 @@
+{
+  "name": "Wildest Redhead",
+  "glass": "rocks",
+  "color": "#bc764f",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "allspice-dram", "amount": 7.5, "unit": "ml" },
+    { "id": "cherry-heering", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Scotch whisky, lemon juice, honey syrup and allspice dram with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Slowly pour in the Cherry Heering so that it sinks to the bottom."
+    ],
+    "de": [
+      "Scotch Whisky, Zitronensaft, Honigsirup und Pimentlikör mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Cherry Heering langsam eingießen, sodass eine Schicht am Boden entsteht."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/wildest-redhead/"
+}

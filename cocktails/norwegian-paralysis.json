@@ -1,0 +1,30 @@
+{
+  "name": "Norwegian Paralysis",
+  "glass": "highball",
+  "color": "#fbc058",
+  "ingredients": [
+    { "id": "aquavit", "amount": 45, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "orange-juice", "amount": 45, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the aquavit, almond syrup, demerara syrup, lemon juice, pineapple juice and orange juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice.",
+      "Garnish with an orange twist, mint and a cocktail cherry."
+    ],
+    "de": [
+      "Aquavit, Mandelsirup, Rohrzuckersirup, Zitronensaft, Ananassaft und Orangensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen.",
+      "Mit einer Orangenzeste, Minze und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/norwegian-paralysis"
+}

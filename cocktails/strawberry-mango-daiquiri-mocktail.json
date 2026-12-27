@@ -1,0 +1,27 @@
+{
+  "name": "Virgin Strawberry Mango Daiquiri",
+  "glass": "wine",
+  "color": "#faa338",
+  "ingredients": [
+    { "id": "strawberry", "amount": 6, "unit": "piece" },
+    { "id": "mango", "amount": 80, "unit": "g" },
+    { "id": "mango-juice", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the strawberries, mango, mango nectar, soda water and lime juice with a handful of ice until smooth.",
+      "Pour into a chilled wine glass.",
+      "Garnish with a mint leaf."
+    ],
+    "de": [
+      "Erdbeeren, Mango, Mangonektar, Sodawasser und Limettensaft mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes Weinglas gießen.",
+      "Mit einem Minzblatt garnieren."
+    ]
+  },
+  "source": "https://www.ruchiskitchen.com/non-alcoholic-strawberry-mango-daiquiri/"
+}

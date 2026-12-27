@@ -1,0 +1,22 @@
+{
+  "name": "Apple Cider Lemonade",
+  "glass": "highball",
+  "color": "#ecd9a0",
+  "soft": true,
+  "ingredients": [
+    { "id": "apple-juice", "amount": 45, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 10, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 5, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with crushed ice. Pour in the apple juice, cinnamon syrup, vanilla syrup and lemon-lime soda and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Crushed Ice füllen. Apfelsaft, Zimtsirup, Vanillesirup und Zitronenlimonade dazugeben und umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/kristiwithatwist/apple-cider-lemonade-mocktail"
+}

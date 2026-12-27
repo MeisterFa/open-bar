@@ -1,0 +1,26 @@
+{
+  "name": "Cameron's Kick",
+  "glass": "coupe",
+  "color": "#e6be7c",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "irish-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Scotch whisky, Irish whiskey, lemon juice and almond syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Scotch Whisky, irischen Whiskey, Zitronensaft und Mandelsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/camerons-kick/data.json"
+}

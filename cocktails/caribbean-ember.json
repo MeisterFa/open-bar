@@ -1,0 +1,31 @@
+{
+  "name": "Caribbean Ember",
+  "glass": "highball",
+  "color": "#d59f5b",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 45, "unit": "ml" },
+    { "id": "rye-whiskey", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 15, "unit": "ml" },
+    { "id": "maple-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 5, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 120, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the dark rum, rye whiskey, pineapple juice, maple syrup, lime juice and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Dunklen Rum, Rye Whiskey, Ananassaft, Ahornsirup, Limettensaft und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/caribbean-ember-from-zasu-new-orleans/"
+}

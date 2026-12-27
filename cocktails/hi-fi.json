@@ -1,0 +1,21 @@
+{
+  "name": "Hi-Fi",
+  "glass": "highball",
+  "color": "#ffa041",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "orange-soda", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka.",
+      "Top up with orange soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka dazugeben.",
+      "Mit Orangenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/hi-fi.json"
+}

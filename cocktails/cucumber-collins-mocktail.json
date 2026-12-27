@@ -1,0 +1,29 @@
+{
+  "name": "Cucumber Collins Mocktail",
+  "glass": "highball",
+  "color": "#dee9ad",
+  "ingredients": [
+    { "id": "cucumber-juice", "amount": 75, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 40, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the juice, blend a piece of cucumber and press it through a fine sieve.",
+      "Shake the cucumber juice and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a cucumber slice."
+    ],
+    "de": [
+      "Für den Saft ein Stück Gurke mixen und durch ein feines Sieb drücken.",
+      "Gurkensaft und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://alwaysusebutter.com/clean-cucumber-collins-cocktail-non-alcoholic/"
+}

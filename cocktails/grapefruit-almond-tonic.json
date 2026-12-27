@@ -1,0 +1,29 @@
+{
+  "name": "Grapefruit Almond Tonic",
+  "glass": "highball",
+  "color": "#ebceac",
+  "ingredients": [
+    { "id": "grapefruit-juice", "amount": 30, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the grapefruit juice, cinnamon syrup, lime juice and almond syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a cinnamon stick."
+    ],
+    "de": [
+      "Grapefruitsaft, Zimtsirup, Limettensaft und Mandelsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zimtstange garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/grapefruit-almond-tonic/"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Tunnel",
+  "glass": "coupe",
+  "color": "#ee493e",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 22.5, "unit": "ml" },
+    { "id": "punt-e-mes", "amount": 7.5, "unit": "ml" },
+    { "id": "grapefruit-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, dry vermouth, Campari and Punt e Mes with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a grapefruit twist."
+    ],
+    "de": [
+      "Gin, trockenen Wermut, Campari und Punt e Mes mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Grapefruitzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/tunnel/"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Bobby Heugel's Tequila Sunrise",
+  "glass": "highball",
+  "color": "#a94752",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "creme-de-cassis", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "blackberry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, lemon juice, crème de cassis and grenadine with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice.",
+      "Garnish with a lemon slice and a blackberry."
+    ],
+    "de": [
+      "Weißen Tequila, Zitronensaft, Crème de Cassis und Grenadine mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen.",
+      "Mit einer Zitronenscheibe und einer Brombeere garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/bobby-heugels-tequila-sunrise/"
+}

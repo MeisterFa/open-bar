@@ -1,0 +1,28 @@
+{
+  "name": "Frozen Cherry Cola",
+  "glass": "highball",
+  "color": "#56301e",
+  "soft": true,
+  "ingredients": [
+    { "id": "cherry", "amount": 14, "unit": "piece" },
+    { "id": "vanilla-syrup", "amount": 5, "unit": "ml" },
+    { "id": "cola", "amount": 120, "unit": "ml" },
+    { "id": "ice-cream", "amount": 50, "unit": "g" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Pit the cherries and freeze them beforehand, or use frozen ones.",
+      "Blend the cherries and vanilla syrup with the ice until slushy.",
+      "Add the cold cola and blend for just a few seconds, so that it stays fizzy.",
+      "Pour into a chilled tall glass and put a scoop of ice cream on top."
+    ],
+    "de": [
+      "Kirschen vorher entsteinen und einfrieren oder gefrorene nehmen.",
+      "Kirschen und Vanillesirup mit dem Eis zu Slush mixen.",
+      "Die kalte Cola dazugeben und nur ein paar Sekunden mixen, damit sie sprudelig bleibt.",
+      "In ein gekühltes hohes Glas gießen und eine Kugel Eis obenauf setzen."
+    ]
+  },
+  "source": "https://hannahcooking.com/vanilla-cherry-coke-slushies/"
+}

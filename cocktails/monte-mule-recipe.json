@@ -1,0 +1,28 @@
+{
+  "name": "Monte Mule Recipe",
+  "glass": "rocks",
+  "color": "#cd965c",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "amaro-montenegro", "amount": 30, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the vodka, Amaro Montenegro and lime juice with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Wodka, Amaro Montenegro und Limettensaft mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/monte-mule-recipe/"
+}

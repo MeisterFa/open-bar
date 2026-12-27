@@ -1,0 +1,25 @@
+{
+  "name": "Roy Rogers",
+  "glass": "highball",
+  "color": "#562415",
+  "soft": true,
+  "ingredients": [
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cola", "amount": 180, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the grenadine.",
+      "Top up with cola and stir gently.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Grenadine dazugeben.",
+      "Mit Cola auffüllen und kurz umrühren.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.acouplecooks.com/roy-rogers-drink/"
+}

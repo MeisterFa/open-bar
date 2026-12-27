@@ -1,0 +1,22 @@
+{
+  "name": "Boozy Shakerato",
+  "glass": "coupe",
+  "color": "#533b1b",
+  "ingredients": [
+    { "id": "espresso", "amount": 36, "unit": "ml" },
+    { "id": "limoncello", "amount": 37.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the espresso, limoncello and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Espresso, Limoncello und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/boozy-shakerato/"
+}

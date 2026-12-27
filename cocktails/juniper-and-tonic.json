@@ -1,0 +1,29 @@
+{
+  "name": "Juniper and Tonic",
+  "glass": "rocks",
+  "color": "#e7ebc9",
+  "ingredients": [
+    { "id": "juniper-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "tonic-water", "amount": 75, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the juniper syrup in advance. The original recipe explains how.",
+      "Shake the juniper syrup and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Wacholdersirup vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Wacholdersirup und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/juniper-tonic/"
+}

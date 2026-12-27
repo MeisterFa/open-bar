@@ -1,0 +1,33 @@
+{
+  "name": "Virgin Brunch Star Martini",
+  "glass": "martini",
+  "color": "#f1cc78",
+  "ingredients": [
+    { "id": "chamomile-tea", "amount": 50, "unit": "ml" },
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "passion-fruit", "amount": 1, "unit": "piece" },
+    { "id": "vanilla-extract", "amount": 0.6, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "aquafaba", "amount": 20, "unit": "ml" },
+    { "id": "apple-juice", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, brew the chamomile tea, stir in the sugar and let it go cold.",
+      "Cut the passion fruit in half and keep one half for the garnish. Scoop the pulp of the other half into the shaker.",
+      "Add the tea, vanilla, lemon juice and aquafaba and shake hard with ice. Strain out the ice and shake again without it until foamy.",
+      "Strain through a fine sieve into a chilled martini glass and top up with apple juice and soda water.",
+      "Garnish with the other half of the passion fruit."
+    ],
+    "de": [
+      "Vorher den Kamillentee aufbrühen, den Zucker einrühren und kalt werden lassen.",
+      "Die Passionsfrucht halbieren und eine Hälfte zum Garnieren aufheben. Das Fruchtfleisch der anderen Hälfte in den Shaker löffeln.",
+      "Tee, Vanille, Zitronensaft und Aquafaba dazugeben und mit Eis kräftig schütteln. Das Eis abseihen und ohne Eis noch einmal schütteln, bis es schäumt.",
+      "Durch ein feines Sieb in ein gekühltes Martiniglas abseihen und mit Apfelsaft und Sodawasser auffüllen.",
+      "Mit der anderen Hälfte der Passionsfrucht garnieren."
+    ]
+  },
+  "source": "https://www.bbc.co.uk/food/collections/mocktail_recipes"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Virgin Chocolate Martini",
+  "glass": "martini",
+  "color": "#a49186",
+  "ingredients": [
+    { "id": "milk", "amount": 120, "unit": "ml" },
+    { "id": "chocolate-syrup", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the milk, chocolate syrup and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Milch, Schokoladensirup und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://www.foodnetwork.com/recipes/bobby-flay/chocolate-martini-mocktail-2009889"
+}

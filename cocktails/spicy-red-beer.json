@@ -1,0 +1,25 @@
+{
+  "name": "Spicy Red Beer",
+  "glass": "highball",
+  "color": "#e55d2e",
+  "ingredients": [
+    { "id": "salt", "amount": 1, "unit": "g" },
+    { "id": "tomato-juice", "amount": 165, "unit": "ml" },
+    { "id": "tabasco", "amount": 0.2, "unit": "ml" },
+    { "id": "worcestershire-sauce", "amount": 0.2, "unit": "ml" },
+    { "id": "beer", "amount": 330, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Pour the tomato juice, Tabasco and Worcestershire sauce into a chilled tall glass.",
+      "Top up with beer and stir gently."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Tomatensaft, Tabasco und Worcestersauce in ein gekühltes hohes Glas gießen.",
+      "Mit Bier auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/spicy-red-beer.json"
+}

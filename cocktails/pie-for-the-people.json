@@ -1,0 +1,27 @@
+{
+  "name": "Pie for the People",
+  "glass": "rocks",
+  "color": "#e7cda4",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "cocchi-aperitivo-americano", "amount": 30, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "apple-slice", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, Cocchi Americano, apple brandy and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled tumbler.",
+      "Garnish with a little ground nutmeg and 3 apple slices."
+    ],
+    "de": [
+      "Mezcal, Cocchi Americano, Apfelbrand und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Mit etwas gemahlener Muskatnuss und 3 Apfelscheiben garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/pie-for-the-people-stirred-mezcal-cocktail/"
+}

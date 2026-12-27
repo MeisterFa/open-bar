@@ -1,0 +1,27 @@
+{
+  "name": "AMF",
+  "glass": "highball",
+  "color": "#58b0e0",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "tequila", "amount": 30, "unit": "ml" },
+    { "id": "blue-curacao", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka, white rum, gin, tequila, blue curaçao, lemon juice and sugar syrup.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka, weißen Rum, Gin, Tequila, Blue Curaçao, Zitronensaft und Zuckersirup dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/amf.json"
+}

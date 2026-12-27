@@ -1,0 +1,26 @@
+{
+  "name": "Four Points",
+  "glass": "coupe",
+  "color": "#cc9e4f",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 37.5, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 15, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the dark rum, passion fruit syrup, green Chartreuse and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with 3 cocktail cherries."
+    ],
+    "de": [
+      "Dunklen Rum, Maracujasirup, grüne Chartreuse und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit 3 Cocktailkirschen garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/four-points"
+}

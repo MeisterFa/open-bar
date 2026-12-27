@@ -1,0 +1,26 @@
+{
+  "name": "Horse’s Neck",
+  "glass": "highball",
+  "color": "#dfb36e",
+  "classic": true,
+  "ingredients": [
+    { "id": "cognac", "amount": 40, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 120, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the cognac and Angostura bitters.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Cognac und Angostura Bitters dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/horses-neck/"
+}

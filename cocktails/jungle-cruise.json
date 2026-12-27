@@ -1,0 +1,30 @@
+{
+  "name": "Jungle Cruise",
+  "glass": "highball",
+  "color": "#fd734d",
+  "ingredients": [
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "prosecco", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pineapple juice, gin, Campari, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with prosecco and stir gently.",
+      "Garnish with a pineapple slice."
+    ],
+    "de": [
+      "Ananassaft, Gin, Campari, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Prosecco auffüllen und kurz umrühren.",
+      "Mit einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/jungle-cruise-tropical-highball/"
+}

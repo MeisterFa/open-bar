@@ -1,0 +1,26 @@
+{
+  "name": "Virgin Hugo",
+  "glass": "wine",
+  "color": "#ececc9",
+  "ingredients": [
+    { "id": "elderflower-syrup", "amount": 25, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "alcohol-free-sparkling-wine", "amount": 75, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 4, "unit": "piece" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the elderflower syrup and lime juice.",
+      "Top up with alcohol-free sparkling wine and stir gently.",
+      "Garnish with mint and a lime slice."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Holunderblütensirup und Limettensaft dazugeben.",
+      "Mit alkoholfreiem Sekt auffüllen und kurz umrühren.",
+      "Mit Minze und einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.cocktaildreams.de/cooldrinks/cocktailrezept.alkoholfreier-hugo.7246.html"
+}

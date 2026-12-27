@@ -1,0 +1,30 @@
+{
+  "name": "Green Kiwi Lemonade",
+  "glass": "highball",
+  "color": "#cfe08a",
+  "soft": true,
+  "ingredients": [
+    { "id": "kiwi", "amount": 0.5, "unit": "piece" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemonade", "amount": 120, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "water", "amount": 40, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Peel the kiwi, cut it up and crush it in the shaker with the sugar syrup.",
+      "Add the lemonade, lime juice, water and ice and shake.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Die Kiwi schälen, klein schneiden und im Shaker mit dem Zuckersirup zerdrücken.",
+      "Limonade, Limettensaft, Wasser und Eis dazugeben und schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.thespruceeats.com/delicious-mocktail-recipes-4169329"
+}

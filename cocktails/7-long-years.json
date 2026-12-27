@@ -1,0 +1,25 @@
+{
+  "name": "7 Long Years",
+  "glass": "rocks",
+  "color": "#c4874e",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 30, "unit": "ml" },
+    { "id": "ancho-reyes", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "sesame-oil", "amount": 0.7, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, Ancho Reyes, pineapple juice, lime juice, agave syrup and sesame oil with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Weißen Tequila, Ancho Reyes, Ananassaft, Limettensaft, Agavendicksaft und Sesamöl mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/7-long-years-a-savory-margarita/"
+}

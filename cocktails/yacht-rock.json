@@ -1,0 +1,31 @@
+{
+  "name": "Yacht Rock",
+  "glass": "wine",
+  "color": "#e96f43",
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "dark-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "campari", "amount": 22.5, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 15, "unit": "ml" },
+    { "id": "creme-de-cacao-white", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "orange-juice", "amount": 15, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Jamaican rum, dark rum, Campari, white vermouth, white crème de cacao, sugar syrup, lime juice and orange juice with plenty of ice for about 15 seconds.",
+      "Strain into a wine glass filled with crushed ice.",
+      "Garnish with a lime slice and an edible flower."
+    ],
+    "de": [
+      "Jamaika-Rum, dunklen Rum, Campari, weißen Wermut, weiße Crème de Cacao, Zuckersirup, Limettensaft und Orangensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Weinglas mit Crushed Ice abseihen.",
+      "Mit einer Limettenscheibe und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/yacht-rock/"
+}

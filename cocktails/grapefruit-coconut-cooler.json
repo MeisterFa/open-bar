@@ -1,0 +1,22 @@
+{
+  "name": "Grapefruit Coconut Cooler",
+  "glass": "highball",
+  "color": "#fdbba2",
+  "ingredients": [
+    { "id": "grapefruit-juice", "amount": 180, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 45, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 10, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the grapefruit juice, cream of coconut and agave syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice."
+    ],
+    "de": [
+      "Grapefruitsaft, Cream of Coconut und Agavendicksaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.foodnetwork.com/recipes/sunny-anderson/sunnys-grapefruit-coconut-cooler-4641204"
+}

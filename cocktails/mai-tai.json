@@ -1,0 +1,31 @@
+{
+  "name": "Mai-Tai",
+  "glass": "rocks",
+  "color": "#d1a269",
+  "classic": true,
+  "ingredients": [
+    { "id": "dark-rum", "amount": 30, "unit": "ml" },
+    { "id": "rhum-agricole", "amount": 30, "unit": "ml" },
+    { "id": "orange-curacao", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the dark rum, rhum agricole, orange curaçao, almond syrup, lime juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with a lime twist, mint and a pineapple slice."
+    ],
+    "de": [
+      "Dunklen Rum, Rhum Agricole, Orange Curaçao, Mandelsirup, Limettensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit einer Limettenzeste, Minze und einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/mai-tai/"
+}

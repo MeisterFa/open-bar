@@ -1,0 +1,38 @@
+{
+  "name": {
+    "en": "Layers",
+    "de": "Schichten"
+  },
+  "occasion": {
+    "en": "Fits every party",
+    "de": "Passt zu jeder Party"
+  },
+  "colors": {
+    "page": "#ffffff",
+    "pageText": "#15151a",
+    "hero": "#ffffff",
+    "heroText": "#15151a",
+    "shelf": "#ffffff",
+    "shelfText": "#15151a",
+    "card": "#ffffff",
+    "cardText": "#15151a",
+    "picked": "#15151a",
+    "pickedText": "#ffffff",
+    "button": "#15151a",
+    "buttonText": "#ffffff",
+    "numbers": "#ffc531",
+    "numbersText": "#15151a",
+    "list": "#ffffff",
+    "listText": "#15151a",
+    "outline": "#15151a"
+  },
+  "fonts": {
+    "heading": "Familjen Grotesk",
+    "body": "Familjen Grotesk"
+  },
+  "corners": "soft",
+  "cocktails": "glasses",
+  "glass": "layers",
+  "picturePlace": "below",
+  "picture": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1280 370\"><clipPath id=\"g0\"><path d=\"M56 34h118v300a18 18 0 0 1 -18 18h-82a18 18 0 0 1 -18 -18z\"/></clipPath><g clip-path=\"url(#g0)\"><path fill=\"#ffc531\" d=\"M56 277h118v75h-118z\"/><path fill=\"#8fd14f\" d=\"M56 232h118v45h-118z\"/><path fill=\"#ffd9e4\" d=\"M56 202h118v30h-118z\"/><path fill=\"#bfe6fa\" d=\"M56 52h118v150h-118z\"/></g><path d=\"M56 34v300a18 18 0 0 0 18 18h82a18 18 0 0 0 18 -18v-300\" fill=\"none\" stroke=\"#15151a\" stroke-width=\"4\"/><clipPath id=\"g1\"><path d=\"M206 169h118v165a18 18 0 0 1 -18 18h-82a18 18 0 0 1 -18 -18z\"/></clipPath><g clip-path=\"url(#g1)\"><path fill=\"#ffc531\" d=\"M206 262h118v90h-118z\"/><path fill=\"#8fd14f\" d=\"M206 217h118v45h-118z\"/><path fill=\"#ffd9e4\" d=\"M206 187h118v30h-118z\"/></g><path d=\"M206 169v165a18 18 0 0 0 18 18h82a18 18 0 0 0 18 -18v-165\" fill=\"none\" stroke=\"#15151a\" stroke-width=\"4\"/><clipPath id=\"g2\"><path d=\"M356 34h118v300a18 18 0 0 1 -18 18h-82a18 18 0 0 1 -18 -18z\"/></clipPath><g clip-path=\"url(#g2)\"><path fill=\"#5b95ff\" d=\"M356 277h118v75h-118z\"/><path fill=\"#fff06b\" d=\"M356 232h118v45h-118z\"/><path fill=\"#ffd9e4\" d=\"M356 202h118v30h-118z\"/><path fill=\"#bfe6fa\" d=\"M356 52h118v150h-118z\"/></g><path d=\"M356 34v300a18 18 0 0 0 18 18h82a18 18 0 0 0 18 -18v-300\" fill=\"none\" stroke=\"#15151a\" stroke-width=\"4\"/><clipPath id=\"g3\"><path d=\"M506 199h118v135a18 18 0 0 1 -18 18h-82a18 18 0 0 1 -18 -18z\"/></clipPath><g clip-path=\"url(#g3)\"><path fill=\"#ff8a3d\" d=\"M506 277h118v75h-118z\"/><path fill=\"#ffb27a\" d=\"M506 247h118v30h-118z\"/><path fill=\"#8fd14f\" d=\"M506 217h118v30h-118z\"/></g><path d=\"M506 199v135a18 18 0 0 0 18 18h82a18 18 0 0 0 18 -18v-135\" fill=\"none\" stroke=\"#15151a\" stroke-width=\"4\"/><clipPath id=\"g4\"><path d=\"M656 56.5h118v277.5a18 18 0 0 1 -18 18h-82a18 18 0 0 1 -18 -18z\"/></clipPath><g clip-path=\"url(#g4)\"><path fill=\"#d5d8e2\" d=\"M656 277h118v75h-118z\"/><path fill=\"#8fd14f\" d=\"M656 254.5h118v22.5h-118z\"/><path fill=\"#dfa65a\" d=\"M656 74.5h118v180h-118z\"/></g><path d=\"M656 56.5v277.5a18 18 0 0 0 18 18h82a18 18 0 0 0 18 -18v-277.5\" fill=\"none\" stroke=\"#15151a\" stroke-width=\"4\"/><clipPath id=\"g5\"><path d=\"M806 199h118v135a18 18 0 0 1 -18 18h-82a18 18 0 0 1 -18 -18z\"/></clipPath><g clip-path=\"url(#g5)\"><path fill=\"#5b95ff\" d=\"M806 307h118v45h-118z\"/><path fill=\"#ff5a4d\" d=\"M806 262h118v45h-118z\"/><path fill=\"#d0688a\" d=\"M806 217h118v45h-118z\"/></g><path d=\"M806 199v135a18 18 0 0 0 18 18h82a18 18 0 0 0 18 -18v-135\" fill=\"none\" stroke=\"#15151a\" stroke-width=\"4\"/><clipPath id=\"g6\"><path d=\"M956 176.5h118v157.5a18 18 0 0 1 -18 18h-82a18 18 0 0 1 -18 -18z\"/></clipPath><g clip-path=\"url(#g6)\"><path fill=\"#ffc531\" d=\"M956 292h118v60h-118z\"/><path fill=\"#ffb27a\" d=\"M956 262h118v30h-118z\"/><path fill=\"#8fd14f\" d=\"M956 217h118v45h-118z\"/><path fill=\"#ffd9e4\" d=\"M956 194.5h118v22.5h-118z\"/></g><path d=\"M956 176.5v157.5a18 18 0 0 0 18 18h82a18 18 0 0 0 18 -18v-157.5\" fill=\"none\" stroke=\"#15151a\" stroke-width=\"4\"/><clipPath id=\"g7\"><path d=\"M1106 101.5h118v232.5a18 18 0 0 1 -18 18h-82a18 18 0 0 1 -18 -18z\"/></clipPath><g clip-path=\"url(#g7)\"><path fill=\"#ff5a4d\" d=\"M1106 284.5h118v67.5h-118z\"/><path fill=\"#fff06b\" d=\"M1106 254.5h118v30h-118z\"/><path fill=\"#bfe6fa\" d=\"M1106 119.5h118v135h-118z\"/></g><path d=\"M1106 101.5v232.5a18 18 0 0 0 18 18h82a18 18 0 0 0 18 -18v-232.5\" fill=\"none\" stroke=\"#15151a\" stroke-width=\"4\"/></svg>"
+}

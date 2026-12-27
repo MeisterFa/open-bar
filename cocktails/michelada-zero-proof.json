@@ -1,0 +1,27 @@
+{
+  "name": "Michelada Zero Proof",
+  "glass": "highball",
+  "color": "#e47a3d",
+  "ingredients": [
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "tomato-juice", "amount": 40, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "worcestershire-sauce", "amount": 3, "unit": "ml" },
+    { "id": "tabasco", "amount": 2, "unit": "ml" },
+    { "id": "alcohol-free-beer", "amount": 200, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Fill a tall glass with ice. Pour in the tomato juice, lime juice, Worcestershire sauce and Tabasco.",
+      "Top up with alcohol-free beer and stir gently."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Ein hohes Glas mit Eis füllen. Tomatensaft, Limettensaft, Worcestersauce und Tabasco dazugeben.",
+      "Mit alkoholfreiem Bier auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/michelada-zero-proof.json"
+}

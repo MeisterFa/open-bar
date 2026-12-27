@@ -1,0 +1,27 @@
+{
+  "name": "Getaway Car",
+  "glass": "highball",
+  "color": "#c37c3c",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "ancho-reyes", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the dark rum, pineapple juice, Ancho Reyes, lime juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Dunklen Rum, Ananassaft, Ancho Reyes, Limettensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/getaway-car/"
+}

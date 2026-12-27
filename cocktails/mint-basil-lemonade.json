@@ -1,0 +1,25 @@
+{
+  "name": "Mint and Basil Lemonade",
+  "glass": "highball",
+  "color": "#f5eebe",
+  "soft": true,
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "basil-leaf", "amount": 3, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 80, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 70, "unit": "ml" },
+    { "id": "water", "amount": 80, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the mint leaves and basil leaves in the glass.",
+      "Fill the glass with ice, add the lemon juice, sugar syrup and water and stir."
+    ],
+    "de": [
+      "Minzblätter und Basilikumblätter im Glas leicht andrücken.",
+      "Das Glas mit Eis füllen, Zitronensaft, Zuckersirup und Wasser dazugeben und umrühren."
+    ]
+  },
+  "source": "https://www.tasteandtellblog.com/basil-and-mint-lemonade/"
+}

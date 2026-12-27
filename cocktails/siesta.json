@@ -1,0 +1,27 @@
+{
+  "name": "Siesta",
+  "glass": "coupe",
+  "color": "#f39a7b",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 15, "unit": "ml" },
+    { "id": "campari", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, lime juice, sugar syrup, grapefruit juice and Campari with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Weißen Tequila, Limettensaft, Zuckersirup, Grapefruitsaft und Campari mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.amazon.com/PDT-Cocktail-Book-Bartenders-Celebrated/dp/1402779232/"
+}

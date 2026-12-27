@@ -1,0 +1,24 @@
+{
+  "name": "Yellow Bird",
+  "glass": "coupe",
+  "color": "#ebe299",
+  "classic": true,
+  "ingredients": [
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "galliano", "amount": 15, "unit": "ml" },
+    { "id": "triple-sec", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, Galliano, triple sec and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Weißen Rum, Galliano, Triple Sec und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/yellow-bird/"
+}

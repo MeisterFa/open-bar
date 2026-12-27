@@ -1,0 +1,30 @@
+{
+  "name": "Grapefruit Rosemary Spritz Mocktail",
+  "glass": "wine",
+  "color": "#ecbd84",
+  "ingredients": [
+    { "id": "rosemary-syrup", "amount": 25, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 90, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 80, "unit": "ml" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the rosemary syrup, boil equal parts sugar and water with a few rosemary sprigs. Let it stand for 30 minutes, then strain.",
+      "Shake the rosemary syrup, grapefruit juice and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a wine glass filled with ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with a rosemary sprig."
+    ],
+    "de": [
+      "Für den Rosmarinsirup gleich viel Zucker und Wasser mit ein paar Rosmarinzweigen aufkochen, 30 Minuten ziehen lassen und abseihen.",
+      "Rosmarinsirup, Grapefruitsaft und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Weinglas mit Eis abseihen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://foulmouthgourmet.com/grapefruit-rosemary-spritz-mocktail/"
+}

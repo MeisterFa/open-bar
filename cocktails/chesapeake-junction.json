@@ -1,0 +1,26 @@
+{
+  "name": "Chesapeake Junction",
+  "glass": "martini",
+  "color": "#e6b074",
+  "ingredients": [
+    { "id": "grapefruit-bitters", "amount": 3, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 30, "unit": "ml" },
+    { "id": "absinthe", "amount": 7.5, "unit": "ml" },
+    { "id": "pamplemousse-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 45, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the grapefruit bitters, demerara syrup, lemon juice, grapefruit juice, absinthe, grapefruit liqueur and apple brandy with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Grapefruit-Bitters, Rohrzuckersirup, Zitronensaft, Grapefruitsaft, Absinth, Grapefruitlikör und Apfelbrand mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/chesapeake-junction/"
+}

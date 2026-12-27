@@ -1,0 +1,27 @@
+{
+  "name": "Quilty",
+  "glass": "rocks",
+  "color": "#8f5c36",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "sherry", "amount": 22.5, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 22.5, "unit": "ml" },
+    { "id": "bourbon", "amount": 15, "unit": "ml" },
+    { "id": "islay-scotch-whiskey", "amount": 15, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, sherry, coffee liqueur, bourbon and Islay Scotch whisky with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Mezcal, Sherry, Kaffeelikör, Bourbon und Islay Scotch Whisky mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/quilty/"
+}

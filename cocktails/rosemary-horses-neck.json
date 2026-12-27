@@ -1,0 +1,24 @@
+{
+  "name": "Rosemary Horse's Neck",
+  "glass": "highball",
+  "color": "#e5bc74",
+  "ingredients": [
+    { "id": "whiskey", "amount": 45, "unit": "ml" },
+    { "id": "ginger-ale", "amount": 110, "unit": "ml" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the whiskey.",
+      "Top up with ginger ale and stir gently.",
+      "Garnish with a rosemary sprig."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Whiskey dazugeben.",
+      "Mit Ginger Ale auffüllen und kurz umrühren.",
+      "Mit einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/rosemary-horses-neck.json"
+}

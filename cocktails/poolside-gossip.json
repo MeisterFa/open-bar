@@ -1,0 +1,32 @@
+{
+  "name": "Poolside Gossip",
+  "glass": "wine",
+  "color": "#efb59d",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "peach-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "strawberry", "amount": 1, "unit": "piece" },
+    { "id": "peychauds-bitters", "amount": 2, "unit": "ml" },
+    { "id": "prosecco", "amount": 90, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, lemon juice, peach liqueur, sugar syrup, strawberries and Peychaud's bitters with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a wine glass filled with ice.",
+      "Top up with prosecco and stir gently.",
+      "Garnish with a lemon slice and an edible flower."
+    ],
+    "de": [
+      "Wodka, Zitronensaft, Pfirsichlikör, Zuckersirup, Erdbeeren und Peychaud's Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein Weinglas mit Eis gießen.",
+      "Mit Prosecco auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/poolside-gossip-a-summer-spritz/"
+}

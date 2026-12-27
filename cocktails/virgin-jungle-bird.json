@@ -1,0 +1,28 @@
+{
+  "name": "Virgin Jungle Bird",
+  "glass": "rocks",
+  "color": "#f5884d",
+  "ingredients": [
+    { "id": "alcohol-free-aperitif", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "alcohol-free-rum", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free bitter aperitif, pineapple juice, alcohol-free rum, lime juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon slice and a cocktail cherry."
+    ],
+    "de": [
+      "Alkoholfreien Bitter-Aperitif, Ananassaft, alkoholfreien Rum, Limettensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://lyres.com/products/jungle-bird-mocktail-recipe"
+}

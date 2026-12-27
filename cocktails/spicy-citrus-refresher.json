@@ -1,0 +1,32 @@
+{
+  "name": "Spicy Citrus Refresher",
+  "glass": "highball",
+  "color": "#f6c273",
+  "ingredients": [
+    { "id": "orange-juice", "amount": 35, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "sugar", "amount": 14, "unit": "g" },
+    { "id": "water", "amount": 15, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "chili-slice", "amount": 2, "unit": "piece" },
+    { "id": "salt", "amount": 0.2, "unit": "g" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, crush the orange peel and half of the chili with the sugar and salt. Add warm water, let it stand for 10 to 60 minutes and strain. It is easiest to make enough for all drinks at once.",
+      "Mix with the orange juice, lime juice and the rest of the chili.",
+      "Fill a tall glass with ice, pour in about 60 ml of the mix and top up with soda water. Stir gently.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Vorher Orangenschale und die Hälfte der Chili mit Zucker und Salz zerdrücken. Warmes Wasser dazugeben, 10 bis 60 Minuten ziehen lassen und abseihen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Mit Orangensaft, Limettensaft und der restlichen Chili mischen.",
+      "Ein hohes Glas mit Eis füllen, etwa 60 ml der Mischung dazugeben und mit Sodawasser auffüllen. Kurz umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

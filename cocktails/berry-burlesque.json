@@ -1,0 +1,28 @@
+{
+  "name": "Berry Burlesque",
+  "glass": "highball",
+  "color": "#a87363",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "blackcurrant-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 100, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the mint leaves in the shaker.",
+      "Add the blackcurrant nectar, lime juice and honey syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with ginger beer and stir gently."
+    ],
+    "de": [
+      "Minzblätter im Shaker leicht andrücken.",
+      "Johannisbeernektar, Limettensaft und Honigsirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

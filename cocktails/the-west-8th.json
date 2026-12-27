@@ -1,0 +1,29 @@
+{
+  "name": "The West 8th",
+  "glass": "coupe",
+  "color": "#efecc4",
+  "ingredients": [
+    { "id": "vodka", "amount": 60, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 45, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 3, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 16, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cucumber slices in the shaker. Add the mint leaves and press gently.",
+      "Add the vodka, lemon juice and sugar syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Gurkenscheiben im Shaker zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Wodka, Zitronensaft und Zuckersirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/southside-cocktail-riff-the-west-8th/"
+}

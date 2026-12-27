@@ -1,0 +1,23 @@
+{
+  "name": "Mickey Finn",
+  "glass": "coupe",
+  "color": "#83ce9d",
+  "ingredients": [
+    { "id": "navy-strength-gin", "amount": 45, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "absinthe", "amount": 15, "unit": "ml" },
+    { "id": "creme-de-menthe", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the navy strength gin, dry vermouth, absinthe and crème de menthe with ice for about 30 seconds, until very cold.",
+      "Strain into a coupe glass filled with crushed ice."
+    ],
+    "de": [
+      "Navy Strength Gin, trockenen Wermut, Absinth und Pfefferminzlikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine Cocktailschale mit Crushed Ice abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/mickey-finn/"
+}

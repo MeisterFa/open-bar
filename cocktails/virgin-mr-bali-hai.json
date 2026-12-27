@@ -1,0 +1,27 @@
+{
+  "name": "Virgin Mr. Bali Hai",
+  "glass": "highball",
+  "color": "#8d6c3f",
+  "ingredients": [
+    { "id": "alcohol-free-rum", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "cold-brew-coffee", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free rum, pineapple juice, cold brew coffee, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a pineapple slice."
+    ],
+    "de": [
+      "Alkoholfreien Rum, Ananassaft, Cold-Brew-Kaffee, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/mr-bali-hai"
+}

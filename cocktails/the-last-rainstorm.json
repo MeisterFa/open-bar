@@ -1,0 +1,24 @@
+{
+  "name": "The Last Rainstorm",
+  "glass": "coupe",
+  "color": "#d6e29c",
+  "ingredients": [
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "coconut-rum", "amount": 30, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "saline-solution", "amount": 0.1, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, coconut rum, green Chartreuse, lime juice and salt solution with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Weißen Rum, Kokoslikör mit Rum, grüne Chartreuse, Limettensaft und Salzlösung mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://barfaith.com/the-last-rainstorm/"
+}

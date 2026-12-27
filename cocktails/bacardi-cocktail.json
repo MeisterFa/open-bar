@@ -1,0 +1,26 @@
+{
+  "name": "Bacardi Cocktail",
+  "glass": "coupe",
+  "color": "#e3776d",
+  "ingredients": [
+    { "id": "white-rum", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 5, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, lime juice, grenadine and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Weißen Rum, Limettensaft, Grenadine und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://en.wikipedia.org/wiki/Bacardi_cocktail"
+}

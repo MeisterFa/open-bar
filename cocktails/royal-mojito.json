@@ -1,0 +1,26 @@
+{
+  "name": "Royal Mojito",
+  "glass": "highball",
+  "color": "#edeac3",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 6, "unit": "piece" },
+    { "id": "brown-sugar", "amount": 12, "unit": "g" },
+    { "id": "white-rum", "amount": 50, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "champagne", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the brown sugar in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with crushed ice, add the white rum and lime juice and stir.",
+      "Top up with champagne and stir gently."
+    ],
+    "de": [
+      "Braunen Zucker im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Crushed Ice füllen, weißen Rum und Limettensaft dazugeben und umrühren.",
+      "Mit Champagner auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/royal-mojito.json"
+}

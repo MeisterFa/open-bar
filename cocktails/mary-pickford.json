@@ -1,0 +1,27 @@
+{
+  "name": "Mary Pickford",
+  "glass": "coupe",
+  "color": "#f29e5f",
+  "classic": true,
+  "ingredients": [
+    { "id": "white-rum", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "maraschino", "amount": 7.5, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, pineapple juice, maraschino liqueur and grenadine with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an edible flower."
+    ],
+    "de": [
+      "Weißen Rum, Ananassaft, Maraschinolikör und Grenadine mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/mary-pickford/"
+}

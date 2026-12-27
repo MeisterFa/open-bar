@@ -1,0 +1,26 @@
+{
+  "name": "Hastings",
+  "glass": "rocks",
+  "color": "#ce7640",
+  "ingredients": [
+    { "id": "islay-scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "drambuie", "amount": 5, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Islay Scotch whisky, apple brandy, red vermouth and Drambuie with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Islay Scotch Whisky, Apfelbrand, roten Wermut und Drambuie mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2024/03/hastings.html"
+}

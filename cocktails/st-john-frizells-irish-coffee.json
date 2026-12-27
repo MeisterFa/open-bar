@@ -1,0 +1,27 @@
+{
+  "name": "St. John Frizell’s Irish Coffee",
+  "glass": "mug",
+  "color": "#634731",
+  "ingredients": [
+    { "id": "irish-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "espresso", "amount": 45, "unit": "ml" },
+    { "id": "cream", "amount": 25, "unit": "ml" },
+    { "id": "cinnamon-powder", "amount": 0.2, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Put the Irish whiskey and sugar syrup into a warmed mug.",
+      "Top up with hot espresso and stir gently.",
+      "Lightly whip the cream and spoon it on top.",
+      "Garnish with a little ground cinnamon."
+    ],
+    "de": [
+      "Irischen Whiskey und Zuckersirup in einen vorgewärmten Becher geben.",
+      "Mit heißem Espresso auffüllen und kurz umrühren.",
+      "Sahne leicht anschlagen und vorsichtig obenauf geben.",
+      "Mit etwas gemahlenem Zimt garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/st-john-frizells-irish-coffee/"
+}

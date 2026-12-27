@@ -1,0 +1,26 @@
+{
+  "name": "Honey Nut Old Fashioned",
+  "glass": "rocks",
+  "color": "#d09455",
+  "ingredients": [
+    { "id": "bourbon", "amount": 68.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 5.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1.5, "unit": "ml" },
+    { "id": "water", "amount": 13.5, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Mix everything except the garnish in a bottle for all your drinks at once. The amounts are for one drink.",
+      "Put the bottle in the freezer for a few hours. Its strength keeps it liquid.",
+      "Pour over ice in a tumbler and garnish with an orange twist."
+    ],
+    "de": [
+      "Alles außer der Garnitur gleich für alle Drinks in einer Flasche mischen. Die Mengen gelten für einen Drink.",
+      "Die Flasche einige Stunden ins Gefrierfach legen. Durch den Alkohol bleibt der Drink flüssig.",
+      "In einem Tumbler auf Eis gießen und mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://app.stevethebartender.com.au/recipe/honey-nut-old-fashioned"
+}

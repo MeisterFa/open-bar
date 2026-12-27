@@ -1,0 +1,33 @@
+{
+  "name": "Trasatlántico Fizz",
+  "glass": "highball",
+  "color": "#f5cea4",
+  "ingredients": [
+    { "id": "gin", "amount": 37.5, "unit": "ml" },
+    { "id": "manzanilla-sherry", "amount": 15, "unit": "ml" },
+    { "id": "grand-marnier", "amount": 15, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 15, "unit": "ml" },
+    { "id": "tangerine-juice", "amount": 15, "unit": "ml" },
+    { "id": "egg-white", "amount": 0.5, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 10.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 10.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, manzanilla sherry, Grand Marnier, grapefruit juice, tangerine juice, egg white, lemon juice and sugar syrup hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Gin, Manzanilla-Sherry, Grand Marnier, Grapefruitsaft, Mandarinensaft, Eiweiß, Zitronensaft und Zuckersirup ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/trasatlantico-fizz-from-floreria-atlantico/"
+}

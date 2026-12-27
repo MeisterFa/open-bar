@@ -1,0 +1,27 @@
+{
+  "name": "Good Christian Pear",
+  "glass": "coupe",
+  "color": "#f0ebbe",
+  "ingredients": [
+    { "id": "pear-brandy", "amount": 45, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "absinthe", "amount": 3, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "pear-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pear brandy, honey syrup, lemon juice and absinthe with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lemon slice and a pear slice."
+    ],
+    "de": [
+      "Birnenbrand, Honigsirup, Zitronensaft und Absinth mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Zitronenscheibe und einer Birnenscheibe garnieren."
+    ]
+  },
+  "source": "https://alpenz.com/recipe-RsPGn5chya.html"
+}

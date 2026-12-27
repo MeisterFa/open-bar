@@ -1,0 +1,26 @@
+{
+  "name": "Clover Leaf",
+  "glass": "coupe",
+  "color": "#b9787e",
+  "ingredients": [
+    { "id": "chambord", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "egg-white", "amount": 1, "unit": "piece" },
+    { "id": "old-tom-gin", "amount": 30, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Chambord, lemon juice, egg white and Old Tom gin hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a mint leaf."
+    ],
+    "de": [
+      "Chambord, Zitronensaft, Eiweiß und Old Tom Gin ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einem Minzblatt garnieren."
+    ]
+  },
+  "source": "https://www.liquor.com/clover-leaf-cocktail-recipe-8576334"
+}

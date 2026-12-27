@@ -1,0 +1,26 @@
+{
+  "name": "Virgin Tom Collins",
+  "glass": "highball",
+  "color": "#efedd2",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 50, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 25, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 25, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the alcohol-free gin, lemon juice and sugar syrup.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Alkoholfreien Gin, Zitronensaft und Zuckersirup dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.bbcgoodfoodme.com/recipes/tom-collins-mocktail/"
+}

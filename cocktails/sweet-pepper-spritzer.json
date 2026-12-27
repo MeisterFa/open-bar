@@ -1,0 +1,30 @@
+{
+  "name": "Sweet Pepper Spritzer",
+  "glass": "highball",
+  "color": "#e8835c",
+  "ingredients": [
+    { "id": "bell-pepper", "amount": 0.5, "unit": "piece" },
+    { "id": "basil-leaf", "amount": 3, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ginger-ale", "amount": 150, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "thyme-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Cut up the bell pepper and crush it in the shaker with the basil, lemon juice and agave syrup.",
+      "Add ice and shake for 30 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice and top up with ginger ale. Stir gently.",
+      "Garnish with a lemon slice and a thyme sprig."
+    ],
+    "de": [
+      "Die Paprika klein schneiden und im Shaker mit Basilikum, Zitronensaft und Agavensirup zerdrücken.",
+      "Eis dazugeben und 30 Sekunden schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis abseihen und mit Ginger Ale auffüllen. Kurz umrühren.",
+      "Mit einer Zitronenscheibe und einem Thymianzweig garnieren."
+    ]
+  },
+  "source": "https://www.thespruceeats.com/delicious-mocktail-recipes-4169329"
+}

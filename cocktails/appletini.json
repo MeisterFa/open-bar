@@ -1,0 +1,25 @@
+{
+  "name": "Appletini",
+  "glass": "martini",
+  "color": "#abd95b",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "sour-apple-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "apple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, sour apple liqueur and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with an apple slice."
+    ],
+    "de": [
+      "Wodka, sauren Apfellikör und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Apfelscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/appletini.json"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Vanilla Palm",
+  "glass": "highball",
+  "color": "#f2efdd",
+  "ingredients": [
+    { "id": "vanilla-vodka", "amount": 45, "unit": "ml" },
+    { "id": "coconut-water", "amount": 135, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vanilla vodka and coconut water and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Vanille-Wodka und Kokoswasser dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/vanilla-palm.json"
+}

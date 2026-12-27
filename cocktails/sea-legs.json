@@ -1,0 +1,27 @@
+{
+  "name": "Sea Legs",
+  "glass": "coupe",
+  "color": "#e4d6a3",
+  "ingredients": [
+    { "id": "islay-scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "celery-bitters", "amount": 2, "unit": "ml" },
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Shake the Islay Scotch whisky, mezcal, almond syrup, lime juice and celery bitters with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Islay Scotch Whisky, Mezcal, Mandelsirup, Limettensaft und Sellerie-Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://elevatedcraft.com/blogs/cocktail-recipes/sea-legs"
+}

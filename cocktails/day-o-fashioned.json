@@ -1,0 +1,26 @@
+{
+  "name": "Day-O’ Fashioned",
+  "glass": "rocks",
+  "color": "#a25e2a",
+  "ingredients": [
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "rye-whiskey", "amount": 22.5, "unit": "ml" },
+    { "id": "dark-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "creme-de-banane", "amount": 7.5, "unit": "ml" },
+    { "id": "cold-brew-coffee", "amount": 5, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the Angostura bitters, rye whiskey, dark rum, banana liqueur and cold brew coffee and stir.",
+      "Garnish with an orange slice and a cocktail cherry."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Angostura Bitters, Rye Whiskey, dunklen Rum, Bananenlikör und Cold-Brew-Kaffee dazugeben und umrühren.",
+      "Mit einer Orangenscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/day-o-fashioned/"
+}

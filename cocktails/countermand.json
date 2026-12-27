@@ -1,0 +1,26 @@
+{
+  "name": "Countermand",
+  "glass": "coupe",
+  "color": "#ececd6",
+  "ingredients": [
+    { "id": "vermouth-bianco", "amount": 37.5, "unit": "ml" },
+    { "id": "gin", "amount": 7.5, "unit": "ml" },
+    { "id": "maraschino", "amount": 1, "unit": "ml" },
+    { "id": "absinthe", "amount": 1, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the white vermouth, gin, maraschino liqueur and absinthe with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Weißen Wermut, Gin, Maraschinolikör und Absinth mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/countermand/"
+}

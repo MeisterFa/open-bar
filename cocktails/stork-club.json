@@ -1,0 +1,27 @@
+{
+  "name": "Stork Club",
+  "glass": "coupe",
+  "color": "#f7b452",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "triple-sec", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, triple sec, orange juice, lime juice and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Gin, Triple Sec, Orangensaft, Limettensaft und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/stork-club"
+}

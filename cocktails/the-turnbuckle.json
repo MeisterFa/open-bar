@@ -1,0 +1,28 @@
+{
+  "name": "The Turnbuckle",
+  "glass": "rocks",
+  "color": "#9b6c3c",
+  "ingredients": [
+    { "id": "cynar", "amount": 30, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Cynar, Jamaican rum, lemon juice, passion fruit syrup and almond syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled tumbler.",
+      "Garnish with mint and an edible flower."
+    ],
+    "de": [
+      "Cynar, Jamaika-Rum, Zitronensaft, Maracujasirup und Mandelsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Mit Minze und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/the-turnbuckle/"
+}

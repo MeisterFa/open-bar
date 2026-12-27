@@ -1,0 +1,22 @@
+{
+  "name": "Batanga",
+  "glass": "highball",
+  "color": "#4e2916",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "cola", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the white tequila and lime juice.",
+      "Top up with cola and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Weißen Tequila und Limettensaft dazugeben.",
+      "Mit Cola auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/la-batanga-from-ghost-donkey/"
+}

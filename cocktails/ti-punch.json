@@ -1,0 +1,22 @@
+{
+  "name": "Ti’ Punch",
+  "glass": "rocks",
+  "color": "#f5edd2",
+  "ingredients": [
+    { "id": "rhum-agricole", "amount": 45, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lime", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lime pieces in the glass.",
+      "Fill the glass with ice, add the rhum agricole and sugar syrup and stir."
+    ],
+    "de": [
+      "Limettenstücke im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Rhum Agricole und Zuckersirup dazugeben und umrühren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/ti-punch"
+}

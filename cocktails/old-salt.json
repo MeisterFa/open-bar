@@ -1,0 +1,25 @@
+{
+  "name": "Old Salt",
+  "glass": "highball",
+  "color": "#f8b795",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "saline-solution", "amount": 2, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 120, "unit": "ml" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the white tequila, sugar syrup, lime juice, salt solution and grapefruit juice and stir.",
+      "Garnish with a grapefruit slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Weißen Tequila, Zuckersirup, Limettensaft, Salzlösung und Grapefruitsaft dazugeben und umrühren.",
+      "Mit einer Grapefruitscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/old-salt/"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Hot Toddy",
+  "glass": "mug",
+  "color": "#e2c59e",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "water", "amount": 120, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Put the bourbon and honey syrup into a warmed mug.",
+      "Top up with hot water and stir gently.",
+      "Garnish with a lemon slice and a cinnamon stick."
+    ],
+    "de": [
+      "Bourbon und Honigsirup in einen vorgewärmten Becher geben.",
+      "Mit heißem Wasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe und einer Zimtstange garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/hot-toddy/"
+}

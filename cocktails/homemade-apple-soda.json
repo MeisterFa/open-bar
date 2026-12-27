@@ -1,0 +1,27 @@
+{
+  "name": "Homemade Apple Soda",
+  "glass": "highball",
+  "color": "#ebdda8",
+  "soft": true,
+  "ingredients": [
+    { "id": "apple-juice", "amount": 65, "unit": "ml" },
+    { "id": "sugar", "amount": 27, "unit": "g" },
+    { "id": "citric-acid", "amount": 0.6, "unit": "g" },
+    { "id": "soda-water", "amount": 200, "unit": "ml" },
+    { "id": "apple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, heat the apple juice with the sugar until it has dissolved and simmer for 5 minutes. Let it cool for 10 minutes, stir in the citric acid and let it go cold. It is easiest to make enough for all drinks at once.",
+      "Fill a tall glass with ice, pour in the apple syrup and top up with soda water. Stir gently.",
+      "Garnish with an apple slice."
+    ],
+    "de": [
+      "Vorher den Apfelsaft mit dem Zucker erhitzen, bis er sich gelöst hat, und 5 Minuten köcheln. 10 Minuten abkühlen lassen, die Zitronensäure einrühren und kalt werden lassen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Ein hohes Glas mit Eis füllen, den Apfelsirup dazugeben und mit Sodawasser auffüllen. Kurz umrühren.",
+      "Mit einer Apfelscheibe garnieren."
+    ]
+  },
+  "source": "https://www.thespruceeats.com/delicious-mocktail-recipes-4169329"
+}

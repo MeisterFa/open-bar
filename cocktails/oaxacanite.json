@@ -1,0 +1,27 @@
+{
+  "name": "Oaxacanite",
+  "glass": "coupe",
+  "color": "#e6e2b8",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "tequila-blanco", "amount": 30, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "grapefruit-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, white tequila, honey syrup, lime juice and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a grapefruit twist."
+    ],
+    "de": [
+      "Mezcal, weißen Tequila, Honigsirup, Limettensaft und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Grapefruitzeste garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/oaxacanite-cocktail-recipe/"
+}

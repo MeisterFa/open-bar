@@ -1,0 +1,24 @@
+{
+  "name": "Three of a Kind",
+  "glass": "rocks",
+  "color": "#ece9db",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "cocchi-aperitivo-americano", "amount": 30, "unit": "ml" },
+    { "id": "maraschino", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-bitters", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the gin, Cocchi Americano, maraschino liqueur and grapefruit bitters and stir.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Gin, Cocchi Americano, Maraschinolikör und Grapefruit-Bitters dazugeben und umrühren.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/three-of-a-kind-from-bar-cleeta/"
+}

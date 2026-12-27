@@ -1,0 +1,27 @@
+{
+  "name": "Grape-Tarragon Spritzer",
+  "glass": "highball",
+  "color": "#e2a3ab",
+  "ingredients": [
+    { "id": "grape", "amount": 27, "unit": "piece" },
+    { "id": "sugar-syrup", "amount": 12, "unit": "ml" },
+    { "id": "tarragon-leaf", "amount": 5, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 9, "unit": "ml" },
+    { "id": "soda-water", "amount": 190, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, freeze a third of the grapes. Red seedless ones are best. Warm the sugar syrup with most of the tarragon, let it cool and strain.",
+      "Blend the other grapes and press them through a fine sieve.",
+      "Put the frozen grapes in a tall glass. Add the grape juice, tarragon syrup and lemon juice, top up with soda water and stir gently.",
+      "Garnish with the rest of the tarragon."
+    ],
+    "de": [
+      "Vorher ein Drittel der Trauben einfrieren. Am besten passen rote ohne Kerne. Den Zuckersirup mit dem Großteil des Estragons erwärmen, abkühlen lassen und abseihen.",
+      "Die übrigen Trauben mixen und durch ein feines Sieb drücken.",
+      "Die gefrorenen Trauben in ein hohes Glas geben. Traubensaft, Estragonsirup und Zitronensaft dazugeben, mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit dem restlichen Estragon garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

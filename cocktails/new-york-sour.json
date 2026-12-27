@@ -1,0 +1,30 @@
+{
+  "name": "New York Sour",
+  "glass": "rocks",
+  "color": "#b86e54",
+  "classic": true,
+  "ingredients": [
+    { "id": "whiskey", "amount": 60, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "red-wine", "amount": 15, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the whiskey, sugar syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Slowly pour the red wine over the back of a spoon so that it floats on top.",
+      "Garnish with a lemon twist and a cocktail cherry."
+    ],
+    "de": [
+      "Whiskey, Zuckersirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Rotwein langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht.",
+      "Mit einer Zitronenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/new-york-sour/"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Metexa",
+  "glass": "martini",
+  "color": "#eed5a3",
+  "ingredients": [
+    { "id": "cocchi-aperitivo-americano", "amount": 45, "unit": "ml" },
+    { "id": "tequila-blanco", "amount": 15, "unit": "ml" },
+    { "id": "swedish-punsch", "amount": 15, "unit": "ml" },
+    { "id": "grapefruit-twist", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Cocchi Americano, white tequila, Swedish punsch and grapefruit twists with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a grapefruit twist."
+    ],
+    "de": [
+      "Cocchi Americano, weißen Tequila, schwedischen Punsch und Grapefruitzesten mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Grapefruitzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/metexa/"
+}

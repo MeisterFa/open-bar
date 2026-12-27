@@ -1,0 +1,27 @@
+{
+  "name": "Piña Colada",
+  "glass": "highball",
+  "color": "#fbecaa",
+  "classic": true,
+  "ingredients": [
+    { "id": "white-rum", "amount": 50, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 50, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the white rum, cream of coconut and pineapple juice with a handful of ice until smooth.",
+      "Pour into a chilled tall glass.",
+      "Garnish with a cocktail cherry and a pineapple slice."
+    ],
+    "de": [
+      "Weißen Rum, Cream of Coconut und Ananassaft mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen.",
+      "Mit einer Cocktailkirsche und einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/pina-colada/"
+}

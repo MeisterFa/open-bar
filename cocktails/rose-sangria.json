@@ -1,0 +1,24 @@
+{
+  "name": "Rosé Sangria",
+  "glass": "wine",
+  "color": "#f3a49c",
+  "ingredients": [
+    { "id": "rose-wine", "amount": 140, "unit": "ml" },
+    { "id": "strawberry", "amount": 3, "unit": "piece" },
+    { "id": "orange-slice", "amount": 2, "unit": "piece" },
+    { "id": "brown-sugar", "amount": 3, "unit": "g" },
+    { "id": "lemon-soda", "amount": 80, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the rosé wine, strawberries, orange slices and brown sugar.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Roséwein, Erdbeeren, Orangenscheiben und braunen Zucker dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/rose-sangria.json"
+}

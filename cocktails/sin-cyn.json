@@ -1,0 +1,22 @@
+{
+  "name": "Sin Cyn",
+  "glass": "rocks",
+  "color": "#8d4b28",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "cynar", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Scotch whisky, Cynar and red vermouth with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Scotch Whisky, Cynar und roten Wermut mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.liquor.com/recipes/sin-cyn/"
+}

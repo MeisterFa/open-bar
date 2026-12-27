@@ -1,0 +1,29 @@
+{
+  "name": "Better Than Celery Juice",
+  "glass": "rocks",
+  "color": "#dde6a6",
+  "soft": true,
+  "ingredients": [
+    { "id": "apple", "amount": 0.25, "unit": "piece" },
+    { "id": "parsley-sprig", "amount": 2, "unit": "piece" },
+    { "id": "celery-stalk", "amount": 0.5, "unit": "piece" },
+    { "id": "water", "amount": 65, "unit": "ml" },
+    { "id": "apple-cider-vinegar", "amount": 5, "unit": "ml" },
+    { "id": "salt", "amount": 0.1, "unit": "g" },
+    { "id": "pepper", "amount": 0.1, "unit": "g" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the apple, parsley and celery with the water until smooth, then press through a fine sieve. It is easiest to make enough for all drinks at once.",
+      "Season with the vinegar, salt and pepper.",
+      "Pour into a tumbler filled with ice."
+    ],
+    "de": [
+      "Apfel, Petersilie und Sellerie mit dem Wasser fein mixen und durch ein feines Sieb drücken. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Mit Essig, Salz und Pfeffer abschmecken.",
+      "In einen Tumbler mit Eis gießen."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

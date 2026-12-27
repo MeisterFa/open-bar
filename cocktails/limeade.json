@@ -1,0 +1,26 @@
+{
+  "name": "Limeade",
+  "glass": "highball",
+  "color": "#e6eac2",
+  "soft": true,
+  "ingredients": [
+    { "id": "lime-juice", "amount": 45, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "water", "amount": 90, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the lime juice, sugar syrup and water with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Limettensaft, Zuckersirup und Wasser mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.diffordsguide.com/cocktails/recipe/1161/limeade"
+}

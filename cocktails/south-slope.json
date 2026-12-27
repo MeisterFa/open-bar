@@ -1,0 +1,27 @@
+{
+  "name": "South Slope",
+  "glass": "coupe",
+  "color": "#f9a362",
+  "ingredients": [
+    { "id": "gin", "amount": 22.5, "unit": "ml" },
+    { "id": "aperol", "amount": 22.5, "unit": "ml" },
+    { "id": "lillet-blanc", "amount": 22.5, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, Aperol, Lillet Blanc, Cointreau and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Gin, Aperol, Lillet Blanc, Cointreau und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/south-slope-unusual-negroni-sour/"
+}

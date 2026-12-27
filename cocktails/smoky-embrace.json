@@ -1,0 +1,26 @@
+{
+  "name": "Smoky Embrace",
+  "glass": "rocks",
+  "color": "#ca834e",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "mezcal", "amount": 15, "unit": "ml" },
+    { "id": "maple-syrup", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the rye whiskey, mezcal, maple syrup and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Rye Whiskey, Mezcal, Ahornsirup und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://old.reddit.com/r/cocktails/comments/1yirdzh/smoky_embrace/"
+}

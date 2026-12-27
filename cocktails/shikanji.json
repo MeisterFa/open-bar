@@ -1,0 +1,29 @@
+{
+  "name": "Shikanji",
+  "glass": "highball",
+  "color": "#e9ecd6",
+  "soft": true,
+  "ingredients": [
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar", "amount": 24, "unit": "g" },
+    { "id": "cumin-powder", "amount": 0.5, "unit": "g" },
+    { "id": "black-salt", "amount": 0.5, "unit": "g" },
+    { "id": "pepper", "amount": 0.2, "unit": "g" },
+    { "id": "soda-water", "amount": 200, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Put the lime juice, sugar, cumin, black salt and pepper into a tall glass and stir until the sugar has dissolved.",
+      "Fill the glass with ice, top up with soda water and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Limettensaft, Zucker, Kreuzkümmel, Kala Namak und Pfeffer in ein hohes Glas geben und rühren, bis sich der Zucker gelöst hat.",
+      "Das Glas mit Eis füllen, mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://www.whiskaffair.com/shikanji-recipe/"
+}

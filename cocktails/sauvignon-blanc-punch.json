@@ -1,0 +1,27 @@
+{
+  "name": "Sauvignon Blanc Punch",
+  "glass": "highball",
+  "color": "#f6c598",
+  "ingredients": [
+    { "id": "white-wine", "amount": 90, "unit": "ml" },
+    { "id": "aperol", "amount": 15, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 70, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white wine, Aperol, grapefruit juice, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Weißwein, Aperol, Grapefruitsaft, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.liquor.com/recipes/nz-sauvignon-blanc-punch/"
+}

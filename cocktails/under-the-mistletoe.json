@@ -1,0 +1,26 @@
+{
+  "name": "Under The Mistletoe",
+  "glass": "rocks",
+  "color": "#f0ecd4",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "pear-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 30, "unit": "ml" },
+    { "id": "pear-brandy", "amount": 15, "unit": "ml" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, pear liqueur, white vermouth and pear brandy with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a rosemary sprig."
+    ],
+    "de": [
+      "Mezcal, Birnenlikör, weißen Wermut und Birnenbrand mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/under-mistletoe/"
+}

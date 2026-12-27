@@ -1,0 +1,26 @@
+{
+  "name": "Reno",
+  "glass": "rocks",
+  "color": "#c17639",
+  "ingredients": [
+    { "id": "amaro-montenegro", "amount": 35, "unit": "ml" },
+    { "id": "gentian-liqueur", "amount": 20, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 25, "unit": "ml" },
+    { "id": "italicus-rosolio-di-bergamotto", "amount": 5, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Amaro Montenegro, gentian liqueur, white vermouth and Italicus with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Amaro Montenegro, Enzianlikör, weißen Wermut und Italicus mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.diffordsguide.com/cocktails/recipe/4676/reno"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Gin Sour",
+  "glass": "rocks",
+  "color": "#f4f1d6",
+  "ingredients": [
+    { "id": "gin", "amount": 50, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 25, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 12.5, "unit": "ml" },
+    { "id": "egg-white", "amount": 0.5, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, lemon juice, sugar syrup and egg white hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Gin, Zitronensaft, Zuckersirup und Eiweiß ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/gin-sour.json"
+}

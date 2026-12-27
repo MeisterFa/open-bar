@@ -1,0 +1,26 @@
+{
+  "name": "Pomegranate Margarita",
+  "glass": "coupe",
+  "color": "#c4384b",
+  "ingredients": [
+    { "id": "pomegranate-juice", "amount": 80, "unit": "ml" },
+    { "id": "lime-juice", "amount": 40, "unit": "ml" },
+    { "id": "tequila", "amount": 30, "unit": "ml" },
+    { "id": "triple-sec", "amount": 30, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the pomegranate juice, lime juice, tequila and triple sec with a handful of ice until smooth.",
+      "Pour into a chilled coupe glass.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Granatapfelsaft, Limettensaft, Tequila und Triple Sec mit einer Handvoll Eis fein mixen.",
+      "In eine gekühlte Cocktailschale gießen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/pomegranate-margarita.json"
+}

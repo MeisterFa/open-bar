@@ -1,0 +1,26 @@
+{
+  "name": "The North Pole",
+  "glass": "coupe",
+  "color": "#ec9257",
+  "ingredients": [
+    { "id": "cranberries", "amount": 10, "unit": "g" },
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "orange-juice", "amount": 15, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cranberries in the shaker.",
+      "Add the gin, orange juice, vanilla syrup and orange bitters and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass."
+    ],
+    "de": [
+      "Cranberrys im Shaker zerdrücken.",
+      "Gin, Orangensaft, Vanillesirup und Orangen-Bitters dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/north-pole.json"
+}

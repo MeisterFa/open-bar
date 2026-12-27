@@ -1,0 +1,26 @@
+{
+  "name": "Watermelon Cucumber Slushy",
+  "glass": "highball",
+  "color": "#f0655c",
+  "ingredients": [
+    { "id": "melon", "amount": 76, "unit": "g" },
+    { "id": "cucumber-slice", "amount": 2, "unit": "piece" },
+    { "id": "honey", "amount": 14, "unit": "g" },
+    { "id": "white-wine-vinegar", "amount": 2.5, "unit": "ml" },
+    { "id": "salt", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Keep one cucumber slice for the garnish. Blend the watermelon, the rest of the cucumber, honey, vinegar and salt until smooth.",
+      "Add crushed ice and blend until slushy.",
+      "Pour into a chilled tall glass and garnish with the cucumber slice."
+    ],
+    "de": [
+      "Eine Gurkenscheibe zum Garnieren aufheben. Wassermelone, restliche Gurke, Honig, Essig und Salz fein mixen.",
+      "Crushed Ice dazugeben und zu Slush mixen.",
+      "In ein gekühltes hohes Glas gießen und mit der Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

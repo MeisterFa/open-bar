@@ -1,0 +1,22 @@
+{
+  "name": "Kamikaze Shot",
+  "glass": "shot",
+  "color": "#e5e8bb",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "triple-sec", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, triple sec and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass."
+    ],
+    "de": [
+      "Wodka, Triple Sec und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/kamikaze-shot.json"
+}

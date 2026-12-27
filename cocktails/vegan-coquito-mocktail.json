@@ -1,0 +1,36 @@
+{
+  "name": "Virgin Vegan Coquito",
+  "glass": "rocks",
+  "color": "#dbc1a7",
+  "ingredients": [
+    { "id": "cream-of-coconut", "amount": 40, "unit": "ml" },
+    { "id": "coconut-milk", "amount": 50, "unit": "ml" },
+    { "id": "oat-cream", "amount": 40, "unit": "ml" },
+    { "id": "condensed-oat-milk", "amount": 30, "unit": "ml" },
+    { "id": "chai-tea", "amount": 30, "unit": "ml" },
+    { "id": "alcohol-free-rum", "amount": 30, "unit": "ml" },
+    { "id": "vanilla-extract", "amount": 2, "unit": "ml" },
+    { "id": "ginger-slice", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-powder", "amount": 0.5, "unit": "g" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "cinnamon-stick", "amount": 0.5, "unit": "piece" },
+    { "id": "clove", "amount": 1, "unit": "piece" },
+    { "id": "pepper", "amount": 0.1, "unit": "g" },
+    { "id": "brown-sugar", "amount": 4, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "The day before, brew the chai strong and let it cool. Blend it with the cream of coconut, coconut milk, oat cream, condensed oat milk, alcohol-free rum, vanilla, ginger, ground cinnamon and nutmeg. It is easiest to make enough for all drinks at once.",
+      "Add the cinnamon stick, clove and pepper and leave in the fridge for at least 12 hours.",
+      "Strain, shake well and pour into a chilled tumbler.",
+      "Sprinkle the brown sugar on top."
+    ],
+    "de": [
+      "Am Vortag den Chai kräftig aufbrühen und abkühlen lassen. Mit Cream of Coconut, Kokosmilch, Hafercreme, Hafer-Kondensmilch, alkoholfreiem Rum, Vanille, Ingwer, gemahlenem Zimt und Muskat mixen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Zimtstange, Gewürznelke und Pfeffer dazugeben und mindestens 12 Stunden in den Kühlschrank stellen.",
+      "Abseihen, gut schütteln und in einen gekühlten Tumbler gießen.",
+      "Mit braunem Zucker bestreuen."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

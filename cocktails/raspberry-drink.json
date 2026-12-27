@@ -1,0 +1,29 @@
+{
+  "name": "Raspberry Fizz",
+  "glass": "highball",
+  "color": "#ece6da",
+  "soft": true,
+  "ingredients": [
+    { "id": "raspberry", "amount": 15, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 1.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the raspberries in the glass.",
+      "Fill the glass with ice, add the lemon juice and sugar syrup and stir.",
+      "Top up with soda water and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Himbeeren im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Zitronensaft und Zuckersirup dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/raspberry-drink.json"
+}

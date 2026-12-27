@@ -1,0 +1,23 @@
+{
+  "name": "Golden Sbagliato",
+  "glass": "wine",
+  "color": "#d75135",
+  "ingredients": [
+    { "id": "aperitivo-cappelletti", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "italicus-rosolio-di-bergamotto", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the Aperitivo Cappelletti, red vermouth and Italicus and stir.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Aperitivo Cappelletti, roten Wermut und Italicus dazugeben und umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/golden-sbagliato/"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Mermaid Refresher",
+  "glass": "highball",
+  "color": "#8ec8d0",
+  "soft": true,
+  "ingredients": [
+    { "id": "blue-curacao-syrup", "amount": 20, "unit": "ml" },
+    { "id": "water", "amount": 80, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemonade", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 100, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the blue curaçao syrup, water, pineapple juice and still lemonade.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Blue-Curaçao-Sirup, Wasser, Ananassaft und stille Zitronenlimonade dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.foodnetwork.com/recipes/mermaid-refresher-3838696"
+}

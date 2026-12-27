@@ -1,0 +1,27 @@
+{
+  "name": "Virgin Blackberry Coconut Smash",
+  "glass": "rocks",
+  "color": "#d4d1c2",
+  "ingredients": [
+    { "id": "blackberry", "amount": 4, "unit": "piece" },
+    { "id": "alcohol-free-gin", "amount": 60, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush 1 blackberry in a tumbler and fill the glass with crushed ice.",
+      "Shake the alcohol-free gin, cream of coconut and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into the glass.",
+      "Garnish with 3 blackberries."
+    ],
+    "de": [
+      "1 Brombeere in einem Tumbler zerdrücken und das Glas mit Crushed Ice füllen.",
+      "Alkoholfreien Gin, Cream of Coconut und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In das Glas abseihen.",
+      "Mit 3 Brombeeren garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/coconut-blackberry-gin-smash"
+}

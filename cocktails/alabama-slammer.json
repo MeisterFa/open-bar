@@ -1,0 +1,24 @@
+{
+  "name": "Alabama Slammer",
+  "glass": "highball",
+  "color": "#eb8843",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "sloe-gin", "amount": 22.5, "unit": "ml" },
+    { "id": "southern-comfort", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 120, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 1, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, sloe gin, Southern Comfort, orange juice and grenadine with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice."
+    ],
+    "de": [
+      "Wodka, Sloe Gin, Southern Comfort, Orangensaft und Grenadine mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/alabama-slammer/data.json"
+}

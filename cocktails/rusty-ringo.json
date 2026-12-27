@@ -1,0 +1,22 @@
+{
+  "name": "Rusty Ringo",
+  "glass": "rocks",
+  "color": "#dc9e4b",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 52.5, "unit": "ml" },
+    { "id": "scotch-whiskey", "amount": 7.5, "unit": "ml" },
+    { "id": "drambuie", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the apple brandy, Scotch whisky and Drambuie with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Apfelbrand, Scotch Whisky und Drambuie mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/rusty-ringo/"
+}

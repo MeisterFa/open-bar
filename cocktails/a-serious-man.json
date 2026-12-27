@@ -1,0 +1,26 @@
+{
+  "name": "A Serious Man",
+  "glass": "rocks",
+  "color": "#edde8f",
+  "ingredients": [
+    { "id": "mezcal", "amount": 25, "unit": "ml" },
+    { "id": "suze", "amount": 25, "unit": "ml" },
+    { "id": "lillet-blanc", "amount": 25, "unit": "ml" },
+    { "id": "elixir-vegetal-de-la-grande-chartreuse", "amount": 2.5, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, Suze, Lillet Blanc and Chartreuse Élixir Végétal with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Mezcal, Suze, Lillet Blanc und Chartreuse Élixir Végétal mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2025/03/a-serious-man.html"
+}

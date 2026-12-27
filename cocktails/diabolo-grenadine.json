@@ -1,0 +1,25 @@
+{
+  "name": "Diabolo Grenadine",
+  "glass": "highball",
+  "color": "#e34052",
+  "soft": true,
+  "ingredients": [
+    { "id": "grenadine-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 200, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the grenadine.",
+      "Top up with lemon-lime soda and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Grenadine dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://bbcgoodfoodme.com/recipes/diabolo-grenadine"
+}

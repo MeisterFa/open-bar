@@ -1,0 +1,25 @@
+{
+  "name": "Paris is Burning",
+  "glass": "coupe",
+  "color": "#f3e7a4",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "st-germain", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, gin, lemon juice, elderflower liqueur, sugar syrup and pineapple juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Mezcal, Gin, Zitronensaft, Holunderblütenlikör, Zuckersirup und Ananassaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://tuxedono2.com/paris-is-burning-cocktail-recipe"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Elderflower-tini",
+  "glass": "martini",
+  "color": "#f3edc8",
+  "ingredients": [
+    { "id": "vodka", "amount": 50, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "elderflower-syrup", "amount": 25, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, lemon juice and elderflower syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Wodka, Zitronensaft und Holunderblütensirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/elderflower-tini.json"
+}

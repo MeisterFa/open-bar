@@ -1,0 +1,32 @@
+{
+  "name": "Berry Blast",
+  "glass": "highball",
+  "color": "#ce5042",
+  "ingredients": [
+    { "id": "raspberry", "amount": 8, "unit": "piece" },
+    { "id": "tea", "amount": 60, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 60, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the black tea strong in advance and let it go cold.",
+      "Crush the raspberries in the shaker.",
+      "Add the tea, cranberry juice, lemon juice and passion fruit syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Garnish with mint and a lemon slice."
+    ],
+    "de": [
+      "Schwarzen Tee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Himbeeren im Shaker zerdrücken.",
+      "Tee, Cranberrysaft, Zitronensaft und Maracujasirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Minze und einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.diffordsguide.com/cocktails/recipe/3358/berry-blast"
+}

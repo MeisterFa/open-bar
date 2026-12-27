@@ -1,0 +1,30 @@
+{
+  "name": "Blue Hawaii",
+  "glass": "coupe",
+  "color": "#9dc6a8",
+  "ingredients": [
+    { "id": "white-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "vodka", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 90, "unit": "ml" },
+    { "id": "blue-curacao", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 330, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the white rum, vodka, pineapple juice, blue curaçao, lime juice, lemon juice and sugar syrup with a handful of ice until smooth.",
+      "Strain into a coupe glass filled with crushed ice.",
+      "Garnish with a pineapple slice and an edible flower."
+    ],
+    "de": [
+      "Weißen Rum, Wodka, Ananassaft, Blue Curaçao, Limettensaft, Zitronensaft und Zuckersirup mit einer Handvoll Eis fein mixen.",
+      "In eine Cocktailschale mit Crushed Ice abseihen.",
+      "Mit einer Ananasscheibe und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/blue-hawaii/"
+}

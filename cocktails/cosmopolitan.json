@@ -1,0 +1,27 @@
+{
+  "name": "Cosmopolitan",
+  "glass": "martini",
+  "color": "#cb384b",
+  "classic": true,
+  "ingredients": [
+    { "id": "vodka", "amount": 40, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, Cointreau, lime juice and cranberry juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Wodka, Cointreau, Limettensaft und Cranberrysaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/cosmopolitan/"
+}

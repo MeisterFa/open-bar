@@ -1,0 +1,27 @@
+{
+  "name": "Sparkling Fall Sangria",
+  "glass": "wine",
+  "color": "#eacb7d",
+  "ingredients": [
+    { "id": "amaretto", "amount": 10, "unit": "ml" },
+    { "id": "cinnamon-whisky", "amount": 10, "unit": "ml" },
+    { "id": "apple-juice", "amount": 100, "unit": "ml" },
+    { "id": "apple-slice", "amount": 2, "unit": "piece" },
+    { "id": "champagne", "amount": 125, "unit": "ml" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the amaretto, cinnamon whisky liqueur, apple juice and apple slices.",
+      "Top up with champagne and stir gently.",
+      "Garnish with a cinnamon stick."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Amaretto, Zimt-Whiskylikör, Apfelsaft und Apfelscheiben dazugeben.",
+      "Mit Champagner auffüllen und kurz umrühren.",
+      "Mit einer Zimtstange garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/sparkling-fall-sangria.json"
+}

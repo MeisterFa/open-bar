@@ -1,0 +1,29 @@
+{
+  "name": "Prince Charles Don’t Surf",
+  "glass": "highball",
+  "color": "#eec669",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "beer", "amount": 120, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, almond syrup, lemon juice and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with beer and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Gin, Mandelsirup, Zitronensaft und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Bier auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/beer-cocktail-prince-charles-dont-surf/"
+}

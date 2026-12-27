@@ -1,0 +1,27 @@
+{
+  "name": "Cantarito Tequila",
+  "glass": "highball",
+  "color": "#f4d086",
+  "ingredients": [
+    { "id": "tequila", "amount": 45, "unit": "ml" },
+    { "id": "orange-juice", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 45, "unit": "ml" },
+    { "id": "grapefruit-soda", "amount": 150, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the tequila, orange juice, lemon juice and lime juice.",
+      "Top up with grapefruit soda and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Tequila, Orangensaft, Zitronensaft und Limettensaft dazugeben.",
+      "Mit Grapefruitlimonade auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/cantarito-tequila.json"
+}

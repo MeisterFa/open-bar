@@ -1,0 +1,28 @@
+{
+  "name": "Coconut Mint Collins",
+  "glass": "highball",
+  "color": "#e8eccd",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 10, "unit": "piece" },
+    { "id": "coconut-rum", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 100, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the mint leaves in the glass.",
+      "Fill the glass with ice, add the coconut rum and lime juice and stir.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Minzblätter im Glas leicht andrücken.",
+      "Das Glas mit Eis füllen, Kokoslikör mit Rum und Limettensaft dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/coconut-mint-collins.json"
+}

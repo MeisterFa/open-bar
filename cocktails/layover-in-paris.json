@@ -1,0 +1,29 @@
+{
+  "name": "Layover in Paris",
+  "glass": "wine",
+  "color": "#f6b8a9",
+  "ingredients": [
+    { "id": "rose-wine", "amount": 90, "unit": "ml" },
+    { "id": "soda-water", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "pamplemousse-liqueur", "amount": 22.5, "unit": "ml" },
+    { "id": "absinthe", "amount": 2, "unit": "ml" },
+    { "id": "grapefruit-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the rosé wine, grapefruit juice, grapefruit liqueur and absinthe with ice for about 30 seconds, until very cold.",
+      "Strain into a wine glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a grapefruit twist."
+    ],
+    "de": [
+      "Roséwein, Grapefruitsaft, Grapefruitlikör und Absinth mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein Weinglas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Grapefruitzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/layover-in-paris-spritz-by-alicia-perry/"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Clara Bow",
+  "glass": "coupe",
+  "color": "#df6353",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "st-germain", "amount": 15, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 10, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, lemon juice, grenadine, elderflower liqueur and mint leaves with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Bourbon, Zitronensaft, Grenadine, Holunderblütenlikör und Minzblätter mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://www.masterclass.com/articles/lynnette-marreros-clara-bow-cocktail-recipe"
+}

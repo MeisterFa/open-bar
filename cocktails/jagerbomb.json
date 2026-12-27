@@ -1,0 +1,18 @@
+{
+  "name": "Jägerbomb",
+  "glass": "highball",
+  "color": "#ae9236",
+  "ingredients": [
+    { "id": "energy-drink", "amount": 200, "unit": "ml" },
+    { "id": "jagermeister", "amount": 20, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the energy drink and Jägermeister into a chilled tall glass."
+    ],
+    "de": [
+      "Energydrink und Jägermeister in ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/jagerbomb.json"
+}

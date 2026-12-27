@@ -1,0 +1,27 @@
+{
+  "name": "Cafe Calva",
+  "glass": "coupe",
+  "color": "#694223",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 45, "unit": "ml" },
+    { "id": "espresso", "amount": 30, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "benedictine", "amount": 15, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 11.4, "unit": "ml" },
+    { "id": "coffee-bean", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the apple brandy, espresso, coffee liqueur, Bénédictine and demerara syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with 3 coffee beans."
+    ],
+    "de": [
+      "Apfelbrand, Espresso, Kaffeelikör, Bénédictine und Rohrzuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit 3 Kaffeebohnen garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/cafe-calva/"
+}

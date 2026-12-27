@@ -1,0 +1,26 @@
+{
+  "name": "Anna’s Revenge",
+  "glass": "coupe",
+  "color": "#dbb172",
+  "ingredients": [
+    { "id": "mezcal", "amount": 37.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "amaro-montenegro", "amount": 15, "unit": "ml" },
+    { "id": "strega", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, lemon juice, Amaro Montenegro and Strega with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Mezcal, Zitronensaft, Amaro Montenegro und Strega mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/annas-revenge-a-mezcal-cocktail/"
+}

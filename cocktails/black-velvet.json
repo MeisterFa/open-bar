@@ -1,0 +1,20 @@
+{
+  "name": "Black Velvet",
+  "glass": "flute",
+  "color": "#2c1c14",
+  "ingredients": [
+    { "id": "sparkling-wine", "amount": 90, "unit": "ml" },
+    { "id": "stout", "amount": 90, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the sparkling wine into a chilled champagne flute.",
+      "Slowly pour the stout over the back of a spoon so that it floats on top."
+    ],
+    "de": [
+      "Sekt in eine gekühlte Sektflöte gießen.",
+      "Stout langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/black-velvet.json"
+}

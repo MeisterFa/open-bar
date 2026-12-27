@@ -1,0 +1,26 @@
+{
+  "name": "Sweet Dreams",
+  "glass": "coupe",
+  "color": "#eae3ca",
+  "ingredients": [
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "apricot-brandy", "amount": 1, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 1, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, gin, apricot brandy and pineapple juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Weißen Rum, Gin, Apricot Brandy und Ananassaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/sweet-dreams.json"
+}

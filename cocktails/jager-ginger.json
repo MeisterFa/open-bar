@@ -1,0 +1,25 @@
+{
+  "name": "Jäger Ginger",
+  "glass": "highball",
+  "color": "#a38250",
+  "ingredients": [
+    { "id": "jagermeister", "amount": 40, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 200, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "cucumber-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the Jägermeister.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with a lime slice and a cucumber slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Jägermeister dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe und einer Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/jager-ginger.json"
+}

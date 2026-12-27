@@ -1,0 +1,26 @@
+{
+  "name": "Tequila Daisy",
+  "glass": "coupe",
+  "color": "#f5eac1",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "cointreau", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lemon and dip it in sugar.",
+      "Shake the white tequila, Cointreau, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Den Glasrand mit Zitrone befeuchten und in Zucker tauchen.",
+      "Weißen Tequila, Cointreau, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/laura-maddoxs-tequila-daisy/"
+}

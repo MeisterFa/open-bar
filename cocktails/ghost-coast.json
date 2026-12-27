@@ -1,0 +1,26 @@
+{
+  "name": "Ghost Coast",
+  "glass": "rocks",
+  "color": "#efcb7e",
+  "ingredients": [
+    { "id": "tequila-reposado", "amount": 30, "unit": "ml" },
+    { "id": "tequila-blanco", "amount": 15, "unit": "ml" },
+    { "id": "creme-de-banane", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "maple-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the reposado tequila, white tequila, banana liqueur, lemon juice, honey syrup, maple syrup and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Tequila Reposado, weißen Tequila, Bananenlikör, Zitronensaft, Honigsirup, Ahornsirup und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://tuxedono2.com/ghost-coast-cocktail-recipe"
+}

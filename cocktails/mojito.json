@@ -1,0 +1,30 @@
+{
+  "name": "Mojito",
+  "glass": "highball",
+  "color": "#e9ebcc",
+  "classic": true,
+  "ingredients": [
+    { "id": "white-rum", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 17, "unit": "piece" },
+    { "id": "sugar", "amount": 8, "unit": "g" },
+    { "id": "soda-water", "amount": 140, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the sugar in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with ice, add the white rum and lime juice and stir.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lime slice and mint."
+    ],
+    "de": [
+      "Zucker im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen, weißen Rum und Limettensaft dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe und Minze garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/mojito/"
+}

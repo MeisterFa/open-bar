@@ -1,0 +1,27 @@
+{
+  "name": "Saisonnière",
+  "glass": "coupe",
+  "color": "#e9d4a2",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "pear-brandy", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "sage-leaf", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, pear brandy, lemon juice and demerara syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist and a sage leaf."
+    ],
+    "de": [
+      "Wodka, Birnenbrand, Zitronensaft und Rohrzuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste und einem Salbeiblatt garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/saisonniere/"
+}

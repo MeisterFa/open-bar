@@ -1,0 +1,22 @@
+{
+  "name": "Strawberry Cheesecake Shot",
+  "glass": "shot",
+  "color": "#e4756f",
+  "ingredients": [
+    { "id": "vanilla-vodka", "amount": 30, "unit": "ml" },
+    { "id": "strawberry-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vanilla vodka, strawberry liqueur and Irish cream with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass."
+    ],
+    "de": [
+      "Vanille-Wodka, Erdbeerlikör und Irish Cream mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/strawberry-cheesecake-shot.json"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Thyme to kill",
+  "glass": "coupe",
+  "color": "#e1e1bd",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "st-germain", "amount": 15, "unit": "ml" },
+    { "id": "ouzo", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "marmalade", "amount": 14, "unit": "g" },
+    { "id": "thyme-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, elderflower liqueur, ouzo, lime juice and orange marmalade with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a thyme sprig."
+    ],
+    "de": [
+      "Gin, Holunderblütenlikör, Ouzo, Limettensaft und Orangenmarmelade mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einem Thymianzweig garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/thyme-to-kill.json"
+}

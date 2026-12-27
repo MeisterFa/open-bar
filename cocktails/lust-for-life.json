@@ -1,0 +1,24 @@
+{
+  "name": "Lust for Life",
+  "glass": "rocks",
+  "color": "#ecd59d",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "sherry", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, sherry, almond syrup, lemon juice and pineapple juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Mezcal, Sherry, Mandelsirup, Zitronensaft und Ananassaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/lust-for-life/"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Tamarind Pineapple Quencher",
+  "glass": "highball",
+  "color": "#e0d0a8",
+  "ingredients": [
+    { "id": "pineapple", "amount": 45, "unit": "g" },
+    { "id": "tamarind-paste", "amount": 15, "unit": "g" },
+    { "id": "brown-sugar", "amount": 20, "unit": "g" },
+    { "id": "coriander-seed", "amount": 1, "unit": "g" },
+    { "id": "water", "amount": 40, "unit": "ml" },
+    { "id": "coconut-water", "amount": 180, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, lightly crush the coriander seeds and simmer them for 5 minutes with the tamarind paste, brown sugar and water. Strain and let it go cold. For more drinks, cook everything in one pot.",
+      "Put small pieces of pineapple into a tall glass and fill it with ice.",
+      "Add the tamarind syrup, top up with the coconut water and stir."
+    ],
+    "de": [
+      "Vorher Koriandersamen leicht zerdrücken und mit Tamarindenpaste, braunem Zucker und Wasser 5 Minuten köcheln. Abseihen und kalt werden lassen. Für mehrere Drinks alles zusammen in einem Topf kochen.",
+      "Kleine Ananasstücke in ein hohes Glas geben und das Glas mit Eis füllen.",
+      "Den Tamarindensirup dazugeben, mit Kokoswasser auffüllen und umrühren."
+    ]
+  },
+  "source": "https://www.foodnetwork.com/recipes/food-network-kitchen/tamarind-pineapple-quencher-12741430"
+}

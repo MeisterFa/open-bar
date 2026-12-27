@@ -1,0 +1,28 @@
+{
+  "name": "Humm Martini",
+  "glass": "martini",
+  "color": "#eedfb7",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "fino", "amount": 22.5, "unit": "ml" },
+    { "id": "gin", "amount": 15, "unit": "ml" },
+    { "id": "apricot-liqueur", "amount": 7.5, "unit": "ml" },
+    { "id": "strega", "amount": 5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-onion", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the vodka, fino sherry, gin, apricot liqueur and Strega with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a lemon twist and a cocktail onion."
+    ],
+    "de": [
+      "Wodka, Fino-Sherry, Gin, Aprikosenlikör und Strega mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Zitronenzeste und einer Perlzwiebel garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/humm-martini/"
+}

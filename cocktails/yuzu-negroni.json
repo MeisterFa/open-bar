@@ -1,0 +1,26 @@
+{
+  "name": "Yuzu Negroni",
+  "glass": "rocks",
+  "color": "#ece09d",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "suze", "amount": 22.5, "unit": "ml" },
+    { "id": "cocchi-aperitivo-americano", "amount": 15, "unit": "ml" },
+    { "id": "sake", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, Suze, Cocchi Americano and sake with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Gin, Suze, Cocchi Americano und Sake mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/yuzu-negroni-from-bar-leone/"
+}

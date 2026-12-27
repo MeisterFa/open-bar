@@ -1,0 +1,29 @@
+{
+  "name": "Barrel-finished La Louisiane",
+  "glass": "coupe",
+  "color": "#ca6f39",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 42.5, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 16, "unit": "ml" },
+    { "id": "benedictine", "amount": 16, "unit": "ml" },
+    { "id": "absinthe", "amount": 0.8, "unit": "ml" },
+    { "id": "peychauds-bitters", "amount": 0.8, "unit": "ml" },
+    { "id": "water", "amount": 13.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Mix everything except the garnish in a bottle for all your drinks at once. The amounts are for one drink.",
+      "Put the bottle in the freezer for a few hours. Its strength keeps it liquid.",
+      "Pour into a chilled coupe glass and garnish with a lemon twist.",
+      "The original matures in a small oak barrel for 1 to 5 days first."
+    ],
+    "de": [
+      "Alles außer der Garnitur gleich für alle Drinks in einer Flasche mischen. Die Mengen gelten für einen Drink.",
+      "Die Flasche einige Stunden ins Gefrierfach legen. Durch den Alkohol bleibt der Drink flüssig.",
+      "In eine gekühlte Cocktailschale gießen und mit einer Zitronenzeste garnieren.",
+      "Im Original reift der Drink vorher 1 bis 5 Tage in einem kleinen Eichenfass."
+    ]
+  },
+  "source": "https://app.stevethebartender.com.au/recipe/barrel-finished-la-louisiane"
+}

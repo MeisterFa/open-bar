@@ -1,0 +1,27 @@
+{
+  "name": "Artichoke Hold",
+  "glass": "rocks",
+  "color": "#956f4a",
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "cynar", "amount": 22.5, "unit": "ml" },
+    { "id": "st-germain", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Jamaican rum, Cynar, elderflower liqueur, lime juice and almond syrup with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Jamaika-Rum, Cynar, Holunderblütenlikör, Limettensaft und Mandelsirup mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/artichoke-hold/"
+}

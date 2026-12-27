@@ -1,0 +1,28 @@
+{
+  "name": "Virgin Mary",
+  "glass": "highball",
+  "color": "#e14a32",
+  "ingredients": [
+    { "id": "tomato-juice", "amount": 150, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "worcestershire-sauce", "amount": 3, "unit": "ml" },
+    { "id": "tabasco", "amount": 2, "unit": "ml" },
+    { "id": "salt", "amount": 1, "unit": "g" },
+    { "id": "pepper", "amount": 0.2, "unit": "g" },
+    { "id": "celery-stalk", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the tomato juice, lemon juice, Worcestershire sauce, Tabasco, salt and pepper with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a celery stalk."
+    ],
+    "de": [
+      "Tomatensaft, Zitronensaft, Worcestersauce, Tabasco, Salz und Pfeffer mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Selleriestange garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/virgin-mary.json"
+}

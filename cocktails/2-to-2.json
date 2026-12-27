@@ -1,0 +1,27 @@
+{
+  "name": "2 to 2",
+  "glass": "martini",
+  "color": "#f1a259",
+  "ingredients": [
+    { "id": "aperol", "amount": 45, "unit": "ml" },
+    { "id": "absinthe", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 1, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Aperol, absinthe, lemon juice, sugar syrup and orange bitters with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Aperol, Absinth, Zitronensaft, Zuckersirup und Orangen-Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/2-to-2"
+}

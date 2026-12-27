@@ -1,0 +1,30 @@
+{
+  "name": "Fire & Brimstone",
+  "glass": "rocks",
+  "color": "#f3e8b9",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "triple-sec", "amount": 15, "unit": "ml" },
+    { "id": "chili-slice", "amount": 2, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the chili slices in the shaker.",
+      "Add the mezcal, triple sec, lemon juice, orange bitters and agave syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Chilischeiben im Shaker zerdrücken.",
+      "Mezcal, Triple Sec, Zitronensaft, Orangen-Bitters und Agavendicksaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/fire-brimstone/data.json"
+}

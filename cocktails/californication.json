@@ -1,0 +1,28 @@
+{
+  "name": "Californication",
+  "glass": "highball",
+  "color": "#fdb24b",
+  "ingredients": [
+    { "id": "vodka", "amount": 15, "unit": "ml" },
+    { "id": "gin", "amount": 15, "unit": "ml" },
+    { "id": "white-rum", "amount": 15, "unit": "ml" },
+    { "id": "tequila", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "orange-juice", "amount": 70, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, gin, white rum, tequila, lemon juice and orange juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Wodka, Gin, weißen Rum, Tequila, Zitronensaft und Orangensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/californication.json"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Madras",
+  "glass": "highball",
+  "color": "#cf313d",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 90, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka, cranberry juice and orange juice and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka, Cranberrysaft und Orangensaft dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/madras.json"
+}

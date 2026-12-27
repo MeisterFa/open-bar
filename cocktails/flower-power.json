@@ -1,0 +1,25 @@
+{
+  "name": "Flower Power",
+  "glass": "rocks",
+  "color": "#fe5e41",
+  "ingredients": [
+    { "id": "alcohol-free-aperitif", "amount": 45, "unit": "ml" },
+    { "id": "elderflower-syrup", "amount": 10, "unit": "ml" },
+    { "id": "tonic-water", "amount": 50, "unit": "ml" },
+    { "id": "grapefruit-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the alcohol-free bitter aperitif and elderflower syrup.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a grapefruit twist."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Alkoholfreien Bitter-Aperitif und Holunderblütensirup dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Grapefruitzeste garnieren."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "The Last Spritz",
+  "glass": "highball",
+  "color": "#dbe6b3",
+  "ingredients": [
+    { "id": "maraschino", "amount": 30, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the maraschino liqueur, green Chartreuse and lime juice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Maraschinolikör, grüne Chartreuse und Limettensaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/the-last-spritz/"
+}

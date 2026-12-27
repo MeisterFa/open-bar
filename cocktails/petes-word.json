@@ -1,0 +1,27 @@
+{
+  "name": "Pete’s Word",
+  "glass": "coupe",
+  "color": "#d3d48a",
+  "ingredients": [
+    { "id": "islay-scotch-whiskey", "amount": 22.5, "unit": "ml" },
+    { "id": "maraschino", "amount": 22.5, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Islay Scotch whisky, maraschino liqueur, green Chartreuse and lime juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lime twist and a lime slice."
+    ],
+    "de": [
+      "Islay Scotch Whisky, Maraschinolikör, grüne Chartreuse und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Limettenzeste und einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/blog-post-petes-word"
+}

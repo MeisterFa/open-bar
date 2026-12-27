@@ -1,0 +1,19 @@
+{
+  "name": "Irish Car Bomb",
+  "glass": "highball",
+  "color": "#2d1d14",
+  "ingredients": [
+    { "id": "stout", "amount": 330, "unit": "ml" },
+    { "id": "irish-whiskey", "amount": 15, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 15, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the stout, Irish whiskey and Irish cream into a chilled tall glass."
+    ],
+    "de": [
+      "Stout, irischen Whiskey und Irish Cream in ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/irish-car-bomb.json"
+}

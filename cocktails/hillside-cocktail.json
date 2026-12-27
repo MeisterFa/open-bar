@@ -1,0 +1,26 @@
+{
+  "name": "Hillside Cocktail",
+  "glass": "coupe",
+  "color": "#c78c5e",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "amaro-nonino", "amount": 22.5, "unit": "ml" },
+    { "id": "elixir-vegetal-de-la-grande-chartreuse", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, dry vermouth, Amaro Nonino and Chartreuse Élixir Végétal with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Gin, trockenen Wermut, Amaro Nonino und Chartreuse Élixir Végétal mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2026/03/hillside-cocktail.html"
+}

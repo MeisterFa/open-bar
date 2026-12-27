@@ -1,0 +1,27 @@
+{
+  "name": "Scotch and Coconut",
+  "glass": "rocks",
+  "color": "#bf7132",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 30, "unit": "ml" },
+    { "id": "scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "coconut-water", "amount": 15, "unit": "ml" },
+    { "id": "cointreau", "amount": 7.5, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 5, "unit": "ml" },
+    { "id": "mole-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "The day before, freeze the coconut water in a large ice cube mould.",
+      "Stir the remaining ingredients with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler over the frozen coconut water."
+    ],
+    "de": [
+      "Am Vortag das Kokoswasser in einer großen Eiswürfelform einfrieren.",
+      "Die übrigen Zutaten mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler über das gefrorene Kokoswasser abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/scotch-and-coconut-cocktail/"
+}

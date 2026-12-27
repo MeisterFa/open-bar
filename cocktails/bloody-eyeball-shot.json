@@ -1,0 +1,23 @@
+{
+  "name": "Bloody Eyeball Shot",
+  "glass": "shot",
+  "color": "#eca3a0",
+  "ingredients": [
+    { "id": "coconut-rum", "amount": 20, "unit": "ml" },
+    { "id": "peach-liqueur", "amount": 20, "unit": "ml" },
+    { "id": "vodka", "amount": 20, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the coconut rum, peach liqueur, vodka and grenadine with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass."
+    ],
+    "de": [
+      "Kokoslikör mit Rum, Pfirsichlikör, Wodka und Grenadine mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/bloody-eyeball-shot.json"
+}

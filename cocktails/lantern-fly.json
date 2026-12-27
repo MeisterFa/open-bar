@@ -1,0 +1,26 @@
+{
+  "name": "Lantern Fly",
+  "glass": "coupe",
+  "color": "#c49d5f",
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "amargo-vallet", "amount": 22.5, "unit": "ml" },
+    { "id": "candied-ginger", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Jamaican rum, lemon juice, ginger syrup and Amargo-Vallet with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a piece of candied ginger."
+    ],
+    "de": [
+      "Jamaika-Rum, Zitronensaft, Ingwersirup und Amargo-Vallet mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einem Stück kandiertem Ingwer garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/lantern-fly/"
+}

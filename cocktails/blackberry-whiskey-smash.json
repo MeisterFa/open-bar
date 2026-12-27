@@ -1,0 +1,28 @@
+{
+  "name": "Blackberry Whiskey Smash",
+  "glass": "rocks",
+  "color": "#c7a171",
+  "ingredients": [
+    { "id": "whiskey", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "blackberry", "amount": 6, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 13, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the mint leaves in the shaker.",
+      "Add the whiskey, lemon juice, sugar syrup and blackberries and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with crushed ice.",
+      "Garnish with 2 blackberries and mint."
+    ],
+    "de": [
+      "Minzblätter im Shaker leicht andrücken.",
+      "Whiskey, Zitronensaft, Zuckersirup und Brombeeren dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Crushed Ice gießen.",
+      "Mit 2 Brombeeren und Minze garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/blackberry-whiskey-smash"
+}

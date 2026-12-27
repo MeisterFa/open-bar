@@ -1,0 +1,24 @@
+{
+  "name": "Naked and Famous",
+  "glass": "coupe",
+  "color": "#f2ac5c",
+  "classic": true,
+  "ingredients": [
+    { "id": "mezcal", "amount": 22.5, "unit": "ml" },
+    { "id": "yellow-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "aperol", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, yellow Chartreuse, Aperol and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Mezcal, gelbe Chartreuse, Aperol und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/naked-and-famous/"
+}

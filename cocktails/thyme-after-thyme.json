@@ -1,0 +1,26 @@
+{
+  "name": "Thyme After Thyme",
+  "glass": "rocks",
+  "color": "#f1c7b2",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "cocchi-aperitivo-americano", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "thyme-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, Cocchi Americano and grapefruit juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a grapefruit slice and a thyme sprig."
+    ],
+    "de": [
+      "Gin, Cocchi Americano und Grapefruitsaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Grapefruitscheibe und einem Thymianzweig garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/gin-cocktail-thyme-after-thyme/"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Virgin Spicy Mango Margarita",
+  "glass": "rocks",
+  "color": "#efcf79",
+  "ingredients": [
+    { "id": "chili-slice", "amount": 2, "unit": "piece" },
+    { "id": "alcohol-free-tequila", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "mango-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the chili slices in the shaker.",
+      "Add the alcohol-free tequila alternative, lime juice and mango syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Chilischeiben im Shaker zerdrücken.",
+      "Alkoholfreie Tequila-Alternative, Limettensaft und Mangosirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/spicy-mango-margarita"
+}

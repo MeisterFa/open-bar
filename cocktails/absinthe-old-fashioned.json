@@ -1,0 +1,23 @@
+{
+  "name": "Absinthe Old Fashioned",
+  "glass": "rocks",
+  "color": "#c5c28d",
+  "ingredients": [
+    { "id": "absinthe", "amount": 45, "unit": "ml" },
+    { "id": "st-germain", "amount": 15, "unit": "ml" },
+    { "id": "peychauds-bitters", "amount": 4, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the absinthe, elderflower liqueur, Peychaud's bitters and sugar syrup with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Absinth, Holunderblütenlikör, Peychaud's Bitters und Zuckersirup mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/absinthe-old-fashioned"
+}

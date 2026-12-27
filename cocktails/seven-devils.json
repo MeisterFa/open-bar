@@ -1,0 +1,25 @@
+{
+  "name": "Seven Devils",
+  "glass": "highball",
+  "color": "#e6606b",
+  "soft": true,
+  "ingredients": [
+    { "id": "grenadine-syrup", "amount": 20, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 210, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the grenadine.",
+      "Top up with lemon-lime soda and stir gently.",
+      "Garnish with 2 cocktail cherries."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Grenadine dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+      "Mit 2 Cocktailkirschen garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/seven-devils.json"
+}

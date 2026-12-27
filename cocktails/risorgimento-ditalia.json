@@ -1,0 +1,29 @@
+{
+  "name": "Risorgimento d’Italia",
+  "glass": "highball",
+  "color": "#fc803e",
+  "ingredients": [
+    { "id": "gin", "amount": 37.5, "unit": "ml" },
+    { "id": "campari", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-juice", "amount": 90, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "absinthe", "amount": 2, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Swirl the absinthe around the glass, then pour out what is left.",
+      "Stir the gin, Campari, orange juice and grenadine with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Das Glas mit Absinth ausschwenken und den Rest ausgießen.",
+      "Gin, Campari, Orangensaft und Grenadine mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/risorgimento-ditalia/"
+}

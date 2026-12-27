@@ -1,0 +1,29 @@
+{
+  "name": "Tea Time",
+  "glass": "highball",
+  "color": "#e1b672",
+  "ingredients": [
+    { "id": "tea", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "peach-syrup", "amount": 30, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 120, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the tea, lemon juice, peach syrup and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Tee, Zitronensaft, Pfirsichsirup und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/products/tea-time"
+}

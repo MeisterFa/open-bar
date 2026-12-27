@@ -1,0 +1,33 @@
+{
+  "name": "Eggnog",
+  "glass": "rocks",
+  "color": "#efcfa2",
+  "ingredients": [
+    { "id": "egg", "amount": 0.75, "unit": "piece" },
+    { "id": "sugar", "amount": 28.1, "unit": "g" },
+    { "id": "bourbon", "amount": 15, "unit": "ml" },
+    { "id": "cognac", "amount": 15, "unit": "ml" },
+    { "id": "dark-rum", "amount": 15, "unit": "ml" },
+    { "id": "milk", "amount": 62.5, "unit": "ml" },
+    { "id": "cream", "amount": 62.5, "unit": "ml" },
+    { "id": "salt", "amount": 0.2, "unit": "g" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Best made in a big bowl for many guests. The amounts are for one glass.",
+      "Separate the eggs. Whisk the yolks with the sugar until pale and thick.",
+      "Slowly whisk in the spirits, milk and cream.",
+      "Beat the egg whites with the salt until stiff and fold them in.",
+      "Chill well before serving."
+    ],
+    "de": [
+      "Am besten in einer großen Schüssel für viele Gäste zubereiten. Die Mengen gelten für ein Glas.",
+      "Eier trennen. Eigelbe mit dem Zucker hell und dick aufschlagen.",
+      "Spirituosen, Milch und Sahne langsam unterrühren.",
+      "Eiweiße mit dem Salz steif schlagen und unterheben.",
+      "Vor dem Servieren gut kühlen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/max-overstrom-colemans-eggnog/"
+}

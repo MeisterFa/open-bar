@@ -1,0 +1,23 @@
+{
+  "name": "Ginger Limeade",
+  "glass": "highball",
+  "color": "#eaecd6",
+  "soft": true,
+  "ingredients": [
+    { "id": "ginger-syrup", "amount": 35, "unit": "ml" },
+    { "id": "lime-juice", "amount": 12.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 200, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the ginger syrup and lime juice.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Ingwersirup und Limettensaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.tasteandtellblog.com/ginger-lime-spritzer/"
+}

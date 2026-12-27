@@ -1,0 +1,28 @@
+{
+  "name": "Anchors Up",
+  "glass": "rocks",
+  "color": "#f5b793",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 45, "unit": "ml" },
+    { "id": "alcohol-free-aperitif", "amount": 10, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 10, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 10, "unit": "ml" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free gin, alcohol-free bitter aperitif, grapefruit juice, lemon juice, cinnamon syrup and cream of coconut with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a grapefruit slice."
+    ],
+    "de": [
+      "Alkoholfreien Gin, alkoholfreien Bitter-Aperitif, Grapefruitsaft, Zitronensaft, Zimtsirup und Cream of Coconut mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Grapefruitscheibe garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/anchors-up"
+}

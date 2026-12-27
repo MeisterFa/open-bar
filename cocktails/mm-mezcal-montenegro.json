@@ -1,0 +1,21 @@
+{
+  "name": "M&M Mezcal Montenegro",
+  "glass": "rocks",
+  "color": "#b86430",
+  "ingredients": [
+    { "id": "amaro-montenegro", "amount": 30, "unit": "ml" },
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Amaro Montenegro and mezcal with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Amaro Montenegro und Mezcal mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://makemeacocktail.com/cocktail/9631/m-m"
+}

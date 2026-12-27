@@ -1,0 +1,22 @@
+{
+  "name": "Štrukani Pelin",
+  "glass": "rocks",
+  "color": "#8a6f50",
+  "ingredients": [
+    { "id": "pelinkovac", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the Pelinkovac and lemon juice and stir.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Pelinkovac und Zitronensaft dazugeben und umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.journal.hr/lifestyle/gastro/antique-pelinkovac-strukani-pelin-jesenski-koktel-cool-pice/"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Deep South",
+  "glass": "rocks",
+  "color": "#e6bf86",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "rye-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "peach-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, rye whiskey, lemon juice and peach syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled tumbler."
+    ],
+    "de": [
+      "Mezcal, Rye Whiskey, Zitronensaft und Pfirsichsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen gekühlten Tumbler abseihen."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/products/deep-south"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Medicina Latina",
+  "glass": "rocks",
+  "color": "#e9e6bc",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 10, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 10, "unit": "ml" },
+    { "id": "mezcal", "amount": 5, "unit": "ml" },
+    { "id": "candied-ginger", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, lime juice, honey syrup and ginger syrup with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Slowly pour the mezcal over the back of a spoon so that it floats on top.",
+      "Garnish with a piece of candied ginger."
+    ],
+    "de": [
+      "Weißen Tequila, Limettensaft, Honigsirup und Ingwersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mezcal langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht.",
+      "Mit einem Stück kandiertem Ingwer garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/medicina-latina-penicillin-riff-cocktail-recipe/"
+}

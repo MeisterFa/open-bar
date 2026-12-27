@@ -1,0 +1,28 @@
+{
+  "name": "Strictly Business",
+  "glass": "rocks",
+  "color": "#d69b65",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "sherry", "amount": 7.5, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 7.5, "unit": "ml" },
+    { "id": "bouquet-bitters", "amount": 2, "unit": "ml" },
+    { "id": "star-anise", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rye whiskey, lemon juice, honey syrup, sherry, red vermouth and bouquet bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a star anise."
+    ],
+    "de": [
+      "Rye Whiskey, Zitronensaft, Honigsirup, Sherry, roten Wermut und Bouquet-Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einem Sternanis garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/strictly-business-from-polite-provisions/"
+}

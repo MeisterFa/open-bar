@@ -1,0 +1,27 @@
+{
+  "name": "Pomegranate Spritzer",
+  "glass": "martini",
+  "color": "#d48b8d",
+  "soft": true,
+  "ingredients": [
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "pomegranate-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "pomegranate-seeds", "amount": 5, "unit": "g" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Put a martini glass in the freezer for at least 30 minutes.",
+      "Gently stir the soda water, pomegranate juice and lime juice with ice, then strain into the glass.",
+      "Garnish with pomegranate seeds and a lime slice."
+    ],
+    "de": [
+      "Ein Martiniglas mindestens 30 Minuten ins Gefrierfach stellen.",
+      "Sodawasser, Granatapfelsaft und Limettensaft vorsichtig mit Eis verrühren und in das Glas abseihen.",
+      "Mit Granatapfelkernen und einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

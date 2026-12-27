@@ -1,0 +1,23 @@
+{
+  "name": "Dead Man's Handle",
+  "glass": "rocks",
+  "color": "#f5a96c",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "aperol", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, Aperol, lime juice and almond syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled tumbler."
+    ],
+    "de": [
+      "Weißen Tequila, Aperol, Limettensaft und Mandelsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen gekühlten Tumbler abseihen."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/dead-mans-handle/data.json"
+}

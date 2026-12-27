@@ -1,0 +1,24 @@
+{
+  "name": "Calvados & Tonic",
+  "glass": "wine",
+  "color": "#e4c18c",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 60, "unit": "ml" },
+    { "id": "tonic-water", "amount": 100, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the apple brandy.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Apfelbrand dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/calvados-tonic/"
+}

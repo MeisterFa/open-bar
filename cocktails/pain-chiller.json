@@ -1,0 +1,27 @@
+{
+  "name": "The Pain Chiller",
+  "glass": "highball",
+  "color": "#febf55",
+  "ingredients": [
+    { "id": "pineapple-juice", "amount": 80, "unit": "ml" },
+    { "id": "coconut-water", "amount": 80, "unit": "ml" },
+    { "id": "orange-juice", "amount": 80, "unit": "ml" },
+    { "id": "cream-of-coconut", "amount": 20, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pineapple juice, coconut water, orange juice and cream of coconut with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with an orange slice and a little ground nutmeg."
+    ],
+    "de": [
+      "Ananassaft, Kokoswasser, Orangensaft und Cream of Coconut mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Orangenscheibe und etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/laurentoppe/the-pain-chiller-mocktail"
+}

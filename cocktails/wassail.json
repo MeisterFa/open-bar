@@ -1,0 +1,26 @@
+{
+  "name": "Virgin Wassail",
+  "glass": "mug",
+  "color": "#f1bf4c",
+  "soft": true,
+  "ingredients": [
+    { "id": "apple-juice", "amount": 190, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "brown-sugar", "amount": 3, "unit": "g" },
+    { "id": "cinnamon-stick", "amount": 0.5, "unit": "piece" },
+    { "id": "clove", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Gently heat the apple juice, orange juice, pineapple juice, lemon juice, brown sugar, cinnamon sticks and cloves in a pot. Don't let it boil.",
+      "Leave it for 10 minutes, then strain into a mug."
+    ],
+    "de": [
+      "Apfelsaft, Orangensaft, Ananassaft, Zitronensaft, braunen Zucker, Zimtstangen und Gewürznelken in einem Topf langsam erhitzen. Nicht kochen lassen.",
+      "10 Minuten ziehen lassen, dann in einen Becher abseihen."
+    ]
+  },
+  "source": "https://www.tasteandtellblog.com/wassail-recipe/"
+}

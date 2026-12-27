@@ -1,0 +1,27 @@
+{
+  "name": "Kiwito",
+  "glass": "rocks",
+  "color": "#9bc75a",
+  "ingredients": [
+    { "id": "cachaca", "amount": 30, "unit": "ml" },
+    { "id": "rhum-agricole", "amount": 30, "unit": "ml" },
+    { "id": "kiwi", "amount": 0.75, "unit": "piece" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "sugar", "amount": 8, "unit": "g" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cachaça, rhum agricole, kiwi, lime juice, mint leaves and sugar with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with a slice of kiwi and mint."
+    ],
+    "de": [
+      "Cachaça, Rhum Agricole, Kiwi, Limettensaft, Minzblätter und Zucker mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einer Kiwischeibe und Minze garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/kiwito-kiwi-mojito/"
+}

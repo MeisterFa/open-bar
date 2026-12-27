@@ -1,0 +1,21 @@
+{
+  "name": "Wray and Ting",
+  "glass": "highball",
+  "color": "#f5e8cf",
+  "ingredients": [
+    { "id": "white-rum", "amount": 45, "unit": "ml" },
+    { "id": "grapefruit-soda", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the white rum.",
+      "Top up with grapefruit soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Weißen Rum dazugeben.",
+      "Mit Grapefruitlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://drinkinghobby.com/wray-and-ting-cocktail/"
+}

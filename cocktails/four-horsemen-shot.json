@@ -1,0 +1,20 @@
+{
+  "name": "Four Horsemen Shot",
+  "glass": "shot",
+  "color": "#d79d5a",
+  "ingredients": [
+    { "id": "bourbon", "amount": 10, "unit": "ml" },
+    { "id": "whiskey", "amount": 10, "unit": "ml" },
+    { "id": "scotch-whiskey", "amount": 10, "unit": "ml" },
+    { "id": "tequila", "amount": 10, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the bourbon, whiskey, Scotch whisky and tequila into a shot glass."
+    ],
+    "de": [
+      "Bourbon, Whiskey, Scotch Whisky und Tequila in ein Shotglas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/four-horsemen-shot.json"
+}

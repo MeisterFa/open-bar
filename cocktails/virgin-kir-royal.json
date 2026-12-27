@@ -1,0 +1,20 @@
+{
+  "name": "Virgin Kir Royal",
+  "glass": "flute",
+  "color": "#954b65",
+  "ingredients": [
+    { "id": "blackcurrant-syrup", "amount": 15, "unit": "ml" },
+    { "id": "alcohol-free-sparkling-wine", "amount": 120, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the blackcurrant syrup into a chilled champagne flute.",
+      "Top up with alcohol-free sparkling wine."
+    ],
+    "de": [
+      "Cassissirup in eine gekühlte Sektflöte gießen.",
+      "Mit alkoholfreiem Sekt auffüllen."
+    ]
+  },
+  "source": "https://www.mocktailrezepte.de/alkoholfreier-sekt/"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "The Dead Rabbit",
+  "glass": "coupe",
+  "color": "#ca6c70",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "tequila-blanco", "amount": 22.5, "unit": "ml" },
+    { "id": "cynar", "amount": 7.5, "unit": "ml" },
+    { "id": "raspberry-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "egg-white", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, white tequila, Cynar, raspberry syrup, lime juice and egg white hard without ice until foamy. Then add ice and shake again.",
+      "Strain through a fine sieve into a chilled coupe glass."
+    ],
+    "de": [
+      "Mezcal, weißen Tequila, Cynar, Himbeersirup, Limettensaft und Eiweiß ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/the-dead-rabbit-mezcal-sour/"
+}

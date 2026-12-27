@@ -1,0 +1,22 @@
+{
+  "name": "Caramel Apple Shot",
+  "glass": "shot",
+  "color": "#a9d34b",
+  "ingredients": [
+    { "id": "caramel-vodka", "amount": 30, "unit": "ml" },
+    { "id": "sour-apple-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "apple-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the caramel vodka, sour apple liqueur and apple juice with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass."
+    ],
+    "de": [
+      "Karamell-Wodka, sauren Apfellikör und Apfelsaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/caramel-apple-shot.json"
+}

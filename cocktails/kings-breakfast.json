@@ -1,0 +1,26 @@
+{
+  "name": "King’s Breakfast",
+  "glass": "coupe",
+  "color": "#e9c8a4",
+  "ingredients": [
+    { "id": "italicus-rosolio-di-bergamotto", "amount": 22.5, "unit": "ml" },
+    { "id": "gin", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "strawberry-jam", "amount": 7, "unit": "g" },
+    { "id": "strawberry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Italicus, gin, lemon juice and strawberry jam with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a strawberry."
+    ],
+    "de": [
+      "Italicus, Gin, Zitronensaft und Erdbeerkonfitüre mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Erdbeere garnieren."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/15j9ggj/ranking_youtuber_cocktails_steve_the_bartender"
+}

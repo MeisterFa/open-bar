@@ -1,0 +1,30 @@
+{
+  "name": "Watermelon Moscow Mule",
+  "glass": "mug",
+  "color": "#ed8769",
+  "ingredients": [
+    { "id": "melon", "amount": 120, "unit": "g" },
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 90, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 4, "unit": "piece" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the watermelon in the shaker.",
+      "Add the vodka and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a mug filled with ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with mint and a lime slice."
+    ],
+    "de": [
+      "Wassermelone im Shaker zerdrücken.",
+      "Wodka dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Becher mit Eis gießen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit Minze und einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/watermelon-moscow-mule.json"
+}

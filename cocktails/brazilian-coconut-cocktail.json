@@ -1,0 +1,23 @@
+{
+  "name": "Brazilian Coconut Cocktail",
+  "glass": "highball",
+  "color": "#f7f0dc",
+  "ingredients": [
+    { "id": "coconut-milk", "amount": 80, "unit": "ml" },
+    { "id": "condensed-milk", "amount": 60, "unit": "ml" },
+    { "id": "cachaca", "amount": 40, "unit": "ml" },
+    { "id": "coconut-water", "amount": 80, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the coconut milk, sweetened condensed milk, cachaça and coconut water with a handful of ice until smooth.",
+      "Pour into a chilled tall glass."
+    ],
+    "de": [
+      "Kokosmilch, gezuckerte Kondensmilch, Cachaça und Kokoswasser mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/brazilian-coconut-cocktail.json"
+}

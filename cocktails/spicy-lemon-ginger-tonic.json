@@ -1,0 +1,30 @@
+{
+  "name": "Spicy Lemon-Ginger Tonic",
+  "glass": "highball",
+  "color": "#f0eac2",
+  "ingredients": [
+    { "id": "ginger", "amount": 55, "unit": "g" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 45, "unit": "ml" },
+    { "id": "honey", "amount": 17, "unit": "g" },
+    { "id": "water", "amount": 25, "unit": "ml" },
+    { "id": "cayenne-pepper", "amount": 0.1, "unit": "g" },
+    { "id": "salt", "amount": 0.1, "unit": "g" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, chop the ginger and simmer it with the lemon peel, lemon juice, honey, water, cayenne pepper and salt for 30 to 40 minutes. Strain, press out well and let it cool. This leaves about 30 ml per glass. It is easiest to make enough for all drinks at once.",
+      "Fill a tall glass with ice, pour in the ginger concentrate and top up with soda water. Stir gently.",
+      "Garnish with a lemon slice. It also tastes good with hot water instead of soda water and ice."
+    ],
+    "de": [
+      "Vorher den Ingwer hacken und mit Zitronenschale, Zitronensaft, Honig, Wasser, Cayennepfeffer und Salz 30 bis 40 Minuten köcheln. Abseihen, gut ausdrücken und abkühlen lassen. Pro Glas bleiben etwa 30 ml. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Ein hohes Glas mit Eis füllen, das Ingwerkonzentrat dazugeben und mit Sodawasser auffüllen. Kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren. Schmeckt auch mit heißem Wasser statt Sodawasser und Eis."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Sweet Tea to Die For",
+  "glass": "highball",
+  "color": "#cc6f3a",
+  "soft": true,
+  "ingredients": [
+    { "id": "peach-slice", "amount": 2, "unit": "piece" },
+    { "id": "tea", "amount": 120, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 10, "unit": "ml" },
+    { "id": "blood-orange-juice", "amount": 40, "unit": "ml" },
+    { "id": "soda-water", "amount": 80, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the black tea strong in advance and let it go cold.",
+      "Crush the peach slices in the shaker.",
+      "Add the tea, sugar syrup and blood orange juice and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Schwarzen Tee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Pfirsichspalten im Shaker zerdrücken.",
+      "Tee, Zuckersirup und Blutorangensaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

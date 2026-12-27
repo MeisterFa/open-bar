@@ -1,0 +1,29 @@
+{
+  "name": "Absent Stars",
+  "glass": "rocks",
+  "color": "#fc744d",
+  "ingredients": [
+    { "id": "rhum-agricole", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 15, "unit": "ml" },
+    { "id": "apricot-brandy", "amount": 15, "unit": "ml" },
+    { "id": "saline-solution", "amount": 0.5, "unit": "ml" },
+    { "id": "grapefruit-bitters", "amount": 1, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rhum agricole, Campari, lemon juice, passion fruit syrup, apricot brandy, salt solution and grapefruit bitters with plenty of ice for about 15 seconds.",
+      "Strain into a chilled tumbler.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Rhum Agricole, Campari, Zitronensaft, Maracujasirup, Apricot Brandy, Salzlösung und Grapefruit-Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/absent-stars"
+}

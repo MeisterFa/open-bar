@@ -1,0 +1,26 @@
+{
+  "name": "Amaro Daiquiri",
+  "glass": "coupe",
+  "color": "#986c44",
+  "ingredients": [
+    { "id": "amaro", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Amaro, lime juice, Jamaican rum and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Amaro, Limettensaft, Jamaika-Rum und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/amaro-daiquiri/"
+}

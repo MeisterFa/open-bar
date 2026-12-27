@@ -1,0 +1,23 @@
+{
+  "name": "Cherry Kiss",
+  "glass": "highball",
+  "color": "#c5514c",
+  "ingredients": [
+    { "id": "pineapple-juice", "amount": 95, "unit": "ml" },
+    { "id": "cherry-juice", "amount": 65, "unit": "ml" },
+    { "id": "coconut-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cream", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pineapple juice, cherry juice, coconut syrup and cream with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice."
+    ],
+    "de": [
+      "Ananassaft, Kirschsaft, Kokossirup und Sahne mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen."
+    ]
+  },
+  "source": "https://www.cocktaildreams.de/cooldrinks/cocktailrezept.cherry-kiss.1697.html"
+}

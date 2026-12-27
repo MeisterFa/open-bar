@@ -1,0 +1,28 @@
+{
+  "name": "Chicha Morada",
+  "glass": "highball",
+  "color": "#5a1f4a",
+  "ingredients": [
+    { "id": "purple-corn", "amount": 35, "unit": "g" },
+    { "id": "water", "amount": 310, "unit": "ml" },
+    { "id": "cinnamon-stick", "amount": 0.1, "unit": "piece" },
+    { "id": "clove", "amount": 0.5, "unit": "piece" },
+    { "id": "sugar", "amount": 8, "unit": "g" },
+    { "id": "apple", "amount": 0.25, "unit": "piece" },
+    { "id": "lime-juice", "amount": 4, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, boil the purple corn with the water, cinnamon stick and cloves for 50 minutes. It is easiest to make enough for all drinks at once.",
+      "Strain, stir in the sugar and leave in the fridge for 3 hours.",
+      "Dice the apple finely. Put it in a tall glass with ice, add the lime juice and pour in the corn drink."
+    ],
+    "de": [
+      "Vorher den lila Mais mit Wasser, Zimtstange und Gewürznelken 50 Minuten kochen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Abseihen, den Zucker einrühren und 3 Stunden in den Kühlschrank stellen.",
+      "Den Apfel fein würfeln und mit Eis in ein hohes Glas geben. Den Limettensaft dazugeben und mit dem Maisgetränk auffüllen."
+    ]
+  },
+  "source": "https://www.thespruceeats.com/delicious-mocktail-recipes-4169329"
+}

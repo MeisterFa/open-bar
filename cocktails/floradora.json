@@ -1,0 +1,29 @@
+{
+  "name": "Floradora",
+  "glass": "highball",
+  "color": "#d76f7f",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "raspberry-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, lime juice, raspberry syrup and ginger syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Gin, Limettensaft, Himbeersirup und Ingwersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/fiery-ginger-syrup-recipes/products/floradora"
+}

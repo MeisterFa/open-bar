@@ -1,0 +1,28 @@
+{
+  "name": "Scotch Sling",
+  "glass": "rocks",
+  "color": "#d59159",
+  "ingredients": [
+    { "id": "islay-scotch-whiskey", "amount": 60, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "maraschino", "amount": 5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Islay Scotch whisky, red vermouth, lemon juice, honey syrup, maraschino liqueur and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Islay Scotch Whisky, roten Wermut, Zitronensaft, Honigsirup, Maraschinolikör und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/improved-scotch-sling/"
+}

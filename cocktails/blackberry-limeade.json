@@ -1,0 +1,28 @@
+{
+  "name": "Blackberry Limeade",
+  "glass": "highball",
+  "color": "#cfba89",
+  "soft": true,
+  "ingredients": [
+    { "id": "blackberry", "amount": 12, "unit": "piece" },
+    { "id": "cardamom-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ginger-ale", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the cardamom syrup, boil equal parts sugar and water with a few crushed cardamom pods. Let it stand for 30 minutes, then strain.",
+      "Crush the blackberries in the glass.",
+      "Fill the glass with ice, add the cardamom syrup and lime juice and stir.",
+      "Top up with ginger ale and stir gently."
+    ],
+    "de": [
+      "Für den Kardamomsirup gleich viel Zucker und Wasser mit ein paar angedrückten Kardamomkapseln aufkochen, 30 Minuten ziehen lassen und abseihen.",
+      "Brombeeren im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Kardamomsirup und Limettensaft dazugeben und umrühren.",
+      "Mit Ginger Ale auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.101cookbooks.com/blackberry-limeade/"
+}

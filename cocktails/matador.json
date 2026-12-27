@@ -1,0 +1,22 @@
+{
+  "name": "Matador",
+  "glass": "coupe",
+  "color": "#f5cf96",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 22.5, "unit": "ml" },
+    { "id": "dry-curacao", "amount": 22.5, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, dry curaçao and dry vermouth with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Weißen Tequila, Dry Curaçao und trockenen Wermut mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/cafe-royals-matador/"
+}

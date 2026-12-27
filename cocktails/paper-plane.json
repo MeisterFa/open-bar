@@ -1,0 +1,24 @@
+{
+  "name": "Paper Plane",
+  "glass": "coupe",
+  "color": "#e3904e",
+  "classic": true,
+  "ingredients": [
+    { "id": "bourbon", "amount": 30, "unit": "ml" },
+    { "id": "amaro-nonino", "amount": 30, "unit": "ml" },
+    { "id": "aperol", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, Amaro Nonino, Aperol and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Bourbon, Amaro Nonino, Aperol und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/paper-plane/"
+}

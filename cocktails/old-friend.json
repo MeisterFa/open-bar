@@ -1,0 +1,26 @@
+{
+  "name": "Old Friend",
+  "glass": "coupe",
+  "color": "#fb5a4c",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "campari", "amount": 15, "unit": "ml" },
+    { "id": "st-germain", "amount": 7.5, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, Campari, elderflower liqueur and grapefruit juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Gin, Campari, Holunderblütenlikör und Grapefruitsaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/old-friend/"
+}

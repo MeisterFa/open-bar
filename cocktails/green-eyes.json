@@ -1,0 +1,28 @@
+{
+  "name": "Green Eyes",
+  "glass": "rocks",
+  "color": "#e0eac0",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "egg-white", "amount": 0.5, "unit": "piece" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, lime juice, green Chartreuse, sugar syrup and egg white hard without ice until foamy. Then add ice and shake again.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with a lime slice and a cocktail cherry."
+    ],
+    "de": [
+      "Gin, Limettensaft, grüne Chartreuse, Zuckersirup und Eiweiß ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einer Limettenscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/green-eyes-gin-cocktail/"
+}

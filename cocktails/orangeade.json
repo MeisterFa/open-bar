@@ -1,0 +1,22 @@
+{
+  "name": "Orangeade",
+  "glass": "highball",
+  "color": "#fac77d",
+  "soft": true,
+  "ingredients": [
+    { "id": "orange-juice", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 10, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 40, "unit": "ml" },
+    { "id": "water", "amount": 180, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the orange juice, lemon juice, sugar syrup and water and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Orangensaft, Zitronensaft, Zuckersirup und Wasser dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/orangeade.json"
+}

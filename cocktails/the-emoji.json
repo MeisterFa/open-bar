@@ -1,0 +1,27 @@
+{
+  "name": "The Emoji",
+  "glass": "wine",
+  "color": "#946a35",
+  "ingredients": [
+    { "id": "cold-brew-coffee", "amount": 45, "unit": "ml" },
+    { "id": "passionfruit-puree", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-powder", "amount": 0.1, "unit": "g" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cold brew coffee, passion fruit purée, almond syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a wine glass filled with crushed ice.",
+      "Garnish with a cocktail cherry and a little ground cinnamon."
+    ],
+    "de": [
+      "Cold-Brew-Kaffee, Maracujapüree, Mandelsirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Weinglas mit Crushed Ice abseihen.",
+      "Mit einer Cocktailkirsche und etwas gemahlenem Zimt garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/the-emoji-spirit-free-mixed-drink/"
+}

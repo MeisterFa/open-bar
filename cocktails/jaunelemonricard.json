@@ -1,0 +1,25 @@
+{
+  "name": "Jaune Lemon Ricard",
+  "glass": "highball",
+  "color": "#efe9bf",
+  "ingredients": [
+    { "id": "pastis", "amount": 20, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 10, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "water", "amount": 165, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the pastis, almond syrup, lemon juice and water and stir.",
+      "Garnish with a lemon slice and a mint leaf."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Pastis, Mandelsirup, Zitronensaft und Wasser dazugeben und umrühren.",
+      "Mit einer Zitronenscheibe und einem Minzblatt garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/jaunelemonricard.json"
+}

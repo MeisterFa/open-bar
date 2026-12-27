@@ -1,0 +1,24 @@
+{
+  "name": "Hibiscus Tea",
+  "glass": "highball",
+  "color": "#b81f45",
+  "soft": true,
+  "ingredients": [
+    { "id": "hibiscus-tea", "amount": 235, "unit": "ml" },
+    { "id": "sugar", "amount": 25, "unit": "g" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "A day or two before, put dried hibiscus flowers in cold water and leave them in the fridge. You need about 5 g per glass. It is easiest to make enough for all drinks at once.",
+      "Strain and stir in the sugar until it has dissolved.",
+      "Pour into a tall glass filled with ice."
+    ],
+    "de": [
+      "Ein bis zwei Tage vorher getrocknete Hibiskusblüten in kaltes Wasser geben und in den Kühlschrank stellen. Pro Glas reichen etwa 5 g. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Abseihen und den Zucker einrühren, bis er sich gelöst hat.",
+      "In ein hohes Glas mit Eis gießen."
+    ]
+  },
+  "source": "https://www.thespruceeats.com/delicious-mocktail-recipes-4169329"
+}

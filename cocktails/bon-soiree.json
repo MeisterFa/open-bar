@@ -1,0 +1,27 @@
+{
+  "name": "Bon Soirée",
+  "glass": "coupe",
+  "color": "#e8e3b9",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "lillet-blanc", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "saline-solution", "amount": 7.5, "unit": "ml" },
+    { "id": "tabasco", "amount": 2, "unit": "ml" },
+    { "id": "chili-salt", "amount": 2, "unit": "g" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in chili lime salt.",
+      "Shake the white tequila, Lillet Blanc, lime juice, salt solution and Tabasco with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Chili-Limetten-Salz tauchen.",
+      "Weißen Tequila, Lillet Blanc, Limettensaft, Salzlösung und Tabasco mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/bon-soiree-spicy-margarita/"
+}

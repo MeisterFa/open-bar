@@ -1,0 +1,26 @@
+{
+  "name": "Split Decision",
+  "glass": "rocks",
+  "color": "#e49549",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "aperol", "amount": 7.5, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Scotch whisky, apple brandy, Aperol and vanilla syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Scotch Whisky, Apfelbrand, Aperol und Vanillesirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/products/vanilla"
+}

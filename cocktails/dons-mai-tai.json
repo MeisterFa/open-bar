@@ -1,0 +1,32 @@
+{
+  "name": "Don’s Mai Tai",
+  "glass": "rocks",
+  "color": "#e1ac72",
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 20, "unit": "ml" },
+    { "id": "orange-curacao", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "falernum", "amount": 10, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 5, "unit": "ml" },
+    { "id": "absinthe", "amount": 2, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Jamaican rum, grapefruit juice, orange curaçao, lime juice, falernum, sugar syrup, absinthe and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with a lime slice, mint and a cocktail cherry."
+    ],
+    "de": [
+      "Jamaika-Rum, Grapefruitsaft, Orange Curaçao, Limettensaft, Falernum, Zuckersirup, Absinth und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit einer Limettenscheibe, Minze und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/dons-mai-tai/"
+}

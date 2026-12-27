@@ -1,0 +1,28 @@
+{
+  "name": "Corpse Reviver №2",
+  "glass": "coupe",
+  "color": "#f1ebbf",
+  "classic": true,
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "cointreau", "amount": 30, "unit": "ml" },
+    { "id": "lillet-blanc", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "absinthe", "amount": 1, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, Cointreau, Lillet Blanc, lemon juice and absinthe with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Gin, Cointreau, Lillet Blanc, Zitronensaft und Absinth mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/corpse-reviver-2/"
+}

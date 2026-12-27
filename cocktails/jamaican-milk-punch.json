@@ -1,0 +1,30 @@
+{
+  "name": "Jamaican Milk Punch",
+  "glass": "rocks",
+  "color": "#edd2b4",
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 50, "unit": "ml" },
+    { "id": "milk", "amount": 50, "unit": "ml" },
+    { "id": "cream", "amount": 50, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 25, "unit": "ml" },
+    { "id": "vanilla-extract", "amount": 2.1, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1.7, "unit": "ml" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Mix everything except the garnish and chill it for at least 6 hours. The amounts are for one glass.",
+      "Blend briefly without ice until fluffy.",
+      "Pour over ice in a tumbler.",
+      "Garnish with a little ground nutmeg."
+    ],
+    "de": [
+      "Alles außer der Garnitur mischen und mindestens 6 Stunden kühlen. Die Mengen gelten für ein Glas.",
+      "Ohne Eis kurz schaumig mixen.",
+      "In einem Tumbler auf Eis gießen.",
+      "Mit etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/jamaican-milk-punch/"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Paloma",
+  "glass": "highball",
+  "color": "#efe7c8",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "grapefruit-soda", "amount": 120, "unit": "ml" },
+    { "id": "salt", "amount": 0.3, "unit": "g" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the white tequila, lime juice and salt.",
+      "Top up with grapefruit soda and stir gently.",
+      "Garnish with a grapefruit slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Weißen Tequila, Limettensaft und Salz dazugeben.",
+      "Mit Grapefruitlimonade auffüllen und kurz umrühren.",
+      "Mit einer Grapefruitscheibe garnieren."
+    ]
+  },
+  "source": "https://www.epicurious.com/recipes/food/views/paloma-cocktail"
+}

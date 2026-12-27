@@ -1,0 +1,27 @@
+{
+  "name": "Terra Firma",
+  "glass": "coupe",
+  "color": "#e0ae68",
+  "ingredients": [
+    { "id": "japanese-whiskey", "amount": 22.5, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 22.5, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 22.5, "unit": "ml" },
+    { "id": "benedictine", "amount": 7.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Japanese whisky, apple brandy, white vermouth, Bénédictine and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Japanischen Whisky, Apfelbrand, weißen Wermut, Bénédictine und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/terra-firma/"
+}

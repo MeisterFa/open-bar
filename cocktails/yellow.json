@@ -1,0 +1,26 @@
+{
+  "name": "Yellow",
+  "glass": "coupe",
+  "color": "#f1e288",
+  "ingredients": [
+    { "id": "gin", "amount": 22.5, "unit": "ml" },
+    { "id": "suze", "amount": 22.5, "unit": "ml" },
+    { "id": "yellow-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, Suze, yellow Chartreuse and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with 2 lemon twists."
+    ],
+    "de": [
+      "Gin, Suze, gelbe Chartreuse und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit 2 Zitronenzesten garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/yellow/"
+}

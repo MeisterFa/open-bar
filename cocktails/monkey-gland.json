@@ -1,0 +1,24 @@
+{
+  "name": "Monkey Gland",
+  "glass": "martini",
+  "color": "#ec7542",
+  "classic": true,
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "orange-juice", "amount": 45, "unit": "ml" },
+    { "id": "absinthe", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, orange juice, absinthe and grenadine with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Gin, Orangensaft, Absinth und Grenadine mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/monkey-gland/"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Sparkling Peach Sunrise",
+  "glass": "highball",
+  "color": "#ef7b5a",
+  "soft": true,
+  "ingredients": [
+    { "id": "peach-juice", "amount": 80, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 100, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the peach nectar and lemon-lime soda.",
+      "Slowly pour in the grenadine and don’t stir, so that it sinks to the bottom."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Pfirsichnektar und Zitronenlimonade dazugeben.",
+      "Die Grenadine langsam dazugießen und nicht umrühren, damit sie nach unten sinkt."
+    ]
+  },
+  "source": "https://www.thespruceeats.com/delicious-mocktail-recipes-4169329"
+}

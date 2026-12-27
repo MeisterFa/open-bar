@@ -1,0 +1,28 @@
+{
+  "name": "Prohibition Daisy",
+  "glass": "rocks",
+  "color": "#e47058",
+  "ingredients": [
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "raspberry-syrup", "amount": 30, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "raspberry", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the orange juice, pineapple juice, lime juice, lemon juice and raspberry syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with an orange slice and 2 raspberries."
+    ],
+    "de": [
+      "Orangensaft, Ananassaft, Limettensaft, Zitronensaft und Himbeersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit einer Orangenscheibe und 2 Himbeeren garnieren."
+    ]
+  },
+  "source": "https://www.diffordsguide.com/cocktails/recipe/3963/prohibition-daisy"
+}

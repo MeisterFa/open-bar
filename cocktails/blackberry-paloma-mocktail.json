@@ -1,0 +1,30 @@
+{
+  "name": "Virgin Blackberry Paloma",
+  "glass": "rocks",
+  "color": "#5e6cc1",
+  "ingredients": [
+    { "id": "blackberry", "amount": 3, "unit": "piece" },
+    { "id": "chili-slice", "amount": 1, "unit": "piece" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "grapefruit-soda", "amount": 120, "unit": "ml" },
+    { "id": "butterfly-pea-tea", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the butterfly pea tea strong in advance and let it go cold.",
+      "Crush the blackberries and chili slices in the glass.",
+      "Fill the glass with crushed ice, add the lime juice and stir.",
+      "Top up with grapefruit soda and stir gently.",
+      "Slowly pour the butterfly pea tea over the back of a spoon so that it floats on top."
+    ],
+    "de": [
+      "Schmetterlingsblütentee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Brombeeren und Chilischeiben im Glas zerdrücken.",
+      "Das Glas mit Crushed Ice füllen, Limettensaft dazugeben und umrühren.",
+      "Mit Grapefruitlimonade auffüllen und kurz umrühren.",
+      "Schmetterlingsblütentee langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht."
+    ]
+  },
+  "source": "https://moodymixologist.com/blog/blackberry-paloma-mocktail"
+}

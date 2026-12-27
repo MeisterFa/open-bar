@@ -1,0 +1,26 @@
+{
+  "name": "The Flatliner",
+  "glass": "coupe",
+  "color": "#8b5d41",
+  "ingredients": [
+    { "id": "coffee-liqueur", "amount": 45, "unit": "ml" },
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "baileys-irish-cream", "amount": 30, "unit": "ml" },
+    { "id": "grand-marnier", "amount": 7.5, "unit": "ml" },
+    { "id": "cream", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the coffee liqueur, vodka, Irish cream and Grand Marnier with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with whipped cream."
+    ],
+    "de": [
+      "Kaffeelikör, Wodka, Irish Cream und Grand Marnier mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit geschlagener Sahne garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/the-flatliner-coffee-cocktail/"
+}

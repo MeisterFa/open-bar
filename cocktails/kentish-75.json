@@ -1,0 +1,28 @@
+{
+  "name": "Kentish 75",
+  "glass": "flute",
+  "color": "#fb9271",
+  "ingredients": [
+    { "id": "alcohol-free-aperitif", "amount": 30, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 10, "unit": "ml" },
+    { "id": "alcohol-free-sparkling-wine", "amount": 105, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free bitter aperitif, honey syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled champagne flute.",
+      "Top up with alcohol-free sparkling wine.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Alkoholfreien Bitter-Aperitif, Honigsirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Sektflöte abseihen.",
+      "Mit alkoholfreiem Sekt auffüllen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://elitetraveler.com/finest-dining/non-alcoholic-cocktail-recipes"
+}

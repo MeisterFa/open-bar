@@ -1,0 +1,28 @@
+{
+  "name": "Barmuda Triangle",
+  "glass": "martini",
+  "color": "#c37f45",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "dark-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "amaretto", "amount": 5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rye whiskey, dark rum, lime juice, sugar syrup, amaretto and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with 3 cocktail cherries."
+    ],
+    "de": [
+      "Rye Whiskey, dunklen Rum, Limettensaft, Zuckersirup, Amaretto und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit 3 Cocktailkirschen garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/barmuda-triangle/data.json"
+}

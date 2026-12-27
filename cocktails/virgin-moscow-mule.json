@@ -1,0 +1,26 @@
+{
+  "name": "Virgin Moscow Mule",
+  "glass": "mug",
+  "color": "#e5c781",
+  "ingredients": [
+    { "id": "lime-juice", "amount": 20, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 10, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 150, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 4, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a mug with ice. Pour in the lime juice and sugar syrup.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with a lime slice and mint."
+    ],
+    "de": [
+      "Einen Becher mit Eis füllen. Limettensaft und Zuckersirup dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe und Minze garnieren."
+    ]
+  },
+  "source": "https://www.cocktaildreams.de/cooldrinks/cocktailrezept.virgin-moscow-mule.5877.html"
+}

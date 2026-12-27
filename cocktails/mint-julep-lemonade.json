@@ -1,0 +1,29 @@
+{
+  "name": "Mint Julep Lemonade",
+  "glass": "highball",
+  "color": "#c1e4ba",
+  "soft": true,
+  "ingredients": [
+    { "id": "mint-syrup", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 25, "unit": "ml" },
+    { "id": "lime-juice", "amount": 5, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with crushed ice. Pour in the mint syrup, sugar syrup, lemon juice and lime juice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a pineapple slice and a cocktail cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Crushed Ice füllen. Minzsirup, Zuckersirup, Zitronensaft und Limettensaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Ananasscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.sixsistersstuff.com/recipe/disneylands-mint-julep-copycat/"
+}

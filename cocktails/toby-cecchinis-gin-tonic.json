@@ -1,0 +1,25 @@
+{
+  "name": "Toby Cecchini’s Gin & Tonic",
+  "glass": "highball",
+  "color": "#e9ebdf",
+  "ingredients": [
+    { "id": "gin", "amount": 90, "unit": "ml" },
+    { "id": "tonic-water", "amount": 180, "unit": "ml" },
+    { "id": "lime", "amount": 1, "unit": "piece" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the gin and lime pieces.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a lime twist."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Gin und Limettenstücke dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Limettenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/toby-cecchinis-gin-and-tonic/"
+}

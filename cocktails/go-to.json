@@ -1,0 +1,29 @@
+{
+  "name": "Go-To",
+  "glass": "highball",
+  "color": "#e2c988",
+  "ingredients": [
+    { "id": "gin", "amount": 60, "unit": "ml" },
+    { "id": "st-germain", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 5, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 13, "unit": "piece" },
+    { "id": "ginger-beer", "amount": 110, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, elderflower liqueur, lime juice, cucumber slices and mint leaves with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with 2 cucumber slices and mint."
+    ],
+    "de": [
+      "Gin, Holunderblütenlikör, Limettensaft, Gurkenscheiben und Minzblätter mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit 2 Gurkenscheiben und Minze garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/go-to-st-germain-cocktail-recipe/"
+}

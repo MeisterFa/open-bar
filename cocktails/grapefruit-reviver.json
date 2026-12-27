@@ -1,0 +1,26 @@
+{
+  "name": "Grapefruit Reviver",
+  "glass": "coupe",
+  "color": "#c2703a",
+  "ingredients": [
+    { "id": "cask-proof-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "malort", "amount": 15, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cask-proof whiskey, grapefruit juice, Malört and demerara syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Whiskey in Fassstärke, Grapefruitsaft, Malört und Rohrzuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/grapefruit-reviver-bourbon-cocktail/"
+}

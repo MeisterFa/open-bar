@@ -1,0 +1,30 @@
+{
+  "name": "The Modern",
+  "glass": "coupe",
+  "color": "#c44b53",
+  "ingredients": [
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "scotch-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "sloe-gin", "amount": 45, "unit": "ml" },
+    { "id": "absinthe", "amount": 1, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 1, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the lemon juice, sugar, Scotch whisky, sloe gin, absinthe and orange bitters with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lemon twist, a lime twist and 2 cocktail cherries."
+    ],
+    "de": [
+      "Zitronensaft, Zucker, Scotch Whisky, Sloe Gin, Absinth und Orangen-Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Zitronenzeste, einer Limettenzeste und 2 Cocktailkirschen garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/the-modern"
+}

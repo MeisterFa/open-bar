@@ -1,0 +1,24 @@
+{
+  "name": "Bee Sting",
+  "glass": "rocks",
+  "color": "#bd956b",
+  "ingredients": [
+    { "id": "honey-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "islay-scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "fernet-branca", "amount": 7.5, "unit": "ml" },
+    { "id": "egg-white", "amount": 0.5, "unit": "piece" },
+    { "id": "peychauds-bitters", "amount": 3, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the honey liqueur, Islay Scotch whisky, Fernet-Branca, egg white and Peychaud's bitters hard without ice until foamy. Then add ice and shake again.",
+      "Strain through a fine sieve into a tumbler filled with ice."
+    ],
+    "de": [
+      "Honiglikör, Islay Scotch Whisky, Fernet-Branca, Eiweiß und Peychaud's Bitters ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen."
+    ]
+  },
+  "source": "https://www.liquor.com/recipes/the-bee-sting/"
+}

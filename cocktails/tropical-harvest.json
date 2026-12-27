@@ -1,0 +1,25 @@
+{
+  "name": "Tropical Harvest",
+  "glass": "rocks",
+  "color": "#fcc15d",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 45, "unit": "ml" },
+    { "id": "mango-puree", "amount": 22.5, "unit": "ml" },
+    { "id": "honey", "amount": 8, "unit": "g" },
+    { "id": "cream-of-coconut", "amount": 17.5, "unit": "ml" },
+    { "id": "coconut-milk", "amount": 5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free gin, mango purée, honey, cream of coconut, coconut milk and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice."
+    ],
+    "de": [
+      "Alkoholfreien Gin, Mangopüree, Honig, Cream of Coconut, Kokosmilch und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/natasha-david-alcohol-free-tropical-harvest-drink/"
+}

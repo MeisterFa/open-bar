@@ -1,0 +1,24 @@
+{
+  "name": "Rebujito",
+  "glass": "highball",
+  "color": "#f2efd7",
+  "ingredients": [
+    { "id": "manzanilla-sherry", "amount": 80, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 160, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 4, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the manzanilla sherry.",
+      "Top up with lemon-lime soda and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Manzanilla-Sherry dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/rebujito.json"
+}

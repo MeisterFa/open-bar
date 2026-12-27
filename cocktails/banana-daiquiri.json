@@ -1,0 +1,24 @@
+{
+  "name": "Banana Daiquiri",
+  "glass": "coupe",
+  "color": "#dcad62",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 45, "unit": "ml" },
+    { "id": "creme-de-banane", "amount": 22.5, "unit": "ml" },
+    { "id": "banana", "amount": 0.5, "unit": "piece" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the dark rum, banana liqueur, banana, lime juice and sugar syrup with a handful of ice until smooth.",
+      "Pour into a chilled coupe glass."
+    ],
+    "de": [
+      "Dunklen Rum, Bananenlikör, Banane, Limettensaft und Zuckersirup mit einer Handvoll Eis fein mixen.",
+      "In eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/palomarbanana-daiquiri/"
+}

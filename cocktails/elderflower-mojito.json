@@ -1,0 +1,28 @@
+{
+  "name": "Virgin Elderflower Mojito",
+  "glass": "highball",
+  "color": "#edeedf",
+  "ingredients": [
+    { "id": "lime", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "elderflower-syrup", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lime pieces in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with crushed ice, add the elderflower syrup and stir.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Limettenstücke im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Crushed Ice füllen, Holunderblütensirup dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://apinchofadventure.com/elderflower-mojito-mocktail/"
+}

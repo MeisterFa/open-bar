@@ -1,0 +1,32 @@
+{
+  "name": "Brandy Crusta",
+  "glass": "coupe",
+  "color": "#dba565",
+  "classic": true,
+  "ingredients": [
+    { "id": "brandy", "amount": 52, "unit": "ml" },
+    { "id": "maraschino", "amount": 7, "unit": "ml" },
+    { "id": "orange-curacao", "amount": 5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lemon and dip it in sugar.",
+      "Stir the brandy, maraschino liqueur, orange curaçao, lemon juice, sugar syrup and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Den Glasrand mit Zitrone befeuchten und in Zucker tauchen.",
+      "Weinbrand, Maraschinolikör, Orange Curaçao, Zitronensaft, Zuckersirup und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/brandy-crusta/"
+}

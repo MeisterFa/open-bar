@@ -1,0 +1,30 @@
+{
+  "name": "Honey Lemon Balm Spritzer",
+  "glass": "highball",
+  "color": "#f1eed1",
+  "soft": true,
+  "ingredients": [
+    { "id": "lemon-balm-leaf", "amount": 6, "unit": "piece" },
+    { "id": "honey-syrup", "amount": 25, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "water", "amount": 80, "unit": "ml" },
+    { "id": "soda-water", "amount": 60, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the lemon balm leaves in the glass.",
+      "Fill the glass with crushed ice, add the honey syrup, lemon juice and water and stir.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Zitronenmelisseblätter im Glas leicht andrücken.",
+      "Das Glas mit Crushed Ice füllen, Honigsirup, Zitronensaft und Wasser dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://shewearsmanyhats.com/honey-lemon-balm-spritzer/"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Negroni",
+  "glass": "rocks",
+  "color": "#ed4f3d",
+  "classic": true,
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the gin, Campari and red vermouth and stir.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Gin, Campari und roten Wermut dazugeben und umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/negroni/"
+}

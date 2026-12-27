@@ -1,0 +1,32 @@
+{
+  "name": "Three Dots and a Dash",
+  "glass": "rocks",
+  "color": "#d3b47c",
+  "ingredients": [
+    { "id": "rhum-agricole", "amount": 30, "unit": "ml" },
+    { "id": "brown-rum", "amount": 30, "unit": "ml" },
+    { "id": "dry-curacao", "amount": 15, "unit": "ml" },
+    { "id": "falernum", "amount": 15, "unit": "ml" },
+    { "id": "allspice-dram", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 3, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 3, "unit": "piece" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rhum agricole, brown rum, dry curaçao, falernum, allspice dram, lime juice, honey syrup and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with 3 cocktail cherries, a pineapple slice and an edible flower."
+    ],
+    "de": [
+      "Rhum Agricole, braunen Rum, Dry Curaçao, Falernum, Pimentlikör, Limettensaft, Honigsirup und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit 3 Cocktailkirschen, einer Ananasscheibe und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/three-dots-and-a-dash/"
+}

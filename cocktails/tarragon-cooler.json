@@ -1,0 +1,31 @@
+{
+  "name": "Tarragon Cooler",
+  "glass": "rocks",
+  "color": "#e2e8bb",
+  "ingredients": [
+    { "id": "cucumber-slice", "amount": 4, "unit": "piece" },
+    { "id": "tarragon-leaf", "amount": 6, "unit": "piece" },
+    { "id": "chamomile-tea", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the chamomile tea strong in advance and let it go cold.",
+      "Crush the cucumber slices in the shaker. Add the tarragon leaves and press gently.",
+      "Add the chamomile tea, lime juice and sugar syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Kamillentee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Gurkenscheiben im Shaker zerdrücken. Estragonblätter dazugeben und leicht andrücken.",
+      "Kamillentee, Limettensaft und Zuckersirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/tarragon-cooler/"
+}

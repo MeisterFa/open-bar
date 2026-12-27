@@ -1,0 +1,23 @@
+{
+  "name": "Gaz Regan’s Negroni",
+  "glass": "rocks",
+  "color": "#723d25",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "jagermeister", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the gin, Jägermeister and red vermouth and stir.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Gin, Jägermeister und roten Wermut dazugeben und umrühren.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/gaz-regans-negroni/"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Virgin Mango Lassi with Lime Leaf",
+  "glass": "highball",
+  "color": "#fccc77",
+  "soft": true,
+  "ingredients": [
+    { "id": "mango", "amount": 115, "unit": "g" },
+    { "id": "yogurt", "amount": 115, "unit": "g" },
+    { "id": "milk", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lime-leaf", "amount": 4, "unit": "piece" },
+    { "id": "lime-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "salt", "amount": 0.2, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the syrup, bring the sugar syrup to the boil with the lime leaves, let it go cold and strain.",
+      "Blend the mango until smooth. Add the yogurt, milk, lime syrup, lime juice and salt and blend again.",
+      "Pour into a chilled tall glass."
+    ],
+    "de": [
+      "Für den Sirup den Zuckersirup mit den Kaffirlimettenblättern aufkochen, kalt werden lassen und abseihen.",
+      "Die Mango fein mixen. Joghurt, Milch, Limettenblattsirup, Limettensaft und Salz dazugeben und noch einmal mixen.",
+      "In ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://www.tastingtable.com/686584/mango-lassi-rum-kaffir-lime-leaf-cocktail-recipe"
+}

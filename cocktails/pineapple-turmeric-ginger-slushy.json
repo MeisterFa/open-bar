@@ -1,0 +1,26 @@
+{
+  "name": "Pineapple, Turmeric and Ginger Slushy",
+  "glass": "highball",
+  "color": "#f8e899",
+  "ingredients": [
+    { "id": "pineapple", "amount": 105, "unit": "g" },
+    { "id": "coconut-water", "amount": 100, "unit": "ml" },
+    { "id": "ginger-slice", "amount": 1, "unit": "piece" },
+    { "id": "salt", "amount": 0.3, "unit": "g" },
+    { "id": "turmeric-powder", "amount": 0.4, "unit": "g" },
+    { "id": "ice", "amount": 50, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Cut the pineapple into pieces and freeze them beforehand, or use frozen pineapple.",
+      "Blend with the coconut water, ginger, salt, ice and most of the turmeric until slushy.",
+      "Pour into a chilled tall glass and dust with the rest of the turmeric."
+    ],
+    "de": [
+      "Die Ananas vorher in Stücke schneiden und einfrieren oder gefrorene nehmen.",
+      "Mit Kokoswasser, Ingwer, Salz, Eis und dem Großteil des Kurkumas zu Slush mixen.",
+      "In ein gekühltes hohes Glas gießen und mit dem restlichen Kurkuma bestäuben."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

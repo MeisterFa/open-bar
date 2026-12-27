@@ -1,0 +1,30 @@
+{
+  "name": "Happy Bastard",
+  "glass": "highball",
+  "color": "#e6d1a8",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "brandy", "amount": 22.5, "unit": "ml" },
+    { "id": "st-germain", "amount": 7.5, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "tonic-water", "amount": 45, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, brandy, elderflower liqueur, ginger syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Gin, Weinbrand, Holunderblütenlikör, Ingwersirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/happy-bastard/"
+}

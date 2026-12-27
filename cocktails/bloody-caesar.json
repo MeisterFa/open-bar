@@ -1,0 +1,32 @@
+{
+  "name": "Bloody Caesar",
+  "glass": "highball",
+  "color": "#e7553a",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "clamato-juice", "amount": 120, "unit": "ml" },
+    { "id": "worcestershire-sauce", "amount": 2, "unit": "ml" },
+    { "id": "tabasco", "amount": 2, "unit": "ml" },
+    { "id": "horseradish", "amount": 7, "unit": "g" },
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "cucumber-slice", "amount": 1, "unit": "piece" },
+    { "id": "celery-stalk", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Stir the vodka, Clamato juice, Worcestershire sauce, Tabasco and horseradish with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a lime slice, a cucumber slice and a celery stalk."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Wodka, Clamato-Saft, Worcestersauce, Tabasco und Meerrettich mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Limettenscheibe, einer Gurkenscheibe und einer Selleriestange garnieren."
+    ]
+  },
+  "source": "https://www.liquor.com/recipes/bloody-caesar/"
+}

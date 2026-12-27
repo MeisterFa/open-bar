@@ -1,0 +1,25 @@
+{
+  "name": "Shaken Hands",
+  "glass": "coupe",
+  "color": "#fba655",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 30, "unit": "ml" },
+    { "id": "aperol", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, Aperol, lemon juice, pineapple juice, ginger syrup and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Weißen Tequila, Aperol, Zitronensaft, Ananassaft, Ingwersirup und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/shaken-hands-aperol-cocktail/"
+}

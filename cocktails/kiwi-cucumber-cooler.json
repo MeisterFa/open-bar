@@ -1,0 +1,27 @@
+{
+  "name": "Kiwi Cucumber Cooler",
+  "glass": "highball",
+  "color": "#9ec962",
+  "ingredients": [
+    { "id": "cucumber-slice", "amount": 5, "unit": "piece" },
+    { "id": "kiwi", "amount": 0.5, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 12, "unit": "piece" },
+    { "id": "sugar", "amount": 9, "unit": "g" },
+    { "id": "lemon-juice", "amount": 10, "unit": "ml" },
+    { "id": "tonic-water", "amount": 100, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cucumber slices and kiwi in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with ice, add the sugar and lemon juice and stir.",
+      "Top up with tonic water and stir gently."
+    ],
+    "de": [
+      "Gurkenscheiben und Kiwi im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen, Zucker und Zitronensaft dazugeben und umrühren.",
+      "Mit Tonic Water auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/kiwi-cucumber-cooler.json"
+}

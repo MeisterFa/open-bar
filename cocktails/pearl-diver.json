@@ -1,0 +1,28 @@
+{
+  "name": "Pearl Diver",
+  "glass": "highball",
+  "color": "#db9f57",
+  "ingredients": [
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "gardenia-mix", "amount": 22.5, "unit": "ml" },
+    { "id": "demerara-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "brown-rum", "amount": 45, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 15, "unit": "ml" },
+    { "id": "falernum", "amount": 5, "unit": "ml" },
+    { "id": "ice", "amount": 330, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the gardenia mix in advance. The original recipe explains how.",
+      "Blend the lime juice, orange juice, gardenia mix, Demerara rum, brown rum, Jamaican rum and falernum with a handful of ice until smooth.",
+      "Strain into a tall glass filled with crushed ice."
+    ],
+    "de": [
+      "Gardenia-Mix vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Limettensaft, Orangensaft, Gardenia-Mix, Demerara-Rum, braunen Rum, Jamaika-Rum und Falernum mit einer Handvoll Eis fein mixen.",
+      "In ein hohes Glas mit Crushed Ice abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/pearl-diver/"
+}

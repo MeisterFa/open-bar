@@ -1,0 +1,29 @@
+{
+  "name": "Tart Cherry Mocktail with Thyme and Chili",
+  "glass": "highball",
+  "color": "#b3223c",
+  "ingredients": [
+    { "id": "thyme-sprig", "amount": 1, "unit": "piece" },
+    { "id": "chili-slice", "amount": 1, "unit": "piece" },
+    { "id": "cherry-juice", "amount": 120, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the chili slices in the glass. Add the thyme sprigs and press gently.",
+      "Fill the glass with ice, add the cherry juice and honey syrup and stir.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Chilischeiben im Glas zerdrücken. Thymianzweige dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen, Kirschsaft und Honigsirup dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://www.themediterraneandish.com/tart-cherry-juice-mocktail-with-thyme-and-aleppo-pepper/"
+}

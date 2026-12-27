@@ -1,0 +1,29 @@
+{
+  "name": "Virgin Clover Club",
+  "glass": "coupe",
+  "color": "#e28a85",
+  "ingredients": [
+    { "id": "raspberry", "amount": 7, "unit": "piece" },
+    { "id": "alcohol-free-gin", "amount": 60, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "raspberry-syrup", "amount": 10, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 5, "unit": "ml" },
+    { "id": "aquafaba", "amount": 10, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush 4 raspberries in the shaker.",
+      "Add the alcohol-free gin, lemon juice, raspberry syrup, sugar syrup and aquafaba and shake hard without ice until foamy. Then add ice and shake again.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with 3 raspberries."
+    ],
+    "de": [
+      "4 Himbeeren im Shaker zerdrücken.",
+      "Alkoholfreien Gin, Zitronensaft, Himbeersirup, Zuckersirup und Aquafaba dazugeben und ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit 3 Himbeeren garnieren."
+    ]
+  },
+  "source": "https://lyres.com/products/clover-club-mocktail-recipe"
+}

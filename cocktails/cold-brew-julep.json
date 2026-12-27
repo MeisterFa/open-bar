@@ -1,0 +1,24 @@
+{
+  "name": "Cold Brew Julep",
+  "glass": "rocks",
+  "color": "#4e3020",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 10, "unit": "piece" },
+    { "id": "cold-brew-coffee", "amount": 90, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press half of the mint leaves in the glass.",
+      "Fill the glass with crushed ice, add the cold brew coffee and sugar syrup and stir until the glass is very cold.",
+      "Garnish with the rest of the mint."
+    ],
+    "de": [
+      "Die Hälfte der Minzblätter im Glas leicht andrücken.",
+      "Das Glas mit Crushed Ice füllen, Cold-Brew-Kaffee und Zuckersirup dazugeben und umrühren, bis das Glas sehr kalt ist.",
+      "Mit der restlichen Minze garnieren."
+    ]
+  },
+  "source": "https://vinepair.com/articles/best-non-alcoholic-cocktail-recipes/"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Trinidad Sour",
+  "glass": "martini",
+  "color": "#d8aa81",
+  "classic": true,
+  "ingredients": [
+    { "id": "angostura-aromatic-bitters", "amount": 45, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "rye-whiskey", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Angostura bitters, almond syrup, lemon juice and rye whiskey with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass."
+    ],
+    "de": [
+      "Angostura Bitters, Mandelsirup, Zitronensaft und Rye Whiskey mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/trinidad-sour/"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Aviation",
+  "glass": "martini",
+  "color": "#ddd6c7",
+  "classic": true,
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "maraschino", "amount": 15, "unit": "ml" },
+    { "id": "creme-de-violette", "amount": 5, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, lemon juice, maraschino liqueur and crème de violette with plenty of ice for about 15 seconds.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Gin, Zitronensaft, Maraschinolikör und Veilchenlikör mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/692/"
+}

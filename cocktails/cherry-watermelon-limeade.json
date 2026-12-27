@@ -1,0 +1,30 @@
+{
+  "name": "Cherry Watermelon Limeade",
+  "glass": "highball",
+  "color": "#e88d85",
+  "soft": true,
+  "ingredients": [
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "cherry", "amount": 10, "unit": "piece" },
+    { "id": "melon", "amount": 75, "unit": "g" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "water", "amount": 120, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Blend the cherries, watermelon, lime juice and water with a handful of ice until smooth.",
+      "Pour into a chilled tall glass.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Kirschen, Wassermelone, Limettensaft und Wasser mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/nourished_by_anne/sparkling-cherry-watermelon-limeade"
+}

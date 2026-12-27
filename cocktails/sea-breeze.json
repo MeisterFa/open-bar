@@ -1,0 +1,25 @@
+{
+  "name": "Sea Breeze",
+  "glass": "highball",
+  "color": "#ca233f",
+  "classic": true,
+  "ingredients": [
+    { "id": "vodka", "amount": 40, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 120, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 30, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka, cranberry juice and grapefruit juice and stir.",
+      "Garnish with an orange twist and a cocktail cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka, Cranberrysaft und Grapefruitsaft dazugeben und umrühren.",
+      "Mit einer Orangenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/sea-breeze/"
+}

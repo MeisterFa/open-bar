@@ -1,0 +1,24 @@
+{
+  "name": "Watermelon Mint Lemonade",
+  "glass": "highball",
+  "color": "#f26d65",
+  "soft": true,
+  "ingredients": [
+    { "id": "melon", "amount": 200, "unit": "g" },
+    { "id": "sugar", "amount": 16, "unit": "g" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 6, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the watermelon, sugar, lemon juice and mint leaves until smooth.",
+      "Strain through a fine sieve into a tall glass filled with ice."
+    ],
+    "de": [
+      "Wassermelone, Zucker, Zitronensaft und Minzblätter fein mixen.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/watermelon-mint-lemonade.json"
+}

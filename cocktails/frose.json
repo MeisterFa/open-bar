@@ -1,0 +1,22 @@
+{
+  "name": "Frosé",
+  "glass": "wine",
+  "color": "#f3958f",
+  "ingredients": [
+    { "id": "rose-wine", "amount": 150, "unit": "ml" },
+    { "id": "strawberry", "amount": 3, "unit": "piece" },
+    { "id": "honey", "amount": 4, "unit": "g" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the rosé wine, strawberries and honey with a handful of ice until smooth.",
+      "Pour into a chilled wine glass."
+    ],
+    "de": [
+      "Roséwein, Erdbeeren und Honig mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes Weinglas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/frose.json"
+}

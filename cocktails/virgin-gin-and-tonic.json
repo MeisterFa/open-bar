@@ -1,0 +1,24 @@
+{
+  "name": "Virgin Gin and Tonic",
+  "glass": "highball",
+  "color": "#ededdf",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 50, "unit": "ml" },
+    { "id": "tonic-water", "amount": 150, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the alcohol-free gin.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Alkoholfreien Gin dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.tanqueray.com/en-row/cocktails/alcohol-free-gin-and-tonic"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Rosy Gin-Kombucha Cocktail",
+  "glass": "highball",
+  "color": "#f38364",
+  "ingredients": [
+    { "id": "gin", "amount": 60, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "ginger-slice", "amount": 1, "unit": "piece" },
+    { "id": "kombucha", "amount": 150, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the ginger slices in the shaker.",
+      "Add the gin, Campari and lemon juice and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with kombucha and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Ingwerscheiben im Shaker zerdrücken.",
+      "Gin, Campari und Zitronensaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Kombucha auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/rosy-gin-kombucha-cocktail.json"
+}

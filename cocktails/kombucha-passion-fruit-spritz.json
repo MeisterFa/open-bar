@@ -1,0 +1,28 @@
+{
+  "name": "Kombucha Passion Fruit Spritz",
+  "glass": "wine",
+  "color": "#ebbd6a",
+  "ingredients": [
+    { "id": "chili-salt", "amount": 2, "unit": "g" },
+    { "id": "passionfruit-puree", "amount": 20, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "kombucha", "amount": 200, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in chili lime salt.",
+      "Fill a wine glass with ice. Pour in the passion fruit purée and lime juice.",
+      "Top up with kombucha and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Chili-Limetten-Salz tauchen.",
+      "Ein Weinglas mit Eis füllen. Maracujapüree und Limettensaft dazugeben.",
+      "Mit Kombucha auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://alwaysusebutter.com/kombucha-passion-fruit-spritz/"
+}

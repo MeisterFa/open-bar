@@ -1,0 +1,25 @@
+{
+  "name": "Cocktail Orange Ouzo",
+  "glass": "highball",
+  "color": "#f0d9b4",
+  "ingredients": [
+    { "id": "ouzo", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "water", "amount": 125, "unit": "ml" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 4, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the ouzo, orange juice, sugar and water and stir.",
+      "Garnish with a grapefruit slice and mint."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Ouzo, Orangensaft, Zucker und Wasser dazugeben und umrühren.",
+      "Mit einer Grapefruitscheibe und Minze garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/orange-ouzo-cocktail.json"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "KIR",
+  "glass": "flute",
+  "color": "#8f4f5f",
+  "classic": true,
+  "ingredients": [
+    { "id": "white-wine", "amount": 90, "unit": "ml" },
+    { "id": "creme-de-cassis", "amount": 10, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the white wine and crème de cassis into a chilled champagne flute."
+    ],
+    "de": [
+      "Weißwein und Crème de Cassis in eine gekühlte Sektflöte gießen."
+    ]
+  },
+  "source": "https://iba-world.com/kir/"
+}

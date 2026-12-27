@@ -1,0 +1,25 @@
+{
+  "name": "Blackberry Shrub Soda",
+  "glass": "highball",
+  "color": "#cbc6c1",
+  "ingredients": [
+    { "id": "blackberry", "amount": 3, "unit": "piece" },
+    { "id": "sugar", "amount": 17, "unit": "g" },
+    { "id": "apple-cider-vinegar", "amount": 20, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "A few days before, crush the blackberries with the sugar and leave them in the fridge for a day. It is easiest to make a big jar for all drinks.",
+      "Stir in the vinegar, let it stand for another day or two, then strain.",
+      "Fill a tall glass with ice, pour in the blackberry shrub and top up with soda water. Stir gently."
+    ],
+    "de": [
+      "Ein paar Tage vorher Brombeeren mit dem Zucker zerdrücken und einen Tag in den Kühlschrank stellen. Am einfachsten gleich ein großes Glas für alle Drinks ansetzen.",
+      "Den Essig einrühren, noch ein bis zwei Tage ziehen lassen, dann abseihen.",
+      "Ein hohes Glas mit Eis füllen, den Brombeer-Shrub dazugeben und mit Sodawasser auffüllen. Kurz umrühren."
+    ]
+  },
+  "source": "https://www.thelittleepicurean.com/2017/01/blackberry-shrub.html"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Blood Orange Turmeric Mocktail",
+  "glass": "highball",
+  "color": "#e84f31",
+  "ingredients": [
+    { "id": "turmeric-syrup", "amount": 10, "unit": "ml" },
+    { "id": "blood-orange-juice", "amount": 120, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 5, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 2, "unit": "piece" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the turmeric syrup, boil equal parts sugar and water with a teaspoon of ground turmeric, let it cool and strain through a fine cloth.",
+      "Shake the turmeric syrup, blood orange juice and ginger syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with mint and a rosemary sprig."
+    ],
+    "de": [
+      "Für den Kurkumasirup gleich viel Zucker und Wasser mit einem Teelöffel gemahlenem Kurkuma aufkochen, abkühlen lassen und durch ein feines Tuch abseihen.",
+      "Kurkumasirup, Blutorangensaft und Ingwersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit Minze und einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://www.jessicagavin.com/blood-orange-mocktail-turmeric/"
+}

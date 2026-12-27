@@ -1,0 +1,30 @@
+{
+  "name": "Sleeping Tiger",
+  "glass": "rocks",
+  "color": "#eae6a8",
+  "ingredients": [
+    { "id": "mezcal", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lemon and dip it in sugar.",
+      "Shake the mezcal, lime juice, ginger syrup, honey syrup and pineapple juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled tumbler.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Den Glasrand mit Zitrone befeuchten und in Zucker tauchen.",
+      "Mezcal, Limettensaft, Ingwersirup, Honigsirup und Ananassaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2026/04/sleeping-tiger.html"
+}

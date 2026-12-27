@@ -1,0 +1,22 @@
+{
+  "name": "Jammy Dodger Shot",
+  "glass": "shot",
+  "color": "#953047",
+  "ingredients": [
+    { "id": "chambord", "amount": 30, "unit": "ml" },
+    { "id": "cream", "amount": 10, "unit": "ml" },
+    { "id": "sugar", "amount": 2, "unit": "g" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Chambord, cream and sugar with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass."
+    ],
+    "de": [
+      "Chambord, Sahne und Zucker mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/jammy-dodger-shot.json"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Blackberry Hibiscus Spritzer with Tarragon",
+  "glass": "highball",
+  "color": "#b23252",
+  "ingredients": [
+    { "id": "blackberry", "amount": 6, "unit": "piece" },
+    { "id": "tarragon-leaf", "amount": 8, "unit": "piece" },
+    { "id": "hibiscus-tea", "amount": 60, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 5, "unit": "ml" },
+    { "id": "soda-water", "amount": 80, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the hibiscus tea strong in advance and let it go cold.",
+      "Crush the blackberries in the shaker. Add the tarragon leaves and press gently.",
+      "Add the hibiscus tea, sugar syrup and lime juice and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Hibiskustee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Brombeeren im Shaker zerdrücken. Estragonblätter dazugeben und leicht andrücken.",
+      "Hibiskustee, Zuckersirup und Limettensaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.snixykitchen.com/2018/06/11/blackberry-hibiscus-spritzer-with-tarragon/"
+}

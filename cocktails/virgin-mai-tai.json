@@ -1,0 +1,27 @@
+{
+  "name": "Virgin Mai Tai",
+  "glass": "rocks",
+  "color": "#f5d06d",
+  "ingredients": [
+    { "id": "pineapple-juice", "amount": 50, "unit": "ml" },
+    { "id": "passionfruit-juice", "amount": 30, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 20, "unit": "ml" },
+    { "id": "lime-juice", "amount": 20, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 10, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pineapple juice, passion fruit juice, almond syrup, lime juice and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with a pineapple slice."
+    ],
+    "de": [
+      "Ananassaft, Maracujasaft, Mandelsirup, Limettensaft und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://www.cocktaildreams.de/cooldrinks/cocktailrezept.virgin-tai.6535.html"
+}

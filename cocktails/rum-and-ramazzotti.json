@@ -1,0 +1,28 @@
+{
+  "name": "Rum and Ramazzotti",
+  "glass": "coupe",
+  "color": "#a66d38",
+  "ingredients": [
+    { "id": "dark-rum", "amount": 45, "unit": "ml" },
+    { "id": "amaro-ramazzotti", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 52.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the dark rum, Ramazzotti, pineapple juice and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a coupe glass filled with crushed ice.",
+      "Garnish with a lime slice, a cocktail cherry and a pineapple slice."
+    ],
+    "de": [
+      "Dunklen Rum, Ramazzotti, Ananassaft und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine Cocktailschale mit Crushed Ice abseihen.",
+      "Mit einer Limettenscheibe, einer Cocktailkirsche und einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/rum-and-ramazzotti"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Dirty Coconut Coke",
+  "glass": "highball",
+  "color": "#532f1c",
+  "soft": true,
+  "ingredients": [
+    { "id": "coconut-syrup", "amount": 20, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "cola", "amount": 240, "unit": "ml" },
+    { "id": "cream", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the coconut syrup and lime juice.",
+      "Top up with cola and stir gently.",
+      "Pour in the cream last, so that it doesn't curdle."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Kokossirup und Limettensaft dazugeben.",
+      "Mit Cola auffüllen und kurz umrühren.",
+      "Die Sahne ganz zum Schluss eingießen, damit sie nicht gerinnt."
+    ]
+  },
+  "source": "https://cincyshopper.com/dirty-coke-recipe/"
+}

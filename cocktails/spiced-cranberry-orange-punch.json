@@ -1,0 +1,35 @@
+{
+  "name": "Spiced Cranberry-Orange Punch",
+  "glass": "highball",
+  "color": "#d74943",
+  "soft": true,
+  "ingredients": [
+    { "id": "water", "amount": 15, "unit": "ml" },
+    { "id": "sugar", "amount": 14.3, "unit": "g" },
+    { "id": "ginger-slice", "amount": 0.43, "unit": "piece" },
+    { "id": "rosemary-sprig", "amount": 0.14, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 0.07, "unit": "piece" },
+    { "id": "star-anise", "amount": 0.14, "unit": "piece" },
+    { "id": "cranberries", "amount": 27.4, "unit": "g" },
+    { "id": "soda-water", "amount": 145.7, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 25.7, "unit": "ml" },
+    { "id": "orange-juice", "amount": 25.7, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Best made in a big bowl for many guests. The amounts are for one glass.",
+      "Heat the water with the sugar, ginger, rosemary, cinnamon and star anise until the sugar dissolves. Don't let it boil.",
+      "Add the cranberries and cook until they start to burst. Leave to cool, then chill.",
+      "Strain, then add the juices and soda water. Serve on ice."
+    ],
+    "de": [
+      "Am besten in einer großen Schüssel für viele Gäste zubereiten. Die Mengen gelten für ein Glas.",
+      "Wasser mit Zucker, Ingwer, Rosmarin, Zimt und Sternanis erhitzen, bis der Zucker sich auflöst. Nicht kochen lassen.",
+      "Cranberrys dazugeben und erhitzen, bis sie aufplatzen. Abkühlen lassen und kühl stellen.",
+      "Abseihen, dann Säfte und Sodawasser dazugeben. Auf Eis servieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/spiced-cranberry-orange-punch/"
+}

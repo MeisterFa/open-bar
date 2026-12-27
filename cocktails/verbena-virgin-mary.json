@@ -1,0 +1,29 @@
+{
+  "name": "Verbena Virgin Mary",
+  "glass": "highball",
+  "color": "#e15336",
+  "ingredients": [
+    { "id": "lemon-verbena-tea", "amount": 60, "unit": "ml" },
+    { "id": "tomato-juice", "amount": 90, "unit": "ml" },
+    { "id": "tabasco", "amount": 2, "unit": "ml" },
+    { "id": "pepper", "amount": 0.2, "unit": "g" },
+    { "id": "lemon-soda", "amount": 120, "unit": "ml" },
+    { "id": "celery-stalk", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the lemon verbena tea strong in advance and let it go cold.",
+      "Fill a tall glass with ice. Pour in the lemon verbena tea, tomato juice, Tabasco and pepper.",
+      "Top up with lemon-lime soda and stir gently.",
+      "Garnish with a celery stalk."
+    ],
+    "de": [
+      "Eisenkrauttee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Ein hohes Glas mit Eis füllen. Eisenkrauttee, Tomatensaft, Tabasco und Pfeffer dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+      "Mit einer Selleriestange garnieren."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

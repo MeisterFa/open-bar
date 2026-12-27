@@ -1,0 +1,25 @@
+{
+  "name": "Obituary",
+  "glass": "martini",
+  "color": "#dbe3d4",
+  "ingredients": [
+    { "id": "gin", "amount": 82.5, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "absinthe", "amount": 6, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, dry vermouth and absinthe with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Gin, trockenen Wermut und Absinth mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/obituary/"
+}

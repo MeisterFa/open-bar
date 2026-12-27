@@ -1,0 +1,25 @@
+{
+  "name": "Dutchman’s Daiquiri",
+  "glass": "coupe",
+  "color": "#e4e9c3",
+  "ingredients": [
+    { "id": "chili-slice", "amount": 2, "unit": "piece" },
+    { "id": "genever", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the chili slices in the shaker.",
+      "Add the genever, lime juice and sugar syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass."
+    ],
+    "de": [
+      "Chilischeiben im Shaker zerdrücken.",
+      "Genever, Limettensaft und Zuckersirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/dutchmans-daiquiri.json"
+}

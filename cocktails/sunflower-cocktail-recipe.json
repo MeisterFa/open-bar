@@ -1,0 +1,29 @@
+{
+  "name": "Sunflower Cocktail Recipe",
+  "glass": "coupe",
+  "color": "#f1ebc0",
+  "ingredients": [
+    { "id": "gin", "amount": 22.5, "unit": "ml" },
+    { "id": "st-germain", "amount": 22.5, "unit": "ml" },
+    { "id": "cointreau", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "absinthe", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Swirl the absinthe around the glass, then pour out what is left.",
+      "Shake the gin, elderflower liqueur, Cointreau and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Das Glas mit Absinth ausschwenken und den Rest ausgießen.",
+      "Gin, Holunderblütenlikör, Cointreau und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/sunflower-gin-elderflower-cocktail-recipe/"
+}

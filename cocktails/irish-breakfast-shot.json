@@ -1,0 +1,18 @@
+{
+  "name": "Irish Breakfast Shot",
+  "glass": "shot",
+  "color": "#f7a740",
+  "ingredients": [
+    { "id": "irish-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the Irish whiskey and orange juice into a shot glass."
+    ],
+    "de": [
+      "Irischen Whiskey und Orangensaft in ein Shotglas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/irish-breakfast-shot.json"
+}

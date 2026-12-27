@@ -1,0 +1,24 @@
+{
+  "name": "Virgin Paloma",
+  "glass": "highball",
+  "color": "#ede7c7",
+  "ingredients": [
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "lime-juice", "amount": 20, "unit": "ml" },
+    { "id": "grapefruit-soda", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Fill a tall glass with ice. Pour in the lime juice.",
+      "Top up with grapefruit soda and stir gently."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Ein hohes Glas mit Eis füllen. Limettensaft dazugeben.",
+      "Mit Grapefruitlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.cocktaildreams.de/cooldrinks/cocktailrezept.virgin-paloma.8095.html"
+}

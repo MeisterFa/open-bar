@@ -1,0 +1,26 @@
+{
+  "name": "Second Serve No. 2",
+  "glass": "highball",
+  "color": "#c7935b",
+  "ingredients": [
+    { "id": "amaro-montenegro", "amount": 30, "unit": "ml" },
+    { "id": "sherry", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Amaro Montenegro, sherry, lime juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Amaro Montenegro, Sherry, Limettensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/second-serve/"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Traffic Light Shot",
+  "glass": "shot",
+  "color": "#966b85",
+  "ingredients": [
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orange-juice", "amount": 15, "unit": "ml" },
+    { "id": "blue-curacao", "amount": 15, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Slowly pour the grenadine, orange juice and blue curaçao into a shot glass one after the other, over the back of a spoon, so that layers form."
+    ],
+    "de": [
+      "Grenadine, Orangensaft und Blue Curaçao nacheinander langsam über einen Löffelrücken in ein Shotglas gießen, sodass Schichten entstehen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/traffic-light-shot.json"
+}

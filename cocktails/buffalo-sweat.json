@@ -1,0 +1,19 @@
+{
+  "name": "Buffalo Sweat",
+  "glass": "shot",
+  "color": "#f8a73c",
+  "ingredients": [
+    { "id": "overproof-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "tabasco", "amount": 2, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the overproof rum, Tabasco and orange juice into a shot glass."
+    ],
+    "de": [
+      "Overproof-Rum, Tabasco und Orangensaft in ein Shotglas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/buffalo-sweat.json"
+}

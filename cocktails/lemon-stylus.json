@@ -1,0 +1,22 @@
+{
+  "name": "Lemon Stylus",
+  "glass": "highball",
+  "color": "#f6efbc",
+  "ingredients": [
+    { "id": "lemon-vodka", "amount": 45, "unit": "ml" },
+    { "id": "lemonade", "amount": 90, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 45, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the lemon vodka and still lemonade.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Zitronen-Wodka und stille Zitronenlimonade dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/lemon-stylus.json"
+}

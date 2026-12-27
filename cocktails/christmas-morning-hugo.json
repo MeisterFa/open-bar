@@ -1,0 +1,27 @@
+{
+  "name": "Christmas Morning Hugo Spritz",
+  "glass": "wine",
+  "color": "#c92642",
+  "ingredients": [
+    { "id": "elderflower-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 35, "unit": "ml" },
+    { "id": "alcohol-free-sparkling-wine", "amount": 90, "unit": "ml" },
+    { "id": "soda-water", "amount": 30, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the elderflower syrup and cranberry juice.",
+      "Top up with alcohol-free sparkling wine and soda water and stir gently.",
+      "Garnish with a lime slice and mint."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Holunderblütensirup und Cranberrysaft dazugeben.",
+      "Mit alkoholfreiem Sekt und Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe und Minze garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/onthemocks/christmas-morning-hugo-spritz"
+}

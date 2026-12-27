@@ -1,0 +1,32 @@
+{
+  "name": "Spiced Tamarind Mocktail",
+  "glass": "rocks",
+  "color": "#e6cc94",
+  "ingredients": [
+    { "id": "chili-salt", "amount": 2, "unit": "g" },
+    { "id": "tamarind-paste", "amount": 5, "unit": "g" },
+    { "id": "brown-sugar", "amount": 7, "unit": "g" },
+    { "id": "black-salt", "amount": 0.4, "unit": "g" },
+    { "id": "ginger-slice", "amount": 1, "unit": "piece" },
+    { "id": "water", "amount": 70, "unit": "ml" },
+    { "id": "ginger-ale", "amount": 90, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, bring the water to the boil with the tamarind paste, brown sugar, black salt and ginger. Let it stand for 30 minutes, strain and let it go cold.",
+      "Moisten the rim of the glass with lime and dip it in chili lime salt.",
+      "Fill a tumbler with ice, pour in the tamarind water and top up with ginger ale. Stir gently.",
+      "Garnish with a lime slice and mint."
+    ],
+    "de": [
+      "Vorher das Wasser mit Tamarindenpaste, braunem Zucker, Kala Namak und Ingwer einmal aufkochen. 30 Minuten ziehen lassen, abseihen und kalt werden lassen.",
+      "Den Glasrand mit Limette befeuchten und in Chili-Limetten-Salz tauchen.",
+      "Einen Tumbler mit Eis füllen, das Tamarindenwasser dazugeben und mit Ginger Ale auffüllen. Kurz umrühren.",
+      "Mit einer Limettenscheibe und Minze garnieren."
+    ]
+  },
+  "source": "https://www.cookwithmanali.com/spiced-tamarind-mocktail/"
+}

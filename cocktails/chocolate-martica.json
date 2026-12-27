@@ -1,0 +1,24 @@
+{
+  "name": "Chocolate Martica",
+  "glass": "coupe",
+  "color": "#c26135",
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 30, "unit": "ml" },
+    { "id": "cognac", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "maraschino", "amount": 7.5, "unit": "ml" },
+    { "id": "angostura-cocoa-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Jamaican rum, cognac, red vermouth, maraschino liqueur and cocoa bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Jamaika-Rum, Cognac, roten Wermut, Maraschinolikör und Kakao-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/elements-chocolate-bitters/"
+}

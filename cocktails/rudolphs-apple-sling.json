@@ -1,0 +1,20 @@
+{
+  "name": "Rudolph’s Apple Sling",
+  "glass": "coupe",
+  "color": "#d6b28d",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 15, "unit": "ml" },
+    { "id": "maple-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 3, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the gin, apple brandy, maple syrup and Angostura bitters into a chilled coupe glass."
+    ],
+    "de": [
+      "Gin, Apfelbrand, Ahornsirup und Angostura Bitters in eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/rudolphs-apple-sling/"
+}

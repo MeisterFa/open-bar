@@ -1,0 +1,22 @@
+{
+  "name": "Dorflinger",
+  "glass": "coupe",
+  "color": "#c7daac",
+  "ingredients": [
+    { "id": "gin", "amount": 60, "unit": "ml" },
+    { "id": "absinthe", "amount": 30, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, absinthe and orange bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Gin, Absinth und Orangen-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/dorflinger.json"
+}

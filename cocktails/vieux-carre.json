@@ -1,0 +1,29 @@
+{
+  "name": "Vieux Carrè",
+  "glass": "martini",
+  "color": "#c45f35",
+  "classic": true,
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "cognac", "amount": 30, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "benedictine", "amount": 5, "unit": "ml" },
+    { "id": "peychauds-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the rye whiskey, cognac, red vermouth, Bénédictine and Peychaud's bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled martini glass.",
+      "Garnish with an orange twist and a cocktail cherry."
+    ],
+    "de": [
+      "Rye Whiskey, Cognac, roten Wermut, Bénédictine und Peychaud's Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Orangenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/vieux-carre/"
+}

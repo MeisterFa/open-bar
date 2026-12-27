@@ -1,0 +1,29 @@
+{
+  "name": "Eponine Collins",
+  "glass": "highball",
+  "color": "#e0ab79",
+  "ingredients": [
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "amaro-montenegro", "amount": 15, "unit": "ml" },
+    { "id": "suze", "amount": 15, "unit": "ml" },
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 2, "unit": "piece" },
+    { "id": "basil-leaf", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the lemon juice, grapefruit juice, sugar syrup, Amaro Montenegro, Suze and gin with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with 2 cucumber slices and basil leaves."
+    ],
+    "de": [
+      "Zitronensaft, Grapefruitsaft, Zuckersirup, Amaro Montenegro, Suze und Gin mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit 2 Gurkenscheiben und Basilikumblättern garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/eponine-collins/"
+}

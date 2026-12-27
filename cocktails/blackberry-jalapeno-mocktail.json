@@ -1,0 +1,35 @@
+{
+  "name": "Blackberry Jalapeño Mocktail",
+  "glass": "rocks",
+  "color": "#c7c6a9",
+  "ingredients": [
+    { "id": "sugar", "amount": 4, "unit": "g" },
+    { "id": "blackberry", "amount": 8, "unit": "piece" },
+    { "id": "chili-slice", "amount": 2, "unit": "piece" },
+    { "id": "alcohol-free-tequila", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 40, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lemon and dip it in sugar.",
+      "Crush the blackberries and chili slices in the shaker.",
+      "Add the alcohol-free tequila alternative, lime juice and agave syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Den Glasrand mit Zitrone befeuchten und in Zucker tauchen.",
+      "Brombeeren und Chilischeiben im Shaker zerdrücken.",
+      "Alkoholfreie Tequila-Alternative, Limettensaft und Agavendicksaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/___pilar/blackberry-jalapeno-mocktail"
+}

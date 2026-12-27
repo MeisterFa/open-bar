@@ -1,0 +1,26 @@
+{
+  "name": "Navy Grog",
+  "glass": "rocks",
+  "color": "#c3834d",
+  "ingredients": [
+    { "id": "brown-rum", "amount": 30, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 30, "unit": "ml" },
+    { "id": "demerara-rum", "amount": 30, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "allspice-dram", "amount": 3, "unit": "ml" },
+    { "id": "ice", "amount": 330, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the brown rum, Jamaican rum, Demerara rum, honey syrup, lime juice, grapefruit juice and allspice dram with a handful of ice until smooth.",
+      "Strain into a tumbler filled with crushed ice."
+    ],
+    "de": [
+      "Braunen Rum, Jamaika-Rum, Demerara-Rum, Honigsirup, Limettensaft, Grapefruitsaft und Pimentlikör mit einer Handvoll Eis fein mixen.",
+      "In einen Tumbler mit Crushed Ice abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/navy-grog/"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Slow Comfortable Screw Against The Wall",
+  "glass": "highball",
+  "color": "#ed8f43",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "southern-comfort", "amount": 15, "unit": "ml" },
+    { "id": "orange-juice", "amount": 90, "unit": "ml" },
+    { "id": "sloe-gin", "amount": 15, "unit": "ml" },
+    { "id": "galliano", "amount": 15, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the vodka, Southern Comfort and orange juice with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with ice.",
+      "Slowly pour the sloe gin over the back of a spoon so that it floats on top.",
+      "Slowly pour the Galliano over the back of a spoon so that it floats on top.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Wodka, Southern Comfort und Orangensaft mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Sloe Gin langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht.",
+      "Galliano langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/slow-comfortable-screw-against-the-wall/data.json"
+}

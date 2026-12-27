@@ -1,0 +1,21 @@
+{
+  "name": "Vodka Energy",
+  "glass": "highball",
+  "color": "#f3dc64",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "energy-drink", "amount": 200, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka.",
+      "Top up with energy drink and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka dazugeben.",
+      "Mit Energydrink auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/vodka-red-bull.json"
+}

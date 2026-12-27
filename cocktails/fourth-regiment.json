@@ -1,0 +1,28 @@
+{
+  "name": "Fourth Regiment",
+  "glass": "coupe",
+  "color": "#c65d37",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 45, "unit": "ml" },
+    { "id": "peychauds-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "celery-bitters", "amount": 2, "unit": "ml" },
+    { "id": "saline-solution", "amount": 0.2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the rye whiskey, red vermouth, Peychaud's bitters, orange bitters, celery bitters and salt solution with ice for about 30 seconds, until very cold.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Rye Whiskey, roten Wermut, Peychaud's Bitters, Orangen-Bitters, Sellerie-Bitters und Salzlösung mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/fourth-regiment/data.json"
+}

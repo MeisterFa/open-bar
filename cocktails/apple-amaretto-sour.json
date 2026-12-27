@@ -1,0 +1,27 @@
+{
+  "name": "Apple Amaretto Sour",
+  "glass": "rocks",
+  "color": "#e1b371",
+  "ingredients": [
+    { "id": "amaretto", "amount": 45, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the amaretto, apple brandy, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled tumbler.",
+      "Garnish with a lemon twist and a cocktail cherry."
+    ],
+    "de": [
+      "Amaretto, Apfelbrand, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen gekühlten Tumbler abseihen.",
+      "Mit einer Zitronenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.youtube.com/watch?v=_nIr7E-cMOs"
+}

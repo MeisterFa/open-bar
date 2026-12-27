@@ -1,0 +1,25 @@
+{
+  "name": "Raspberry Lemon Kombucha Mojito",
+  "glass": "highball",
+  "color": "#e7c291",
+  "ingredients": [
+    { "id": "raspberry", "amount": 12, "unit": "piece" },
+    { "id": "lemon-slice", "amount": 3, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "kombucha", "amount": 230, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the raspberries and lemon slices in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with ice.",
+      "Top up with kombucha and stir gently."
+    ],
+    "de": [
+      "Himbeeren und Zitronenscheiben im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen.",
+      "Mit Kombucha auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://nourishingamy.com/2023/02/21/raspberry-lemon-kombucha-mojito/"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Puka Punch",
+  "glass": "highball",
+  "color": "#dfa34b",
+  "ingredients": [
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "falernum", "amount": 7.5, "unit": "ml" },
+    { "id": "white-rum", "amount": 30, "unit": "ml" },
+    { "id": "brown-rum", "amount": 30, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "demerara-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the lime juice, orange juice, pineapple juice, passion fruit syrup, honey syrup, falernum, white rum, brown rum, Jamaican rum and Angostura bitters with a handful of ice until smooth.",
+      "Pour into a chilled tall glass.",
+      "Slowly pour the Demerara rum over the back of a spoon so that it floats on top.",
+      "Garnish with an orange slice, a cocktail cherry and a pineapple slice."
+    ],
+    "de": [
+      "Limettensaft, Orangensaft, Ananassaft, Maracujasirup, Honigsirup, Falernum, weißen Rum, braunen Rum, Jamaika-Rum und Angostura Bitters mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen.",
+      "Demerara-Rum langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht.",
+      "Mit einer Orangenscheibe, einer Cocktailkirsche und einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://www.saveur.com/article/Recipes/Puka-Punch/"
+}

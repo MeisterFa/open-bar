@@ -1,0 +1,26 @@
+{
+  "name": "Monte Cassino",
+  "glass": "coupe",
+  "color": "#e8c36b",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 22.5, "unit": "ml" },
+    { "id": "benedictine", "amount": 22.5, "unit": "ml" },
+    { "id": "yellow-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rye whiskey, Bénédictine, yellow Chartreuse and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Rye Whiskey, Bénédictine, gelbe Chartreuse und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://www.liquor.com/recipes/monte-cassino/"
+}

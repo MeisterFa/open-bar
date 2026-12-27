@@ -1,0 +1,23 @@
+{
+  "name": "Mango Daiquiri",
+  "glass": "coupe",
+  "color": "#f8bd4d",
+  "ingredients": [
+    { "id": "white-rum", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 25, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "mango", "amount": 80, "unit": "g" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the white rum, lime juice, sugar syrup and mango with a handful of ice until smooth.",
+      "Pour into a chilled coupe glass."
+    ],
+    "de": [
+      "Weißen Rum, Limettensaft, Zuckersirup und Mango mit einer Handvoll Eis fein mixen.",
+      "In eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/mango-daiquiri.json"
+}

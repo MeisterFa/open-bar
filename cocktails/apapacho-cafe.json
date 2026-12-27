@@ -1,0 +1,27 @@
+{
+  "name": "Apapacho Café",
+  "glass": "coupe",
+  "color": "#795843",
+  "ingredients": [
+    { "id": "bourbon", "amount": 22.5, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 7.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 30, "unit": "ml" },
+    { "id": "coffee", "amount": 45, "unit": "ml" },
+    { "id": "cream", "amount": 45, "unit": "ml" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 40, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Put the bourbon, red vermouth, sugar syrup and coffee into a coupe glass and stir gently.",
+      "Shake the cream hard with an ice cube, then strain it over the drink.",
+      "Garnish with a little ground nutmeg."
+    ],
+    "de": [
+      "Bourbon, roten Wermut, Zuckersirup und Kaffee in eine Cocktailschale geben und vorsichtig umrühren.",
+      "Sahne mit einem Eiswürfel kräftig schütteln und über den Drink abseihen.",
+      "Mit etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/apapacho-irish-coffee/"
+}

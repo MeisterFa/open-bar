@@ -1,0 +1,26 @@
+{
+  "name": "Blood and Sand",
+  "glass": "coupe",
+  "color": "#b84e31",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 22.5, "unit": "ml" },
+    { "id": "cherry-heering", "amount": 22.5, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Scotch whisky, Cherry Heering, red vermouth and orange juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Scotch Whisky, Cherry Heering, roten Wermut und Orangensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://tuxedono2.com/blood-and-sand-cocktail-recipe"
+}

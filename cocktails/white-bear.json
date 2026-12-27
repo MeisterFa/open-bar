@@ -1,0 +1,24 @@
+{
+  "name": "White Bear",
+  "glass": "wine",
+  "color": "#f2edd7",
+  "ingredients": [
+    { "id": "vodka", "amount": 50, "unit": "ml" },
+    { "id": "champagne", "amount": 100, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the vodka.",
+      "Top up with champagne and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Wodka dazugeben.",
+      "Mit Champagner auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/white-bear.json"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Irish Coffee",
+  "glass": "mug",
+  "color": "#624430",
+  "classic": true,
+  "ingredients": [
+    { "id": "irish-whiskey", "amount": 50, "unit": "ml" },
+    { "id": "coffee", "amount": 120, "unit": "ml" },
+    { "id": "cream", "amount": 50, "unit": "ml" },
+    { "id": "sugar", "amount": 4, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Put the Irish whiskey and sugar into a warmed mug.",
+      "Top up with hot coffee and stir gently.",
+      "Lightly whip the cream and spoon it on top."
+    ],
+    "de": [
+      "Irischen Whiskey und Zucker in einen vorgewärmten Becher geben.",
+      "Mit heißem Kaffee auffüllen und kurz umrühren.",
+      "Sahne leicht anschlagen und vorsichtig obenauf geben."
+    ]
+  },
+  "source": "https://iba-world.com/irish-coffee/"
+}

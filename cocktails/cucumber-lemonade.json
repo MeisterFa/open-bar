@@ -1,0 +1,25 @@
+{
+  "name": "Cucumber Lemonade",
+  "glass": "highball",
+  "color": "#f5efbb",
+  "soft": true,
+  "ingredients": [
+    { "id": "cucumber-slice", "amount": 6, "unit": "piece" },
+    { "id": "lemonade", "amount": 100, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 100, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cucumber slices in the glass.",
+      "Fill the glass with ice, add the still lemonade and stir.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Gurkenscheiben im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, stille Zitronenlimonade dazugeben und umrühren.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/cucumber-lemonade.json"
+}

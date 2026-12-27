@@ -1,0 +1,28 @@
+{
+  "name": "Strawberry Peach Lemonade",
+  "glass": "highball",
+  "color": "#f1c8a9",
+  "soft": true,
+  "ingredients": [
+    { "id": "peach-slice", "amount": 4, "unit": "piece" },
+    { "id": "strawberry", "amount": 3, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 45, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "water", "amount": 150, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the peach slices, strawberries, lemon juice, sugar syrup and water with a handful of ice until smooth.",
+      "Pour into a chilled tall glass.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Pfirsichspalten, Erdbeeren, Zitronensaft, Zuckersirup und Wasser mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://theforkedspoon.com/peach-strawberry-lemonade-recipe/"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Flannel Shirt",
+  "glass": "rocks",
+  "color": "#a7753c",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 52.5, "unit": "ml" },
+    { "id": "apple-cider", "amount": 45, "unit": "ml" },
+    { "id": "amaro-averna", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 5, "unit": "ml" },
+    { "id": "allspice-dram", "amount": 2.5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Scotch whisky, Averna, lemon juice, demerara syrup, allspice dram and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Top up with apple cider and stir gently.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Scotch Whisky, Averna, Zitronensaft, Rohrzuckersirup, Pimentlikör und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit Cidre auffüllen und kurz umrühren.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/flannel-shirt/"
+}

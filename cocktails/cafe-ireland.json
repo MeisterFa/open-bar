@@ -1,0 +1,22 @@
+{
+  "name": "Cafe Ireland",
+  "glass": "rocks",
+  "color": "#986338",
+  "ingredients": [
+    { "id": "irish-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Irish whiskey, dry vermouth and coffee liqueur with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Irischen Whiskey, trockenen Wermut und Kaffeelikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/cafe-ireland-irish-whiskey-cocktail/"
+}

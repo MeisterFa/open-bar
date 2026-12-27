@@ -1,0 +1,23 @@
+{
+  "name": "Debbie, Don't",
+  "glass": "coupe",
+  "color": "#90603a",
+  "ingredients": [
+    { "id": "tequila-reposado", "amount": 30, "unit": "ml" },
+    { "id": "amaro-averna", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "maple-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the reposado tequila, Averna, lemon juice and maple syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Tequila Reposado, Averna, Zitronensaft und Ahornsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://tuxedono2.com/debbie-don-t-cocktail-recipe"
+}

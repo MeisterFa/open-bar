@@ -1,0 +1,22 @@
+{
+  "name": "Mexican Candy Shot",
+  "glass": "shot",
+  "color": "#ec7379",
+  "ingredients": [
+    { "id": "tequila", "amount": 30, "unit": "ml" },
+    { "id": "watermelon-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the tequila, watermelon liqueur and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass."
+    ],
+    "de": [
+      "Tequila, Wassermelonenlikör und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/mexican-candy-shot.json"
+}

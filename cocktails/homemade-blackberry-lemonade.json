@@ -1,0 +1,24 @@
+{
+  "name": "Blackberry Lemonade",
+  "glass": "highball",
+  "color": "#dfd8bb",
+  "soft": true,
+  "ingredients": [
+    { "id": "blackberry", "amount": 6, "unit": "piece" },
+    { "id": "sugar", "amount": 30, "unit": "g" },
+    { "id": "lemon-juice", "amount": 40, "unit": "ml" },
+    { "id": "water", "amount": 180, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the blackberries in the glass.",
+      "Fill the glass with ice, add the sugar, lemon juice and water and stir."
+    ],
+    "de": [
+      "Brombeeren im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Zucker, Zitronensaft und Wasser dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/homemade-blackberry-lemonade.json"
+}

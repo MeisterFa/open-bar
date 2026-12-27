@@ -1,0 +1,26 @@
+{
+  "name": "Cherry Limeade",
+  "glass": "highball",
+  "color": "#e0ccba",
+  "soft": true,
+  "ingredients": [
+    { "id": "cherry", "amount": 4, "unit": "piece" },
+    { "id": "sugar", "amount": 12, "unit": "g" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "water", "amount": 160, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cherries and sugar in the glass.",
+      "Fill the glass with ice, add the lime juice and stir.",
+      "Top up with water and stir gently."
+    ],
+    "de": [
+      "Kirschen und Zucker im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Limettensaft dazugeben und umrühren.",
+      "Mit Wasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/cherry-limeade.json"
+}

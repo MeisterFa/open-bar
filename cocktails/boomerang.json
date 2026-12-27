@@ -1,0 +1,27 @@
+{
+  "name": "Boomerang",
+  "glass": "coupe",
+  "color": "#daa362",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "swedish-punsch", "amount": 30, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 1, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the rye whiskey, dry vermouth, Swedish punsch, Angostura bitters and lemon juice with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Rye Whiskey, trockenen Wermut, schwedischen Punsch, Angostura Bitters und Zitronensaft mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/boomerang.json"
+}

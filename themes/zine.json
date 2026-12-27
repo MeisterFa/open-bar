@@ -1,0 +1,38 @@
+{
+  "name": {
+    "en": "Zine",
+    "de": "Zine"
+  },
+  "occasion": {
+    "en": "Loud birthday",
+    "de": "Lauter Geburtstag"
+  },
+  "colors": {
+    "page": "#fbfbf7",
+    "pageText": "#1b36e0",
+    "hero": "#ff5c8a",
+    "heroText": "#0d1a80",
+    "shelf": "#fbfbf7",
+    "shelfText": "#1b36e0",
+    "card": "#fbfbf7",
+    "cardText": "#1b36e0",
+    "picked": "#ffd91a",
+    "pickedText": "#1b36e0",
+    "button": "#1b36e0",
+    "buttonText": "#ffffff",
+    "numbers": "#8fd8ff",
+    "numbersText": "#0d1a80",
+    "list": "#fbfbf7",
+    "listText": "#1b36e0",
+    "outline": "#1b36e0"
+  },
+  "fonts": {
+    "heading": "Dela Gothic One",
+    "body": "Karla"
+  },
+  "corners": "square",
+  "cocktails": "rows",
+  "glass": "print",
+  "picturePlace": "beside",
+  "picture": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"10 -60 620 690\"><defs><pattern id=\"dots\" width=\"13\" height=\"13\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(28)\"><circle cx=\"6.5\" cy=\"6.5\" r=\"3.7\" fill=\"#1b36e0\"/></pattern><pattern id=\"fine\" width=\"9\" height=\"9\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(28)\"><circle cx=\"4.5\" cy=\"4.5\" r=\"1.8\" fill=\"#1b36e0\"/></pattern><clipPath id=\"liq\"><path d=\"M92 214H548L338 430H302Z\"/></clipPath></defs><circle cx=\"330\" cy=\"300\" r=\"286\" fill=\"#ffd91a\"/><path d=\"M54 170H586L340 424V560C340 580 366 588 440 592V612H200V592C274 588 300 580 300 560V424Z\" fill=\"#fbfbf7\"/><path d=\"M54 170H586L549 208H91Z\" fill=\"#8fd8ff\"/><path d=\"M300 424H340V560C340 580 366 588 440 592V612H200V592C274 588 300 580 300 560Z\" fill=\"#8fd8ff\"/><g style=\"mix-blend-mode:multiply\"><path d=\"M98 208H556L346 426H308Z\" fill=\"#ff5c8a\"/></g><g clip-path=\"url(#liq)\" style=\"mix-blend-mode:multiply\"><path d=\"M330 200H600V460H318C400 380 380 280 330 200Z\" fill=\"url(#dots)\"/><path d=\"M90 200H330C380 280 400 380 318 460H90Z\" fill=\"url(#fine)\"/></g><g style=\"mix-blend-mode:multiply\"><path d=\"M388 -14L408 -8L330 380L312 372Z\" fill=\"#1b36e0\"/><path d=\"M388 -14L470 -52L478 -34L408 -4Z\" fill=\"#1b36e0\"/></g><path d=\"M54 170H586L340 424V560C340 580 366 588 440 592V612H200V592C274 588 300 580 300 560V424Z\" fill=\"none\" stroke=\"#1b36e0\" stroke-width=\"7\" stroke-linejoin=\"round\" transform=\"translate(-5 -4)\"/><g transform=\"translate(120 158) rotate(14)\"><circle r=\"92\" fill=\"#1b36e0\"/><circle r=\"79.12\" fill=\"#fbfbf7\"/><g fill=\"#ffd91a\" stroke=\"#ffd91a\" stroke-width=\"2.76\" stroke-linejoin=\"round\"><path d=\"M7.8 3.2L69.6 7.0A69.92 69.92 0 0 1 54.1 44.3Z\"/><path d=\"M3.2 7.8L44.3 54.1A69.92 69.92 0 0 1 7.0 69.6Z\"/><path d=\"M-3.2 7.8L-7.0 69.6A69.92 69.92 0 0 1 -44.3 54.1Z\"/><path d=\"M-7.8 3.2L-54.1 44.3A69.92 69.92 0 0 1 -69.6 7.0Z\"/><path d=\"M-7.8 -3.2L-69.6 -7.0A69.92 69.92 0 0 1 -54.1 -44.3Z\"/><path d=\"M-3.2 -7.8L-44.3 -54.1A69.92 69.92 0 0 1 -7.0 -69.6Z\"/><path d=\"M3.2 -7.8L7.0 -69.6A69.92 69.92 0 0 1 44.3 -54.1Z\"/><path d=\"M7.8 -3.2L54.1 -44.3A69.92 69.92 0 0 1 69.6 -7.0Z\"/></g></g><g style=\"mix-blend-mode:multiply\"><circle cx=\"470\" cy=\"262\" r=\"30\" fill=\"#1b36e0\"/><circle cx=\"420\" cy=\"306\" r=\"19\" fill=\"#1b36e0\"/><circle cx=\"236\" cy=\"288\" r=\"13\" fill=\"#1b36e0\"/></g></svg>"
+}

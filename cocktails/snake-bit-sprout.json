@@ -1,0 +1,29 @@
+{
+  "name": "Snake Bit Sprout",
+  "glass": "highball",
+  "color": "#e8d991",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "apple-cider", "amount": 45, "unit": "ml" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, lime juice, pineapple juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice.",
+      "Top up with apple cider and stir gently.",
+      "Garnish with an edible flower."
+    ],
+    "de": [
+      "Gin, Limettensaft, Ananassaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen.",
+      "Mit Cidre auffüllen und kurz umrühren.",
+      "Mit einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/snake-bit-sprout-chamomile-cocktail/"
+}

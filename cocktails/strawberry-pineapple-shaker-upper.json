@@ -1,0 +1,26 @@
+{
+  "name": "Strawberry Pineapple Shaker-Upper",
+  "glass": "wine",
+  "color": "#f7d09c",
+  "soft": true,
+  "ingredients": [
+    { "id": "strawberry", "amount": 4, "unit": "piece" },
+    { "id": "pineapple", "amount": 95, "unit": "g" },
+    { "id": "lemon-sorbet", "amount": 60, "unit": "g" },
+    { "id": "ice-cream", "amount": 60, "unit": "g" },
+    { "id": "soda-water", "amount": 60, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the strawberries, pineapple, lemon sorbet and ice cream until smooth.",
+      "Pour into a chilled wine glass.",
+      "Slowly top up with soda water and stir gently."
+    ],
+    "de": [
+      "Erdbeeren, Ananas, Zitronensorbet und Vanilleeis fein mixen.",
+      "In ein gekühltes Weinglas gießen.",
+      "Langsam mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.somethingswanky.com/strawberry-pineapple-shaker-upper-non-alcoholic-summer-drink/"
+}

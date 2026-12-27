@@ -1,0 +1,26 @@
+{
+  "name": "Dragon Fruit Mocktail",
+  "glass": "coupe",
+  "color": "#d45278",
+  "ingredients": [
+    { "id": "dragon-fruit", "amount": 60, "unit": "g" },
+    { "id": "alcohol-free-rum", "amount": 60, "unit": "ml" },
+    { "id": "coconut-water", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the pink dragon fruit in the shaker.",
+      "Add the alcohol-free rum, coconut water, lime juice and sugar syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass."
+    ],
+    "de": [
+      "Drachenfrucht im Shaker zerdrücken.",
+      "Alkoholfreien Rum, Kokoswasser, Limettensaft und Zuckersirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen."
+    ]
+  },
+  "source": "https://thefeedfeed.com/___pilar/dragonfruit-mocktail"
+}

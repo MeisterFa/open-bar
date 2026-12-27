@@ -1,0 +1,28 @@
+{
+  "name": "Prado",
+  "glass": "coupe",
+  "color": "#f0f0d3",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "maraschino", "amount": 15, "unit": "ml" },
+    { "id": "egg-white", "amount": 1, "unit": "piece" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, lime juice, maraschino liqueur and egg white hard without ice until foamy. Then add ice and shake again.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a lime slice, mint and a cocktail cherry."
+    ],
+    "de": [
+      "Weißen Tequila, Limettensaft, Maraschinolikör und Eiweiß ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einer Limettenscheibe, Minze und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/prado"
+}

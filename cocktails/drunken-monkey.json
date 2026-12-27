@@ -1,0 +1,29 @@
+{
+  "name": "Drunken Monkey Cocktail",
+  "glass": "highball",
+  "color": "#fab342",
+  "ingredients": [
+    { "id": "orange-juice", "amount": 90, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 90, "unit": "ml" },
+    { "id": "coconut-rum", "amount": 90, "unit": "ml" },
+    { "id": "spiced-rum", "amount": 30, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 4, "unit": "ml" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the orange juice, pineapple juice, coconut rum, spiced rum and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with a little ground nutmeg, a cocktail cherry and a pineapple slice."
+    ],
+    "de": [
+      "Orangensaft, Ananassaft, Kokoslikör mit Rum, Spiced Rum und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit etwas gemahlener Muskatnuss, einer Cocktailkirsche und einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/drunken-monkey.json"
+}

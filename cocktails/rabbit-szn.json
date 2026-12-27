@@ -1,0 +1,31 @@
+{
+  "name": "Rabbit Szn",
+  "glass": "highball",
+  "color": "#dfc0a0",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 110, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, lime juice and ginger syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Slowly pour the red vermouth over the back of a spoon so that it floats on top.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Weißen Tequila, Limettensaft und Ingwersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Roten Wermut langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/rabbit-szn/"
+}

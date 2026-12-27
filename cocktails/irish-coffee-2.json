@@ -1,0 +1,24 @@
+{
+  "name": "Irish Coffee (Cream Collar)",
+  "glass": "mug",
+  "color": "#5a3b27",
+  "ingredients": [
+    { "id": "irish-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "coffee", "amount": 120, "unit": "ml" },
+    { "id": "sugar", "amount": 8, "unit": "g" },
+    { "id": "cream", "amount": 25, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Put the Irish whiskey and sugar into a warmed mug.",
+      "Top up with hot coffee and stir gently.",
+      "Lightly whip the cream and spoon it on top."
+    ],
+    "de": [
+      "Irischen Whiskey und Zucker in einen vorgewärmten Becher geben.",
+      "Mit heißem Kaffee auffüllen und kurz umrühren.",
+      "Sahne leicht anschlagen und vorsichtig obenauf geben."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/irish-coffee/"
+}

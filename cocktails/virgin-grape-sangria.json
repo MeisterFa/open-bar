@@ -1,0 +1,30 @@
+{
+  "name": "Virgin Grape Sangria",
+  "glass": "wine",
+  "color": "#8f3450",
+  "soft": true,
+  "ingredients": [
+    { "id": "red-grape-juice", "amount": 90, "unit": "ml" },
+    { "id": "white-grape-juice", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 4, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "apple-slice", "amount": 2, "unit": "piece" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, put the orange, lemon, lime and apple slices in the grape juices, orange juice, lemon juice and lime juice. Leave in the fridge for at least 4 hours. It is easiest to make enough for all drinks at once.",
+      "Fill a wine glass with ice, add the juice mix with the fruit and top up with soda water. Stir gently."
+    ],
+    "de": [
+      "Vorher Orangen-, Zitronen-, Limetten- und Apfelscheiben in Traubensaft, Orangensaft, Zitronensaft und Limettensaft legen und mindestens 4 Stunden in den Kühlschrank stellen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Ein Weinglas mit Eis füllen, die Saftmischung mit den Früchten dazugeben und mit Sodawasser auffüllen. Kurz umrühren."
+    ]
+  },
+  "source": "https://www.thespruceeats.com/delicious-mocktail-recipes-4169329"
+}

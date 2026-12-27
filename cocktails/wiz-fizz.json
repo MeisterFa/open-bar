@@ -1,0 +1,31 @@
+{
+  "name": "Wiz Fizz",
+  "glass": "highball",
+  "color": "#886d56",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "cynar", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "egg-white", "amount": 1, "unit": "piece" },
+    { "id": "cream", "amount": 30, "unit": "ml" },
+    { "id": "root-beer", "amount": 30, "unit": "ml" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, Cynar, lemon juice, sugar syrup, egg white and cream hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with root beer and stir gently.",
+      "Garnish with a little ground nutmeg."
+    ],
+    "de": [
+      "Gin, Cynar, Zitronensaft, Zuckersirup, Eiweiß und Sahne ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Root Beer auffüllen und kurz umrühren.",
+      "Mit etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/wiz-fizz/"
+}

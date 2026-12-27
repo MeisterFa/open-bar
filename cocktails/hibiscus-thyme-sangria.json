@@ -1,0 +1,27 @@
+{
+  "name": "Hibiscus Thyme Sangria",
+  "glass": "wine",
+  "color": "#c23344",
+  "ingredients": [
+    { "id": "hibiscus-tea", "amount": 180, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "thyme-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the hibiscus tea strong in advance and let it go cold.",
+      "Fill a wine glass with ice. Pour in the hibiscus tea, orange juice and honey syrup and stir.",
+      "Garnish with an orange slice, a lemon slice and a thyme sprig."
+    ],
+    "de": [
+      "Hibiskustee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Ein Weinglas mit Eis füllen. Hibiskustee, Orangensaft und Honigsirup dazugeben und umrühren.",
+      "Mit einer Orangenscheibe, einer Zitronenscheibe und einem Thymianzweig garnieren."
+    ]
+  },
+  "source": "https://www.themediterraneandish.com/non-alcoholic-sangria/"
+}

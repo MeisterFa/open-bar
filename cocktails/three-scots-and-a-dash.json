@@ -1,0 +1,30 @@
+{
+  "name": "Three Scots and a Dash",
+  "glass": "highball",
+  "color": "#dfa74e",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "drambuie", "amount": 15, "unit": "ml" },
+    { "id": "islay-scotch-whiskey", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 15, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "allspice-dram", "amount": 5, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 3, "unit": "piece" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Scotch whisky, Drambuie, Islay Scotch whisky, lemon juice, passion fruit syrup, honey syrup and allspice dram with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with 3 cocktail cherries and a pineapple slice."
+    ],
+    "de": [
+      "Scotch Whisky, Drambuie, Islay Scotch Whisky, Zitronensaft, Maracujasirup, Honigsirup und Pimentlikör mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit 3 Cocktailkirschen und einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/three-scots-and-a-dash/"
+}

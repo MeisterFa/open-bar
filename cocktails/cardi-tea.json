@@ -1,0 +1,30 @@
+{
+  "name": "Cardi Tea",
+  "glass": "coupe",
+  "color": "#f1d08e",
+  "ingredients": [
+    { "id": "green-tea", "amount": 45, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orange-juice", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 5, "unit": "ml" },
+    { "id": "aquafaba", "amount": 20, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Brew the green tea strong in advance and let it go cold.",
+      "Shake the green tea, agave syrup, orange juice, lime juice, vanilla syrup and aquafaba hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Grünen Tee vorher kräftig aufbrühen und kalt werden lassen.",
+      "Grünen Tee, Agavendicksaft, Orangensaft, Limettensaft, Vanillesirup und Aquafaba ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

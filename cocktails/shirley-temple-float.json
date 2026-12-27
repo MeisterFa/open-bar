@@ -1,0 +1,27 @@
+{
+  "name": "Shirley Temple Float",
+  "glass": "highball",
+  "color": "#ea8972",
+  "soft": true,
+  "ingredients": [
+    { "id": "grenadine-syrup", "amount": 30, "unit": "ml" },
+    { "id": "ice-cream", "amount": 100, "unit": "g" },
+    { "id": "ginger-ale", "amount": 180, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the grenadine into a chilled tall glass.",
+      "Add the ice cream.",
+      "Slowly pour the cold ginger ale on top. It foams a lot.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Grenadine in ein gekühltes hohes Glas geben.",
+      "Das Vanilleeis dazugeben.",
+      "Kaltes Ginger Ale langsam darübergießen. Es schäumt stark.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://mybartender.com/recipe/shirley-temple-float/"
+}

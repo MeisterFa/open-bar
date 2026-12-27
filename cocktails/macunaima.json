@@ -1,0 +1,23 @@
+{
+  "name": "Macunaíma",
+  "glass": "shot",
+  "color": "#ab946b",
+  "ingredients": [
+    { "id": "cachaca", "amount": 45, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 25, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "fernet-branca", "amount": 7, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cachaça, sugar syrup, lemon juice and Fernet-Branca with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass."
+    ],
+    "de": [
+      "Cachaça, Zuckersirup, Zitronensaft und Fernet-Branca mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/macunaima.json"
+}

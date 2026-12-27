@@ -1,0 +1,27 @@
+{
+  "name": "Hawaiian Ginger Ale",
+  "glass": "highball",
+  "color": "#eeeee0",
+  "soft": true,
+  "ingredients": [
+    { "id": "ginger", "amount": 15, "unit": "g" },
+    { "id": "sugar", "amount": 12.5, "unit": "g" },
+    { "id": "water", "amount": 60, "unit": "ml" },
+    { "id": "soda-water", "amount": 120, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, chop the ginger and boil it up with the sugar and water. Take it off the heat, cover, let it stand for 30 minutes, strain and let it cool. It is easiest to make enough for all drinks at once.",
+      "Fill a tall glass with ice, pour in the ginger syrup and top up with soda water. Stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Vorher den Ingwer hacken und mit Zucker und Wasser aufkochen. Vom Herd nehmen, zugedeckt 30 Minuten ziehen lassen, abseihen und abkühlen lassen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Ein hohes Glas mit Eis füllen, den Ingwersirup dazugeben und mit Sodawasser auffüllen. Kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

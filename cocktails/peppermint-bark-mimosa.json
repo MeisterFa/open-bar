@@ -1,0 +1,20 @@
+{
+  "name": "Peppermint Bark Mimosa",
+  "glass": "flute",
+  "color": "#f3eed6",
+  "ingredients": [
+    { "id": "peppermint-schnapps", "amount": 30, "unit": "ml" },
+    { "id": "champagne", "amount": 125, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the peppermint schnapps into a chilled champagne flute.",
+      "Top up with champagne."
+    ],
+    "de": [
+      "Pfefferminzschnaps in eine gekühlte Sektflöte gießen.",
+      "Mit Champagner auffüllen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/peppermint-bark-mimosa.json"
+}

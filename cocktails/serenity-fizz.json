@@ -1,0 +1,30 @@
+{
+  "name": "Serenity Fizz",
+  "glass": "highball",
+  "color": "#f3e3b9",
+  "ingredients": [
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "cardamom-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "cream", "amount": 30, "unit": "ml" },
+    { "id": "aquafaba", "amount": 20, "unit": "ml" },
+    { "id": "soda-water", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the cardamom syrup in advance. The original recipe explains how.",
+      "Shake the lime juice, grapefruit juice, pineapple syrup, cardamom syrup, cream and aquafaba hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Kardamomsirup vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Limettensaft, Grapefruitsaft, Ananassirup, Kardamomsirup, Sahne und Aquafaba ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/serenity-fizz/"
+}

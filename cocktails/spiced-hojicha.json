@@ -1,0 +1,27 @@
+{
+  "name": "Spiced Hojicha",
+  "glass": "mug",
+  "color": "#a9683a",
+  "soft": true,
+  "ingredients": [
+    { "id": "hojicha-tea", "amount": 250, "unit": "ml" },
+    { "id": "cardamom-pod", "amount": 3, "unit": "piece" },
+    { "id": "star-anise", "amount": 2, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 0.5, "unit": "piece" },
+    { "id": "pink-pepper", "amount": 1, "unit": "g" },
+    { "id": "honey", "amount": 7, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cardamom, star anise, cinnamon stick and pink peppercorns and toast them in the oven at 175 °C for 5 to 7 minutes.",
+      "Bring the spices to the boil in the water and take it off the heat. Add about 4 g of hojicha leaves per mug and steep for 2 minutes.",
+      "Strain into a mug and sweeten with the honey."
+    ],
+    "de": [
+      "Kardamom, Sternanis, Zimtstange und rosa Pfefferbeeren zerstoßen und im Ofen bei 175 °C 5 bis 7 Minuten rösten.",
+      "Die Gewürze mit dem Wasser aufkochen und vom Herd nehmen. Etwa 4 g Hojicha-Blätter pro Becher dazugeben und 2 Minuten ziehen lassen.",
+      "In einen Becher abseihen und mit dem Honig süßen."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Virgin Cranberry Margarita",
+  "glass": "rocks",
+  "color": "#ce555b",
+  "ingredients": [
+    { "id": "alcohol-free-tequila", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cranberries", "amount": 5, "unit": "g" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free tequila alternative, lime juice, cranberry juice and agave syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a few cranberries."
+    ],
+    "de": [
+      "Alkoholfreie Tequila-Alternative, Limettensaft, Cranberrysaft und Agavendicksaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit ein paar Cranberrys garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/spiced-cranberry-margarita"
+}

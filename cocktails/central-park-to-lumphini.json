@@ -1,0 +1,28 @@
+{
+  "name": "Central Park to Lumphini",
+  "glass": "highball",
+  "color": "#dabd87",
+  "ingredients": [
+    { "id": "fig-infused-mezcal", "amount": 45, "unit": "ml" },
+    { "id": "apple-cider", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "fig-jam", "amount": 7, "unit": "g" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the fig-infused mezcal in advance. The original recipe explains how.",
+      "Shake the fig-infused mezcal, sugar syrup, lemon juice and fig jam with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with apple cider and stir gently."
+    ],
+    "de": [
+      "Mezcal mit Feige vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Mezcal mit Feige, Zuckersirup, Zitronensaft und Feigenkonfitüre mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Cidre auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/central-park-to-lumphini-fig-cocktail/"
+}

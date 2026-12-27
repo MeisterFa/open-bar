@@ -1,0 +1,29 @@
+{
+  "name": "Hell or High Water",
+  "glass": "coupe",
+  "color": "#efd39d",
+  "ingredients": [
+    { "id": "irish-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "egg-white", "amount": 0.5, "unit": "piece" },
+    { "id": "peach-liqueur", "amount": 7.5, "unit": "ml" },
+    { "id": "benedictine", "amount": 7.5, "unit": "ml" },
+    { "id": "honey", "amount": 8, "unit": "g" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Irish whiskey, dry vermouth, lemon juice, egg white, peach liqueur, Bénédictine and honey hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Irischen Whiskey, trockenen Wermut, Zitronensaft, Eiweiß, Pfirsichlikör, Bénédictine und Honig ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/hell-or-high-water-irish-whiskey-sour/"
+}

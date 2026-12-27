@@ -1,0 +1,30 @@
+{
+  "name": "Disgruntled Mai Tai",
+  "glass": "rocks",
+  "color": "#b67b48",
+  "ingredients": [
+    { "id": "overproof-rum", "amount": 30, "unit": "ml" },
+    { "id": "aperol", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "dry-curacao", "amount": 15, "unit": "ml" },
+    { "id": "underberg", "amount": 20, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the overproof rum, Aperol, lime juice, almond syrup, dry curaçao and Underberg with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with a lime slice, mint and a little ground nutmeg."
+    ],
+    "de": [
+      "Overproof-Rum, Aperol, Limettensaft, Mandelsirup, Dry Curaçao und Underberg mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit einer Limettenscheibe, Minze und etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/disgruntled-mai-tai/"
+}

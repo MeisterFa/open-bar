@@ -1,0 +1,30 @@
+{
+  "name": "Surfer on Acid",
+  "glass": "rocks",
+  "color": "#856937",
+  "ingredients": [
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "white-rum", "amount": 37.5, "unit": "ml" },
+    { "id": "jagermeister", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 7.5, "unit": "ml" },
+    { "id": "coconut-rum", "amount": 7.5, "unit": "ml" },
+    { "id": "saline-solution", "amount": 1, "unit": "ml" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pineapple juice, white rum, Jägermeister, sugar syrup, lime juice, Jamaican rum, coconut rum and salt solution with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a little ground nutmeg."
+    ],
+    "de": [
+      "Ananassaft, weißen Rum, Jägermeister, Zuckersirup, Limettensaft, Jamaika-Rum, Kokoslikör mit Rum und Salzlösung mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/surfer-on-acid/"
+}

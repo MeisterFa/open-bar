@@ -1,0 +1,27 @@
+{
+  "name": "Dead Sea Mule",
+  "glass": "highball",
+  "color": "#e38465",
+  "ingredients": [
+    { "id": "mezcal", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 30, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 150, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "candied-ginger", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the mezcal, lime juice and grenadine.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with mint and a piece of candied ginger."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Mezcal, Limettensaft und Grenadine dazugeben.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit Minze und einem Stück kandiertem Ingwer garnieren."
+    ]
+  },
+  "source": "https://www.liquor.com/recipes/dead-sea-mule/"
+}

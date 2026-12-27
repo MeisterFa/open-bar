@@ -1,0 +1,28 @@
+{
+  "name": "Casino",
+  "glass": "rocks",
+  "color": "#ede6c4",
+  "classic": true,
+  "ingredients": [
+    { "id": "old-tom-gin", "amount": 40, "unit": "ml" },
+    { "id": "maraschino", "amount": 10, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 10, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Old Tom gin, maraschino liqueur, lemon juice and orange bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon twist and a cocktail cherry."
+    ],
+    "de": [
+      "Old Tom Gin, Maraschinolikör, Zitronensaft und Orangen-Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/casino/"
+}

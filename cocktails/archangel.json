@@ -1,0 +1,27 @@
+{
+  "name": "Archangel",
+  "glass": "coupe",
+  "color": "#f19258",
+  "ingredients": [
+    { "id": "gin", "amount": 67.5, "unit": "ml" },
+    { "id": "aperol", "amount": 22.5, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 2, "unit": "piece" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cucumber slices in a mixing glass.",
+      "Add the gin and Aperol and stir with ice for about 30 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Gurkenscheiben im Rührglas zerdrücken.",
+      "Gin und Aperol dazugeben und mit Eis etwa 30 Sekunden rühren.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/archangel/"
+}

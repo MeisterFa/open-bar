@@ -1,0 +1,21 @@
+{
+  "name": "Peach Rooibos Iced Tea",
+  "glass": "highball",
+  "color": "#d58f4d",
+  "soft": true,
+  "ingredients": [
+    { "id": "tea", "amount": 130, "unit": "ml" },
+    { "id": "peach-juice", "amount": 65, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the cold rooibos tea, peach nectar and lemon juice and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Kalten Rooibostee, Pfirsichnektar und Zitronensaft dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/rooibos-peach-tea.json"
+}

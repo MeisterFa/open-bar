@@ -1,0 +1,25 @@
+{
+  "name": "P2",
+  "glass": "highball",
+  "color": "#cce497",
+  "ingredients": [
+    { "id": "sour-apple-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "vanilla-vodka", "amount": 30, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 100, "unit": "ml" },
+    { "id": "lime-slice", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the sour apple liqueur and vanilla vodka.",
+      "Top up with lemon-lime soda and stir gently.",
+      "Garnish with 2 lime slices."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Sauren Apfellikör und Vanille-Wodka dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren.",
+      "Mit 2 Limettenscheiben garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/p2.json"
+}

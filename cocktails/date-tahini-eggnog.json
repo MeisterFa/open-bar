@@ -1,0 +1,28 @@
+{
+  "name": "Date Tahini Eggnog",
+  "glass": "rocks",
+  "color": "#a18670",
+  "ingredients": [
+    { "id": "almond-milk", "amount": 120, "unit": "ml" },
+    { "id": "date-syrup", "amount": 20, "unit": "ml" },
+    { "id": "tahini", "amount": 8, "unit": "g" },
+    { "id": "vanilla-syrup", "amount": 5, "unit": "ml" },
+    { "id": "cinnamon-powder", "amount": 0.2, "unit": "g" },
+    { "id": "salt", "amount": 0.2, "unit": "g" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the almond milk, date syrup, tahini, vanilla syrup, ground cinnamon and salt hard with plenty of ice, until the tahini has dissolved.",
+      "Strain through a fine sieve into a chilled tumbler.",
+      "Garnish with a little ground nutmeg."
+    ],
+    "de": [
+      "Mandelmilch, Dattelsirup, Tahin, Vanillesirup, gemahlenen Zimt und Salz mit viel Eis kräftig schütteln, bis sich das Tahin gelöst hat.",
+      "Durch ein feines Sieb in einen gekühlten Tumbler gießen.",
+      "Mit etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://www.themediterraneandish.com/date-tahini-dairy-free-eggnog/"
+}

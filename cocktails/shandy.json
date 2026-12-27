@@ -1,0 +1,20 @@
+{
+  "name": "Shandy",
+  "glass": "highball",
+  "color": "#f2cb68",
+  "ingredients": [
+    { "id": "lemonade", "amount": 120, "unit": "ml" },
+    { "id": "beer", "amount": 330, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the still lemonade into a chilled tall glass.",
+      "Top up with beer and stir gently."
+    ],
+    "de": [
+      "Stille Zitronenlimonade in ein gekühltes hohes Glas gießen.",
+      "Mit Bier auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/shandy.json"
+}

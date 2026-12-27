@@ -1,0 +1,24 @@
+{
+  "name": "Kalimotxo",
+  "glass": "highball",
+  "color": "#6a1f20",
+  "ingredients": [
+    { "id": "red-wine", "amount": 120, "unit": "ml" },
+    { "id": "cola", "amount": 120, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the red wine.",
+      "Top up with cola and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Rotwein dazugeben.",
+      "Mit Cola auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/kalimotxo.json"
+}

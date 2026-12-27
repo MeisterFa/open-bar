@@ -1,0 +1,25 @@
+{
+  "name": "Matcha Lemonade",
+  "glass": "highball",
+  "color": "#f6efbe",
+  "soft": true,
+  "ingredients": [
+    { "id": "matcha-powder", "amount": 2, "unit": "g" },
+    { "id": "water", "amount": 120, "unit": "ml" },
+    { "id": "lemonade", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Put the water and then the matcha powder into the shaker and shake until there are no lumps.",
+      "Fill a tall glass with ice and pour in the lemonade.",
+      "Slowly pour the matcha on top."
+    ],
+    "de": [
+      "Erst das Wasser, dann das Matchapulver in den Shaker geben und klümpchenfrei schütteln.",
+      "Ein hohes Glas mit Eis füllen und die Zitronenlimonade dazugeben.",
+      "Den Matcha langsam obenauf gießen."
+    ]
+  },
+  "source": "https://www.ohhowcivilized.com/matcha-lemonade/"
+}

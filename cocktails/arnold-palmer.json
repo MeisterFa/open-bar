@@ -1,0 +1,23 @@
+{
+  "name": "Arnold Palmer",
+  "glass": "highball",
+  "color": "#d6a569",
+  "soft": true,
+  "ingredients": [
+    { "id": "tea", "amount": 120, "unit": "ml" },
+    { "id": "lemonade", "amount": 120, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the cold tea and still lemonade and stir.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Kalten Tee und stille Zitronenlimonade dazugeben und umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://abeautifulmess.com/arnold-palmer-drink/"
+}

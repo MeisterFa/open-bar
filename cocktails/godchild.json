@@ -1,0 +1,19 @@
+{
+  "name": "Godchild",
+  "glass": "rocks",
+  "color": "#ecc69f",
+  "ingredients": [
+    { "id": "amaretto", "amount": 35, "unit": "ml" },
+    { "id": "cream", "amount": 35, "unit": "ml" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the amaretto and cream and stir."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Amaretto und Sahne dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/godchild.json"
+}

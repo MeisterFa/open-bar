@@ -1,0 +1,24 @@
+{
+  "name": "Strawberry Lemonade",
+  "glass": "highball",
+  "color": "#ea7d74",
+  "soft": true,
+  "ingredients": [
+    { "id": "strawberry-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 60, "unit": "ml" },
+    { "id": "water", "amount": 180, "unit": "ml" },
+    { "id": "strawberry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the strawberry syrup, lemon juice and water and stir.",
+      "Garnish with a strawberry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Erdbeersirup, Zitronensaft und Wasser dazugeben und umrühren.",
+      "Mit einer Erdbeere garnieren."
+    ]
+  },
+  "source": "https://www.tasteandtellblog.com/strawberry-lemonade/"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Kombucha-Vodka Highball",
+  "glass": "highball",
+  "color": "#e6d3a4",
+  "ingredients": [
+    { "id": "vodka", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 10, "unit": "ml" },
+    { "id": "kombucha", "amount": 90, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka, lime juice and sugar syrup.",
+      "Top up with kombucha and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka, Limettensaft und Zuckersirup dazugeben.",
+      "Mit Kombucha auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/kombucha-vodka-highball.json"
+}

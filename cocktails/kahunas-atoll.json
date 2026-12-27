@@ -1,0 +1,28 @@
+{
+  "name": "Kahuna's Atoll",
+  "glass": "highball",
+  "color": "#de6c41",
+  "ingredients": [
+    { "id": "bourbon", "amount": 37.5, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, red vermouth, pineapple juice, grenadine, passion fruit syrup and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with 2 pineapple slices."
+    ],
+    "de": [
+      "Bourbon, roten Wermut, Ananassaft, Grenadine, Maracujasirup und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit 2 Ananasscheiben garnieren."
+    ]
+  },
+  "source": "https://cocktailvirgin.blogspot.com/2026/11/kahunas-atoll.html"
+}

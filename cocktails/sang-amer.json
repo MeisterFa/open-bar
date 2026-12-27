@@ -1,0 +1,26 @@
+{
+  "name": "Sang Amer",
+  "glass": "highball",
+  "color": "#f44f34",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 15, "unit": "ml" },
+    { "id": "aperol", "amount": 15, "unit": "ml" },
+    { "id": "blood-orange-juice", "amount": 45, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the white tequila, Campari, Aperol and blood orange juice with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with ice.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Weißen Tequila, Campari, Aperol und Blutorangensaft mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/sang-amer-tequila-aperitif-cocktail/"
+}

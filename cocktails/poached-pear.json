@@ -1,0 +1,28 @@
+{
+  "name": "Poached Pear",
+  "glass": "rocks",
+  "color": "#cb986c",
+  "ingredients": [
+    { "id": "tequila-reposado", "amount": 52.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 37.5, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "pear-liqueur", "amount": 22.5, "unit": "ml" },
+    { "id": "spiced-wine-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the spiced wine syrup in advance. The original recipe explains how.",
+      "Shake the reposado tequila, lime juice, agave syrup and pear liqueur with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Slowly pour in the spiced wine syrup so that it sinks to the bottom."
+    ],
+    "de": [
+      "Glühweinsirup vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Tequila Reposado, Limettensaft, Agavendicksaft und Birnenlikör mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Glühweinsirup langsam eingießen, sodass eine Schicht am Boden entsteht."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/poached-pear-cocktail/"
+}

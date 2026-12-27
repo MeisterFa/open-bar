@@ -1,0 +1,28 @@
+{
+  "name": "Blackberry Vanilla Mocktail",
+  "glass": "highball",
+  "color": "#d6d1bb",
+  "ingredients": [
+    { "id": "blackberry", "amount": 8, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 5, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the blackberries in the shaker.",
+      "Add the lemon juice, vanilla syrup and honey syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Brombeeren im Shaker zerdrücken.",
+      "Zitronensaft, Vanillesirup und Honigsirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://lafujimama.com/blackberry-vanilla-mocktail/"
+}

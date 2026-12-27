@@ -1,0 +1,20 @@
+{
+  "name": "Brass Monkey",
+  "glass": "rocks",
+  "color": "#dc8936",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "dark-rum", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the vodka, dark rum and orange juice and stir."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Wodka, dunklen Rum und Orangensaft dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/brass-monkey.json"
+}

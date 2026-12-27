@@ -1,0 +1,32 @@
+{
+  "name": "Spicy Grapefruit Margarita",
+  "glass": "rocks",
+  "color": "#f2c49d",
+  "ingredients": [
+    { "id": "chili-salt", "amount": 2, "unit": "g" },
+    { "id": "chili-slice", "amount": 1, "unit": "piece" },
+    { "id": "tequila-blanco", "amount": 50, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 75, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in chili lime salt.",
+      "Crush the chili slices in the shaker.",
+      "Add the white tequila, grapefruit juice, lime juice and agave syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Chili-Limetten-Salz tauchen.",
+      "Chilischeiben im Shaker zerdrücken.",
+      "Weißen Tequila, Grapefruitsaft, Limettensaft und Agavendicksaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/spicy-grapefruit-margarita.json"
+}

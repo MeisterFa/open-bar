@@ -1,0 +1,25 @@
+{
+  "name": "Orchard Swizzle",
+  "glass": "highball",
+  "color": "#deb064",
+  "ingredients": [
+    { "id": "alcohol-free-rum", "amount": 45, "unit": "ml" },
+    { "id": "apple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 15, "unit": "ml" },
+    { "id": "apple-slice", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with crushed ice. Pour in the alcohol-free rum, apple juice, lemon juice and cinnamon syrup and stir.",
+      "Garnish with an apple slice and a cinnamon stick."
+    ],
+    "de": [
+      "Ein hohes Glas mit Crushed Ice füllen. Alkoholfreien Rum, Apfelsaft, Zitronensaft und Zimtsirup dazugeben und umrühren.",
+      "Mit einer Apfelscheibe und einer Zimtstange garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/orchard-swizzle"
+}

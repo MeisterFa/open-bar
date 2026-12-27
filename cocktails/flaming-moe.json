@@ -1,0 +1,24 @@
+{
+  "name": "Flaming Moe",
+  "glass": "rocks",
+  "color": "#a7344c",
+  "ingredients": [
+    { "id": "brandy", "amount": 30, "unit": "ml" },
+    { "id": "peppermint-schnapps", "amount": 30, "unit": "ml" },
+    { "id": "sloe-gin", "amount": 30, "unit": "ml" },
+    { "id": "creme-de-mure", "amount": 30, "unit": "ml" },
+    { "id": "strawberry-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the brandy, peppermint schnapps, sloe gin, blackberry liqueur and strawberry juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled tumbler."
+    ],
+    "de": [
+      "Weinbrand, Pfefferminzschnaps, Sloe Gin, Brombeerlikör und Erdbeersaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen gekühlten Tumbler abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/flaming-moe.json"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Dirty Spritz",
+  "glass": "wine",
+  "color": "#fb8764",
+  "ingredients": [
+    { "id": "alcohol-free-aperitif", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "olive-brine", "amount": 15, "unit": "ml" },
+    { "id": "tonic-water", "amount": 90, "unit": "ml" },
+    { "id": "olive", "amount": 2, "unit": "piece" },
+    { "id": "thyme-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the alcohol-free bitter aperitif, lemon juice and olive brine.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with 2 green olives and a thyme sprig."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Alkoholfreien Bitter-Aperitif, Zitronensaft und Olivenlake dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit 2 grünen Oliven und einem Thymianzweig garnieren."
+    ]
+  },
+  "source": "https://blog.sectionyellow.com/mocktail-recipes/"
+}

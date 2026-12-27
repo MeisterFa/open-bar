@@ -1,0 +1,27 @@
+{
+  "name": "Ultima Palabra",
+  "glass": "coupe",
+  "color": "#dee28f",
+  "ingredients": [
+    { "id": "mezcal", "amount": 22.5, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "maraschino", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "thyme-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, green Chartreuse, maraschino liqueur, pineapple juice and lime juice with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Garnish with a thyme sprig."
+    ],
+    "de": [
+      "Mezcal, grüne Chartreuse, Maraschinolikör, Ananassaft und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit einem Thymianzweig garnieren."
+    ]
+  },
+  "source": "https://www.diffordsguide.com/cocktails/recipe/3663/ultima-palabra"
+}

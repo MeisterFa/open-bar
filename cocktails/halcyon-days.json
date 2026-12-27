@@ -1,0 +1,29 @@
+{
+  "name": "Halcyon Days",
+  "glass": "wine",
+  "color": "#f1d37e",
+  "ingredients": [
+    { "id": "ginger-slice", "amount": 3, "unit": "piece" },
+    { "id": "pineapple-juice", "amount": 35, "unit": "ml" },
+    { "id": "apple-cider-vinegar", "amount": 10, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 10, "unit": "ml" },
+    { "id": "ginger-ale", "amount": 100, "unit": "ml" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the ginger slices in the glass.",
+      "Fill the glass with crushed ice, add the pineapple juice, apple cider vinegar and honey syrup and stir.",
+      "Top up with ginger ale and stir gently.",
+      "Garnish with a pineapple slice."
+    ],
+    "de": [
+      "Ingwerscheiben im Glas zerdrücken.",
+      "Das Glas mit Crushed Ice füllen, Ananassaft, Apfelessig und Honigsirup dazugeben und umrühren.",
+      "Mit Ginger Ale auffüllen und kurz umrühren.",
+      "Mit einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

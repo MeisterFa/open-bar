@@ -1,0 +1,18 @@
+{
+  "name": "Ferrari",
+  "glass": "shot",
+  "color": "#ad3f2b",
+  "ingredients": [
+    { "id": "fernet-branca", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the Fernet-Branca and Campari into a shot glass."
+    ],
+    "de": [
+      "Fernet-Branca und Campari in ein Shotglas gießen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/ferrari/"
+}

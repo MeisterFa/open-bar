@@ -1,0 +1,28 @@
+{
+  "name": "Airmail",
+  "glass": "flute",
+  "color": "#ece9be",
+  "ingredients": [
+    { "id": "white-rum", "amount": 45, "unit": "ml" },
+    { "id": "champagne", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white rum, lime juice and honey syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled champagne flute.",
+      "Top up with champagne.",
+      "Garnish with a lime twist."
+    ],
+    "de": [
+      "Weißen Rum, Limettensaft und Honigsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Sektflöte abseihen.",
+      "Mit Champagner auffüllen.",
+      "Mit einer Limettenzeste garnieren."
+    ]
+  },
+  "source": "https://en.wikipedia.org/wiki/Airmail_(cocktail)"
+}

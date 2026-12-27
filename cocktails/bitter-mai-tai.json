@@ -1,0 +1,27 @@
+{
+  "name": "Bitter Mai Tai",
+  "glass": "rocks",
+  "color": "#f76f58",
+  "ingredients": [
+    { "id": "campari", "amount": 45, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 8, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Campari, Jamaican rum, Cointreau, almond syrup and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Campari, Jamaika-Rum, Cointreau, Mandelsirup und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/bitter-mai-tai-2/"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Basically a Salad",
+  "glass": "rocks",
+  "color": "#f3ad48",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 30, "unit": "ml" },
+    { "id": "turmeric-syrup", "amount": 15, "unit": "ml" },
+    { "id": "carrot-juice", "amount": 15, "unit": "ml" },
+    { "id": "orange-juice", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 45, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the turmeric syrup in advance. The original recipe explains how.",
+      "Shake the alcohol-free gin, turmeric syrup, carrot juice, orange juice and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Kurkumasirup vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Alkoholfreien Gin, Kurkumasirup, Karottensaft, Orangensaft und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/basically-a-salad/"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "The Swan Song Cocktail",
+  "glass": "coupe",
+  "color": "#e98e3a",
+  "ingredients": [
+    { "id": "cognac", "amount": 30, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 2, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cognac, apple brandy, orange juice and grenadine with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Cognac, Apfelbrand, Orangensaft und Grenadine mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/swan-song-cocktail.json"
+}

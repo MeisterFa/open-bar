@@ -1,0 +1,26 @@
+{
+  "name": "Sec Martini",
+  "glass": "martini",
+  "color": "#eb4940",
+  "ingredients": [
+    { "id": "alcohol-free-aperitif", "amount": 60, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 5, "unit": "ml" },
+    { "id": "salt", "amount": 0.2, "unit": "g" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the alcohol-free bitter aperitif, cranberry juice, lemon juice and salt with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled martini glass.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Alkoholfreien Bitter-Aperitif, Cranberrysaft, Zitronensaft und Salz mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein gekühltes Martiniglas abseihen.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.wilfredsdrinks.com/non-alcoholic-cocktails-mocktails"
+}

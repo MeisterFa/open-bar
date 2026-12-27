@@ -1,0 +1,26 @@
+{
+  "name": "Lavender Basil Lemonade",
+  "glass": "highball",
+  "color": "#ece5ce",
+  "soft": true,
+  "ingredients": [
+    { "id": "basil-leaf", "amount": 5, "unit": "piece" },
+    { "id": "lavender-syrup", "amount": 20, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "water", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the basil leaves in the glass.",
+      "Fill the glass with ice, add the lavender syrup and lemon juice and stir.",
+      "Top up with water and stir gently."
+    ],
+    "de": [
+      "Basilikumblätter im Glas leicht andrücken.",
+      "Das Glas mit Eis füllen, Lavendelsirup und Zitronensaft dazugeben und umrühren.",
+      "Mit Wasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/lavender-basil-lemonade.json"
+}

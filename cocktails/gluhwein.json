@@ -1,0 +1,23 @@
+{
+  "name": "Glühwein",
+  "glass": "mug",
+  "color": "#8a1a2e",
+  "ingredients": [
+    { "id": "red-wine", "amount": 190, "unit": "ml" },
+    { "id": "sugar", "amount": 6, "unit": "g" },
+    { "id": "clove", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 0.25, "unit": "piece" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Gently heat the red wine, sugar, cloves, cinnamon sticks and orange twists in a pot. Don't let it boil.",
+      "Leave it for 10 minutes, then strain into a mug."
+    ],
+    "de": [
+      "Rotwein, Zucker, Gewürznelken, Zimtstangen und Orangenzesten in einem Topf langsam erhitzen. Nicht kochen lassen.",
+      "10 Minuten ziehen lassen, dann in einen Becher abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/gluhwein.json"
+}

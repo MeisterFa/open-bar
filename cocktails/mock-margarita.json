@@ -1,0 +1,32 @@
+{
+  "name": "Mock Margarita",
+  "glass": "rocks",
+  "color": "#e6d796",
+  "ingredients": [
+    { "id": "salt", "amount": 2, "unit": "g" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 30, "unit": "ml" },
+    { "id": "saline-solution", "amount": 0.3, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 40, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in salt.",
+      "Shake the lime juice, lemon juice, agave syrup and salt solution with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Salz tauchen.",
+      "Limettensaft, Zitronensaft, Agavendicksaft und Salzlösung mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.diffordsguide.com/cocktails/recipe/2822/mock-margarita"
+}

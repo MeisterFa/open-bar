@@ -1,0 +1,27 @@
+{
+  "name": "Bloom No. 5",
+  "glass": "coupe",
+  "color": "#f5e8b1",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "ginger-syrup", "amount": 15, "unit": "ml" },
+    { "id": "suze", "amount": 7.5, "unit": "ml" },
+    { "id": "st-germain", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, lemon juice, ginger syrup, Suze and elderflower liqueur with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Weißen Tequila, Zitronensaft, Ingwersirup, Suze und Holunderblütenlikör mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/bloom-no-5-spring-cocktail/"
+}

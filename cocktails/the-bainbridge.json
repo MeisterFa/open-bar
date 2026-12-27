@@ -1,0 +1,29 @@
+{
+  "name": "The Bainbridge",
+  "glass": "coupe",
+  "color": "#b18155",
+  "ingredients": [
+    { "id": "orgeat-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 15, "unit": "ml" },
+    { "id": "amaro-di-angostura", "amount": 30, "unit": "ml" },
+    { "id": "brown-rum", "amount": 30, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the almond syrup, lime juice, pineapple juice, Amaro di Angostura and brown rum with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lime slice, mint and a cocktail cherry."
+    ],
+    "de": [
+      "Mandelsirup, Limettensaft, Ananassaft, Amaro di Angostura und braunen Rum mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Limettenscheibe, Minze und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://old.reddit.com/r/cocktails/comments/1xt98dv/the_bainbridge/"
+}

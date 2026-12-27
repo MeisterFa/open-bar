@@ -1,0 +1,27 @@
+{
+  "name": "Puebla York",
+  "glass": "coupe",
+  "color": "#79362e",
+  "ingredients": [
+    { "id": "mezcal", "amount": 37.5, "unit": "ml" },
+    { "id": "tequila-reposado", "amount": 22.5, "unit": "ml" },
+    { "id": "cynar", "amount": 15, "unit": "ml" },
+    { "id": "creme-de-cassis", "amount": 15, "unit": "ml" },
+    { "id": "mole-bitters", "amount": 0.5, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, reposado tequila, Cynar, crème de cassis and mole bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with 3 cocktail cherries."
+    ],
+    "de": [
+      "Mezcal, Tequila Reposado, Cynar, Crème de Cassis und Mole-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit 3 Cocktailkirschen garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/puebla-york-from-mixteca/"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Virgin Pineapple Daiquiri",
+  "glass": "coupe",
+  "color": "#ddb766",
+  "ingredients": [
+    { "id": "alcohol-free-rum", "amount": 45, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free rum, pineapple juice, lime juice and demerara syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Alkoholfreien Rum, Ananassaft, Limettensaft und Rohrzuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/pineapple-daiquiri"
+}

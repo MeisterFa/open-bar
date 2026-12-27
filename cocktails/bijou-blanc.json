@@ -1,0 +1,27 @@
+{
+  "name": "Bijou Blanc",
+  "glass": "rocks",
+  "color": "#cedc95",
+  "ingredients": [
+    { "id": "navy-strength-gin", "amount": 30, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 30, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 15, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 15, "unit": "ml" },
+    { "id": "salers", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the navy strength gin, green Chartreuse, dry vermouth, white vermouth and Salers with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Navy Strength Gin, grüne Chartreuse, trockenen Wermut, weißen Wermut und Salers mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/bijou-blanc/"
+}

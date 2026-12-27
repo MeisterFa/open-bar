@@ -1,0 +1,26 @@
+{
+  "name": "Arsenic and Old Lace",
+  "glass": "coupe",
+  "color": "#c6bed9",
+  "ingredients": [
+    { "id": "gin", "amount": 60, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "creme-de-violette", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, dry vermouth, crème de violette and orange bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Gin, trockenen Wermut, Veilchenlikör und Orangen-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/arsenic-and-old-lace/"
+}

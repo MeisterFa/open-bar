@@ -1,0 +1,26 @@
+{
+  "name": "Paper Airplane",
+  "glass": "coupe",
+  "color": "#f3a461",
+  "ingredients": [
+    { "id": "mezcal", "amount": 22.5, "unit": "ml" },
+    { "id": "triple-sec", "amount": 22.5, "unit": "ml" },
+    { "id": "aperol", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, triple sec, Aperol and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lime twist."
+    ],
+    "de": [
+      "Mezcal, Triple Sec, Aperol und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Limettenzeste garnieren."
+    ]
+  },
+  "source": "https://www.ilegalmezcal.com/paper-airplane/"
+}

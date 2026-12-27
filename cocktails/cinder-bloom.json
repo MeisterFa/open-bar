@@ -1,0 +1,29 @@
+{
+  "name": "Cinder Bloom",
+  "glass": "rocks",
+  "color": "#f2925b",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "aperol", "amount": 15, "unit": "ml" },
+    { "id": "passoa", "amount": 15, "unit": "ml" },
+    { "id": "chili-slice", "amount": 4, "unit": "piece" },
+    { "id": "demerara-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the white tequila, lemon juice, Aperol, Passoã, chili slices, demerara syrup and orange bitters with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with a grapefruit slice."
+    ],
+    "de": [
+      "Weißen Tequila, Zitronensaft, Aperol, Passoã, Chilischeiben, Rohrzuckersirup und Orangen-Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einer Grapefruitscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/cinder-bloom-tequila-cocktail-with-passion-fruit-and-peppers/"
+}

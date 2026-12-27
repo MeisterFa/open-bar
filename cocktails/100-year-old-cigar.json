@@ -1,0 +1,27 @@
+{
+  "name": "100 Year Old Cigar",
+  "glass": "coupe",
+  "color": "#945d2a",
+  "ingredients": [
+    { "id": "absinthe", "amount": 2.5, "unit": "ml" },
+    { "id": "brown-rum", "amount": 50, "unit": "ml" },
+    { "id": "benedictine", "amount": 15, "unit": "ml" },
+    { "id": "cynar", "amount": 15, "unit": "ml" },
+    { "id": "islay-scotch-whiskey", "amount": 5, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Swirl the absinthe around the glass, then pour out what is left.",
+      "Stir the brown rum, Bénédictine, Cynar, Islay Scotch whisky and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Das Glas mit Absinth ausschwenken und den Rest ausgießen.",
+      "Braunen Rum, Bénédictine, Cynar, Islay Scotch Whisky und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/100-year-old-cigar/data.json"
+}

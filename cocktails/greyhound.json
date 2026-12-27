@@ -1,0 +1,19 @@
+{
+  "name": "Greyhound",
+  "glass": "highball",
+  "color": "#fcac8f",
+  "ingredients": [
+    { "id": "vodka", "amount": 50, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka and grapefruit juice and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka und Grapefruitsaft dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/greyhound.json"
+}

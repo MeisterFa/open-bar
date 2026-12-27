@@ -1,0 +1,26 @@
+{
+  "name": "The Cozy Blanket",
+  "glass": "rocks",
+  "color": "#c95e5d",
+  "ingredients": [
+    { "id": "alcohol-free-tequila", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 15, "unit": "ml" },
+    { "id": "pomegranate-juice", "amount": 15, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free tequila alternative, lime juice, cinnamon syrup and pomegranate juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Alkoholfreie Tequila-Alternative, Limettensaft, Zimtsirup und Granatapfelsaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/the-cozy-blanket"
+}

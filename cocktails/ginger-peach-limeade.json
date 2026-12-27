@@ -1,0 +1,25 @@
+{
+  "name": "Ginger Peach Limeade",
+  "glass": "highball",
+  "color": "#e8e9c2",
+  "soft": true,
+  "ingredients": [
+    { "id": "peach-slice", "amount": 6, "unit": "piece" },
+    { "id": "ginger-slice", "amount": 1, "unit": "piece" },
+    { "id": "lime-juice", "amount": 40, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 45, "unit": "ml" },
+    { "id": "water", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the peach slices, ginger slices, lime juice, sugar syrup and water with a handful of ice until smooth.",
+      "Pour into a chilled tall glass."
+    ],
+    "de": [
+      "Pfirsichspalten, Ingwerscheiben, Limettensaft, Zuckersirup und Wasser mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes hohes Glas gießen."
+    ]
+  },
+  "source": "https://www.thelittleepicurean.com/2014/06/ginger-peach-limeade.html"
+}

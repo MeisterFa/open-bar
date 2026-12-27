@@ -1,0 +1,26 @@
+{
+  "name": "Illegal",
+  "glass": "coupe",
+  "color": "#e7e8bf",
+  "classic": true,
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "white-rum", "amount": 15, "unit": "ml" },
+    { "id": "falernum", "amount": 15, "unit": "ml" },
+    { "id": "maraschino", "amount": 5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the mezcal, white rum, falernum, maraschino liqueur, lime juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Mezcal, weißen Rum, Falernum, Maraschinolikör, Limettensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/illegal/"
+}

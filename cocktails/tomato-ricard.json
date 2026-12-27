@@ -1,0 +1,20 @@
+{
+  "name": "Tomato Ricard",
+  "glass": "highball",
+  "color": "#ebcdaf",
+  "ingredients": [
+    { "id": "pastis", "amount": 20, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 2, "unit": "ml" },
+    { "id": "water", "amount": 135, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the pastis, grenadine and water and stir."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Pastis, Grenadine und Wasser dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/tomato-ricard.json"
+}

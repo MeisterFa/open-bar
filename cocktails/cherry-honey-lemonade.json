@@ -1,0 +1,26 @@
+{
+  "name": "Fizzy Cherry Honey Lemonade",
+  "glass": "highball",
+  "color": "#e3ceb9",
+  "soft": true,
+  "ingredients": [
+    { "id": "cherry", "amount": 8, "unit": "piece" },
+    { "id": "honey-syrup", "amount": 25, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cherries in the glass.",
+      "Fill the glass with ice, add the honey syrup and lemon juice and stir.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Kirschen im Glas zerdrücken.",
+      "Das Glas mit Eis füllen, Honigsirup und Zitronensaft dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/kaotickrunch/fresh-cherry-honey-fizzy-lemonade"
+}

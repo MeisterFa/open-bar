@@ -1,0 +1,30 @@
+{
+  "name": "Caramel Apple Pie Mocktail",
+  "glass": "highball",
+  "color": "#e2be61",
+  "ingredients": [
+    { "id": "brown-sugar", "amount": 4, "unit": "g" },
+    { "id": "apple-juice", "amount": 200, "unit": "ml" },
+    { "id": "caramel-syrup", "amount": 17.5, "unit": "ml" },
+    { "id": "cinnamon-powder", "amount": 0.5, "unit": "g" },
+    { "id": "soda-water", "amount": 100, "unit": "ml" },
+    { "id": "apple-slice", "amount": 2, "unit": "piece" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lemon and dip it in brown sugar.",
+      "Fill a tall glass with ice. Pour in the apple juice, caramel syrup and ground cinnamon.",
+      "Top up with soda water and stir gently.",
+      "Garnish with 2 apple slices and a rosemary sprig."
+    ],
+    "de": [
+      "Den Glasrand mit Zitrone befeuchten und in braunen Zucker tauchen.",
+      "Ein hohes Glas mit Eis füllen. Apfelsaft, Karamellsirup und gemahlenen Zimt dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit 2 Apfelscheiben und einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://merryabouttown.com/caramel-apple-pie-mocktail/"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Prime Inspector",
+  "glass": "rocks",
+  "color": "#7e3f26",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "amaro-averna", "amount": 30, "unit": "ml" },
+    { "id": "punt-e-mes", "amount": 30, "unit": "ml" },
+    { "id": "peychauds-bitters", "amount": 1, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the apple brandy, Averna, Punt e Mes and Peychaud's bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist and a cocktail cherry."
+    ],
+    "de": [
+      "Apfelbrand, Averna, Punt e Mes und Peychaud's Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/prime-inspector"
+}

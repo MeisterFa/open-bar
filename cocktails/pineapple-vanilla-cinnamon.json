@@ -1,0 +1,24 @@
+{
+  "name": "Pineapple Vanilla Cinnamon Mocktail",
+  "glass": "highball",
+  "color": "#f4de8a",
+  "ingredients": [
+    { "id": "cinnamon-syrup", "amount": 20, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 10, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 120, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the cinnamon syrup, vanilla syrup, lemon juice and pineapple juice.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Zimtsirup, Vanillesirup, Zitronensaft und Ananassaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/cheerfulsips/pineapple-vanilla-cinnamon-mocktail"
+}

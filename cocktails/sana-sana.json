@@ -1,0 +1,31 @@
+{
+  "name": "Sana Sana",
+  "glass": "highball",
+  "color": "#edb149",
+  "ingredients": [
+    { "id": "navy-strength-gin", "amount": 45, "unit": "ml" },
+    { "id": "mango-puree", "amount": 22.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "garlic-falernum", "amount": 7.5, "unit": "ml" },
+    { "id": "demerara-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "allspice-dram", "amount": 5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "edible-flower", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the garlic falernum in advance. The original recipe explains how.",
+      "Stir the navy strength gin, mango purée, lime juice, garlic falernum, demerara syrup and allspice dram with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with crushed ice.",
+      "Garnish with mint and an edible flower."
+    ],
+    "de": [
+      "Knoblauch-Falernum vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Navy Strength Gin, Mangopüree, Limettensaft, Knoblauch-Falernum, Rohrzuckersirup und Pimentlikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Crushed Ice abseihen.",
+      "Mit Minze und einer essbaren Blüte garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/sana-sana/"
+}

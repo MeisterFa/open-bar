@@ -1,0 +1,26 @@
+{
+  "name": "Blended Blue Hawaiian Mocktail",
+  "glass": "wine",
+  "color": "#aecfa6",
+  "ingredients": [
+    { "id": "pineapple", "amount": 110, "unit": "g" },
+    { "id": "coconut-water", "amount": 40, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "blue-curacao-syrup", "amount": 10, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the pineapple, coconut water, honey syrup, vanilla syrup, lemon juice, lime juice and blue curaçao syrup with a handful of ice until smooth.",
+      "Pour into a chilled wine glass."
+    ],
+    "de": [
+      "Ananas, Kokoswasser, Honigsirup, Vanillesirup, Zitronensaft, Limettensaft und Blue-Curaçao-Sirup mit einer Handvoll Eis fein mixen.",
+      "In ein gekühltes Weinglas gießen."
+    ]
+  },
+  "source": "https://thefeedfeed.com/gretas.tiny.kitchen/blended-blue-hawaiian-mocktail"
+}

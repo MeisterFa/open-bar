@@ -1,0 +1,27 @@
+{
+  "name": "Bahama Mama",
+  "glass": "highball",
+  "color": "#e99260",
+  "ingredients": [
+    { "id": "jamaican-rum", "amount": 30, "unit": "ml" },
+    { "id": "overproof-rum", "amount": 22.5, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "coconut-syrup", "amount": 15, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orange-curacao", "amount": 7.5, "unit": "ml" },
+    { "id": "creme-de-banane", "amount": 37.5, "unit": "ml" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the Jamaican rum, overproof rum, pineapple juice, lemon juice, coconut syrup, grenadine, orange curaçao and banana liqueur with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with crushed ice."
+    ],
+    "de": [
+      "Jamaika-Rum, Overproof-Rum, Ananassaft, Zitronensaft, Kokossirup, Grenadine, Orange Curaçao und Bananenlikör mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Crushed Ice abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/bahama-mama/"
+}

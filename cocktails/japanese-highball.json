@@ -1,0 +1,24 @@
+{
+  "name": "Japanese Highball",
+  "glass": "highball",
+  "color": "#e7d7b8",
+  "ingredients": [
+    { "id": "japanese-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the Japanese whisky.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Japanischen Whisky dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/japanese-highball.json"
+}

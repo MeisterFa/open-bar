@@ -1,0 +1,26 @@
+{
+  "name": "Trash Can",
+  "glass": "highball",
+  "color": "#afc68a",
+  "ingredients": [
+    { "id": "gin", "amount": 15, "unit": "ml" },
+    { "id": "vodka", "amount": 15, "unit": "ml" },
+    { "id": "triple-sec", "amount": 15, "unit": "ml" },
+    { "id": "white-rum", "amount": 15, "unit": "ml" },
+    { "id": "blue-curacao", "amount": 15, "unit": "ml" },
+    { "id": "peach-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "energy-drink", "amount": 200, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the gin, vodka, triple sec, white rum, blue curaçao and peach liqueur.",
+      "Top up with energy drink and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Gin, Wodka, Triple Sec, weißen Rum, Blue Curaçao und Pfirsichlikör dazugeben.",
+      "Mit Energydrink auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/trash-can.json"
+}

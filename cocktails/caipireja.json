@@ -1,0 +1,25 @@
+{
+  "name": "Caipireja",
+  "glass": "rocks",
+  "color": "#efbe55",
+  "ingredients": [
+    { "id": "lemon", "amount": 0.5, "unit": "piece" },
+    { "id": "sugar", "amount": 12, "unit": "g" },
+    { "id": "vodka", "amount": 40, "unit": "ml" },
+    { "id": "beer", "amount": 110, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the lemon pieces and sugar in the glass.",
+      "Fill the glass with crushed ice, add the vodka and stir.",
+      "Top up with beer and stir gently."
+    ],
+    "de": [
+      "Zitronenstücke und Zucker im Glas zerdrücken.",
+      "Das Glas mit Crushed Ice füllen, Wodka dazugeben und umrühren.",
+      "Mit Bier auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/caipireja.json"
+}

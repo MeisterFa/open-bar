@@ -1,0 +1,23 @@
+{
+  "name": "Angel Face",
+  "glass": "coupe",
+  "color": "#e4ad6d",
+  "classic": true,
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "apricot-brandy", "amount": 30, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, apricot brandy and apple brandy with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Gin, Apricot Brandy und Apfelbrand mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://iba-world.com/angel-face/"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Killer Cocktail",
+  "glass": "rocks",
+  "color": "#ee915b",
+  "ingredients": [
+    { "id": "amaretto", "amount": 45, "unit": "ml" },
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 10, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 10, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the amaretto, gin, Campari, passion fruit syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Amaretto, Gin, Campari, Maracujasirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/killer-cocktail/data.json"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Cucumber Quencher",
+  "glass": "highball",
+  "color": "#eaebc7",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 10, "unit": "piece" },
+    { "id": "thyme-sprig", "amount": 1, "unit": "piece" },
+    { "id": "agave-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "cucumber-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 60, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "For the juice, blend a piece of cucumber and press it through a fine sieve.",
+      "Gently press the mint leaves and thyme sprigs in the shaker.",
+      "Add the agave syrup, cucumber juice and lemon juice and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a cucumber slice."
+    ],
+    "de": [
+      "Für den Saft ein Stück Gurke mixen und durch ein feines Sieb drücken.",
+      "Minzblätter und Thymianzweige im Shaker leicht andrücken.",
+      "Agavendicksaft, Gurkensaft und Zitronensaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Gurkenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

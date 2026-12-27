@@ -1,0 +1,30 @@
+{
+  "name": "Breakfast Margarita",
+  "glass": "rocks",
+  "color": "#e7d59f",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 52.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "grand-marnier", "amount": 15, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "marmalade", "amount": 8, "unit": "g" },
+    { "id": "chili-salt", "amount": 2, "unit": "g" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in chili lime salt.",
+      "Shake the white tequila, lime juice, Grand Marnier, agave syrup and orange marmalade with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Chili-Limetten-Salz tauchen.",
+      "Weißen Tequila, Limettensaft, Grand Marnier, Agavendicksaft und Orangenmarmelade mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/breakfast-margarita/"
+}

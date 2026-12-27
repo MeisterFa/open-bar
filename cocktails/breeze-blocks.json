@@ -1,0 +1,23 @@
+{
+  "name": "Breeze Blocks",
+  "glass": "rocks",
+  "color": "#d56d65",
+  "ingredients": [
+    { "id": "alcohol-free-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "raspberry-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free whiskey, lime juice, raspberry syrup and almond syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Alkoholfreien Whiskey, Limettensaft, Himbeersirup und Mandelsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/breeze-blocks"
+}

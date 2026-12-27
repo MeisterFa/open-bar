@@ -1,0 +1,27 @@
+{
+  "name": "Mango Iced Tea",
+  "glass": "highball",
+  "color": "#cf8739",
+  "soft": true,
+  "ingredients": [
+    { "id": "mango", "amount": 80, "unit": "g" },
+    { "id": "tea", "amount": 180, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 5, "unit": "ml" },
+    { "id": "sugar", "amount": 5, "unit": "g" },
+    { "id": "mint-leaf", "amount": 4, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the mango, cold tea, lemon juice and sugar until smooth.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Mango, kalten Tee, Zitronensaft und Zucker fein mixen.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/mango-iced-tea.json"
+}

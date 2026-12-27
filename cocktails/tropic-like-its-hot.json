@@ -1,0 +1,27 @@
+{
+  "name": "Tropic Like It’s Hot",
+  "glass": "wine",
+  "color": "#e06560",
+  "ingredients": [
+    { "id": "pineapple-juice", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "raspberry-syrup", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "raspberry", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pineapple juice, lemon juice, raspberry syrup and grapefruit juice with plenty of ice for about 15 seconds.",
+      "Strain into a wine glass filled with ice.",
+      "Garnish with a raspberry and mint."
+    ],
+    "de": [
+      "Ananassaft, Zitronensaft, Himbeersirup und Grapefruitsaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Weinglas mit Eis abseihen.",
+      "Mit einer Himbeere und Minze garnieren."
+    ]
+  },
+  "source": "https://sunset.com/food-wine/wine-pairings/mocktail-recipes"
+}

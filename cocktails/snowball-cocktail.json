@@ -1,0 +1,25 @@
+{
+  "name": "Snowball",
+  "glass": "highball",
+  "color": "#f5d977",
+  "ingredients": [
+    { "id": "advocaat", "amount": 50, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 50, "unit": "ml" },
+    { "id": "soda-water", "amount": 50, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the egg liqueur.",
+      "Top up with lemon-lime soda and soda water and stir gently.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Eierlikör dazugeben.",
+      "Mit Zitronenlimonade und Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/snowball-cocktail.json"
+}

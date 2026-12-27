@@ -1,0 +1,28 @@
+{
+  "name": "Maple Clementine Fizz",
+  "glass": "highball",
+  "color": "#e47348",
+  "ingredients": [
+    { "id": "pomegranate-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "maple-syrup", "amount": 15, "unit": "ml" },
+    { "id": "orange-soda", "amount": 90, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pomegranate juice, lemon juice and maple syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with orange soda and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Granatapfelsaft, Zitronensaft und Ahornsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Orangenlimonade auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/thats.thespirits/maple-clementine-fizz"
+}

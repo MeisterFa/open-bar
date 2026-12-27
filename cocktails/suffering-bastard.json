@@ -1,0 +1,31 @@
+{
+  "name": "Suffering Bastard",
+  "glass": "highball",
+  "color": "#e0bb77",
+  "classic": true,
+  "ingredients": [
+    { "id": "cognac", "amount": 30, "unit": "ml" },
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 130, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cognac, gin, lime juice and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with an orange slice and mint."
+    ],
+    "de": [
+      "Cognac, Gin, Limettensaft und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit einer Orangenscheibe und Minze garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/suffering-bastard/"
+}

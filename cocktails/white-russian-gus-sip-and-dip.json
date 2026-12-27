@@ -1,0 +1,28 @@
+{
+  "name": "White Russian (Gus’ Sip and Dip)",
+  "glass": "rocks",
+  "color": "#8d6a53",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "cold-brew-coffee", "amount": 15, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "cream", "amount": 50, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Lightly whip the cream.",
+      "Shake the vodka, coffee liqueur, cold brew coffee and vanilla syrup with plenty of ice.",
+      "Fill a chilled tumbler with ice and pour in the cream.",
+      "Slowly strain the coffee mixture on top so that two layers form."
+    ],
+    "de": [
+      "Sahne leicht anschlagen.",
+      "Wodka, Kaffeelikör, Cold-Brew-Kaffee und Vanillesirup mit viel Eis schütteln.",
+      "Einen gekühlten Tumbler mit Eis füllen und die Sahne hineingeben.",
+      "Die Kaffeemischung langsam darüber abseihen, sodass zwei Schichten entstehen."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/white-russian-cocktail-gus-sip-and-dip/"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Apples All the Way Down",
+  "glass": "highball",
+  "color": "#e4754f",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "apple-cider", "amount": 120, "unit": "ml" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the apple brandy, grenadine, lemon juice and Angostura bitters.",
+      "Top up with apple cider and stir gently.",
+      "Garnish with a rosemary sprig."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Apfelbrand, Grenadine, Zitronensaft und Angostura Bitters dazugeben.",
+      "Mit Cidre auffüllen und kurz umrühren.",
+      "Mit einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://www.liberandcompany.com/collections/recipes/products/apples-all-the-way-down"
+}

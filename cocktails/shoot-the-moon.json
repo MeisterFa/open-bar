@@ -1,0 +1,27 @@
+{
+  "name": "Shoot the Moon",
+  "glass": "rocks",
+  "color": "#dfd2c1",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "pear-brandy", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "grapefruit-bitters", "amount": 2, "unit": "ml" },
+    { "id": "cinnamon-powder", "amount": 0.2, "unit": "g" },
+    { "id": "pear-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, pear brandy, cinnamon syrup and grapefruit bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a little ground cinnamon and a pear slice."
+    ],
+    "de": [
+      "Gin, Birnenbrand, Zimtsirup und Grapefruit-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit etwas gemahlenem Zimt und einer Birnenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/shoot-the-moon/"
+}

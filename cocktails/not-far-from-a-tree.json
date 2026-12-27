@@ -1,0 +1,28 @@
+{
+  "name": "Not Far From A Tree",
+  "glass": "rocks",
+  "color": "#e5d58d",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 17, "unit": "piece" },
+    { "id": "yellow-chartreuse", "amount": 30, "unit": "ml" },
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "pear-liqueur", "amount": 60, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "pear-slice", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mint leaves, yellow Chartreuse, apple brandy, pear liqueur, sugar syrup and lime juice with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with 3 pear slices and mint."
+    ],
+    "de": [
+      "Minzblätter, gelbe Chartreuse, Apfelbrand, Birnenlikör, Zuckersirup und Limettensaft mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit 3 Birnenscheiben und Minze garnieren."
+    ]
+  },
+  "source": "https://www.grouchy-bartender.com/cocktails/grenadya-swizzle-xkh3g"
+}

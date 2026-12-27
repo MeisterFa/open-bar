@@ -1,0 +1,25 @@
+{
+  "name": "Pousse Café",
+  "glass": "shot",
+  "color": "#955541",
+  "ingredients": [
+    { "id": "grenadine-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "creme-de-cacao-dark", "amount": 7.5, "unit": "ml" },
+    { "id": "creme-de-menthe", "amount": 7.5, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 7.5, "unit": "ml" },
+    { "id": "cognac", "amount": 7.5, "unit": "ml" },
+    { "id": "absinthe", "amount": 7.5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Slowly pour the grenadine, dark crème de cacao, crème de menthe, green Chartreuse, cognac and absinthe into a shot glass one after the other, over the back of a spoon, so that layers form.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Grenadine, dunkle Crème de Cacao, Pfefferminzlikör, grüne Chartreuse, Cognac und Absinth nacheinander langsam über einen Löffelrücken in ein Shotglas gießen, sodass Schichten entstehen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/pousse-cafe/data.json"
+}

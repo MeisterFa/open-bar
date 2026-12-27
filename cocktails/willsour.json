@@ -1,0 +1,23 @@
+{
+  "name": "Willsour",
+  "glass": "highball",
+  "color": "#f4eec0",
+  "ingredients": [
+    { "id": "pear-brandy", "amount": 60, "unit": "ml" },
+    { "id": "st-germain", "amount": 7.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pear brandy, elderflower liqueur, sugar syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice."
+    ],
+    "de": [
+      "Birnenbrand, Holunderblütenlikör, Zuckersirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/willsour/data.json"
+}

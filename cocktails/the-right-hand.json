@@ -1,0 +1,26 @@
+{
+  "name": "The Right Hand",
+  "glass": "coupe",
+  "color": "#e75a3c",
+  "ingredients": [
+    { "id": "brown-rum", "amount": 52.5, "unit": "ml" },
+    { "id": "red-vermouth", "amount": 22.5, "unit": "ml" },
+    { "id": "campari", "amount": 22.5, "unit": "ml" },
+    { "id": "angostura-cocoa-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the brown rum, red vermouth, Campari and cocoa bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a coupe glass filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Braunen Rum, roten Wermut, Campari und Kakao-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine Cocktailschale mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/the-right-hand/"
+}

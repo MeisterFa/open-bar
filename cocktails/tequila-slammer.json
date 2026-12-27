@@ -1,0 +1,20 @@
+{
+  "name": "Tequila Slammer",
+  "glass": "rocks",
+  "color": "#f3e8cf",
+  "ingredients": [
+    { "id": "tequila", "amount": 45, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 45, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the tequila into a chilled tumbler.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Tequila in einen gekühlten Tumbler gießen.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/tequila-slammer.json"
+}

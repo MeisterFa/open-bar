@@ -1,0 +1,30 @@
+{
+  "name": "Green Tea Arnold Palmer",
+  "glass": "highball",
+  "color": "#f0ecc6",
+  "soft": true,
+  "ingredients": [
+    { "id": "green-tea", "amount": 250, "unit": "ml" },
+    { "id": "sugar", "amount": 25, "unit": "g" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "salt", "amount": 0.3, "unit": "g" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, steep jasmine green tea in cold water for an hour. Rub the lemon peel with the sugar and salt and let it stand for an hour too. It is easiest to make enough for all drinks at once.",
+      "Warm the lemon sugar with a little of the tea until it has dissolved. Strain, let it cool and mix with the rest of the tea and the lemon juice.",
+      "Pour into a tall glass filled with ice.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Vorher grünen Jasmintee eine Stunde in kaltem Wasser ziehen lassen. Zitronenschale mit Zucker und Salz verreiben und ebenfalls eine Stunde stehen lassen. Am einfachsten gleich für alle Drinks auf einmal ansetzen.",
+      "Den Zitronenzucker mit etwas Tee erwärmen, bis er sich gelöst hat. Abseihen, abkühlen lassen und mit dem restlichen Tee und dem Zitronensaft mischen.",
+      "In ein hohes Glas mit Eis gießen.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.bonappetit.com/gallery/best-mocktail-recipes"
+}

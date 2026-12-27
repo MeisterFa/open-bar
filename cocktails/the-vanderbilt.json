@@ -1,0 +1,22 @@
+{
+  "name": "The Vanderbilt",
+  "glass": "rocks",
+  "color": "#ce8a3e",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 45, "unit": "ml" },
+    { "id": "gran-classico-bitter", "amount": 30, "unit": "ml" },
+    { "id": "pear-liqueur", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the apple brandy, Gran Classico Bitter and pear liqueur with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Apfelbrand, Gran Classico Bitter und Birnenlikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/the-vanderbilt/data.json"
+}

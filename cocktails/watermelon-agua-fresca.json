@@ -1,0 +1,24 @@
+{
+  "name": "Watermelon Agua Fresca",
+  "glass": "highball",
+  "color": "#f1615e",
+  "soft": true,
+  "ingredients": [
+    { "id": "melon", "amount": 200, "unit": "g" },
+    { "id": "sugar", "amount": 12, "unit": "g" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 4, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the watermelon, sugar, lime juice and mint leaves until smooth.",
+      "Strain through a fine sieve into a tall glass filled with ice."
+    ],
+    "de": [
+      "Wassermelone, Zucker, Limettensaft und Minzblätter fein mixen.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/watermelon-agua-fresca.json"
+}

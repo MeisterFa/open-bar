@@ -1,0 +1,23 @@
+{
+  "name": "Mulled Cider",
+  "glass": "mug",
+  "color": "#eac867",
+  "ingredients": [
+    { "id": "apple-cider", "amount": 250, "unit": "ml" },
+    { "id": "brown-sugar", "amount": 2, "unit": "g" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "star-anise", "amount": 0.25, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 0.25, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Gently heat the apple cider, brown sugar, orange slices, star anise and cinnamon sticks in a pot. Don't let it boil.",
+      "Leave it for 10 minutes, then strain into a mug."
+    ],
+    "de": [
+      "Cidre, braunen Zucker, Orangenscheiben, Sternanis und Zimtstangen in einem Topf langsam erhitzen. Nicht kochen lassen.",
+      "10 Minuten ziehen lassen, dann in einen Becher abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/mulled-apple-crumble-cider.json"
+}

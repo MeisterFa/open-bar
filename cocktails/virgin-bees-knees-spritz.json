@@ -1,0 +1,27 @@
+{
+  "name": "Virgin Bee’s Knees Spritz",
+  "glass": "rocks",
+  "color": "#f1edc9",
+  "ingredients": [
+    { "id": "honey-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "rosemary-sprig", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "In advance, warm the honey syrup with a rosemary sprig, let it stand for 30 minutes and take the sprig out.",
+      "Fill a tumbler with ice. Pour in the rosemary honey syrup and lemon juice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a rosemary sprig."
+    ],
+    "de": [
+      "Vorher den Honigsirup mit einem Rosmarinzweig erwärmen, 30 Minuten ziehen lassen und den Zweig herausnehmen.",
+      "Einen Tumbler mit Eis füllen. Rosmarin-Honigsirup und Zitronensaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://www.foodbanjo.com/bees-knees-mocktail/"
+}

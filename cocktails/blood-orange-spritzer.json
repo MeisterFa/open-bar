@@ -1,0 +1,28 @@
+{
+  "name": "Blood Orange Spritzer",
+  "glass": "wine",
+  "color": "#e85038",
+  "soft": true,
+  "ingredients": [
+    { "id": "blood-orange-juice", "amount": 90, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 90, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "mint-leaf", "amount": 3, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the blood orange juice, honey syrup and lemon juice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with an orange slice and mint."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Blutorangensaft, Honigsirup und Zitronensaft dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Orangenscheibe und Minze garnieren."
+    ]
+  },
+  "source": "https://flavorfulife.com/blood-orange-spritzer/"
+}

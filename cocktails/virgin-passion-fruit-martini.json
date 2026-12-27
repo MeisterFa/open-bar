@@ -1,0 +1,25 @@
+{
+  "name": "Virgin Passion Fruit Martini",
+  "glass": "coupe",
+  "color": "#f4bd4d",
+  "ingredients": [
+    { "id": "passionfruit-juice", "amount": 40, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "alcohol-free-sparkling-wine", "amount": 40, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the passion fruit juice, vanilla syrup and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Serve the alcohol-free sparkling wine in a small glass next to it."
+    ],
+    "de": [
+      "Maracujasaft, Vanillesirup und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Den alkoholfreien Sekt in einem kleinen Glas dazu servieren."
+    ]
+  },
+  "source": "https://www.cocktaildreams.de/cooldrinks/cocktailrezept.virgin-pornstar-martini.8128.html"
+}

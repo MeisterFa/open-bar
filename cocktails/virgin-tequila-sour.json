@@ -1,0 +1,28 @@
+{
+  "name": "Virgin Tequila Sour",
+  "glass": "coupe",
+  "color": "#efeabc",
+  "ingredients": [
+    { "id": "alcohol-free-tequila", "amount": 60, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "aquafaba", "amount": 20, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free tequila alternative, lemon juice, lime juice, sugar syrup and aquafaba hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lime slice and a cocktail cherry."
+    ],
+    "de": [
+      "Alkoholfreie Tequila-Alternative, Zitronensaft, Limettensaft, Zuckersirup und Aquafaba ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Limettenscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/tequila-sour"
+}

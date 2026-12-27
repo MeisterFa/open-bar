@@ -1,0 +1,26 @@
+{
+  "name": "Moment in the Sun",
+  "glass": "rocks",
+  "color": "#ebd094",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the apple brandy, mezcal, honey syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Apfelbrand, Mezcal, Honigsirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/moment-in-the-sun-apple-brandy-cocktail/"
+}

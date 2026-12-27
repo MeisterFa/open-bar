@@ -1,0 +1,25 @@
+{
+  "name": "Passion Fruit Ginger Mocktail",
+  "glass": "coupe",
+  "color": "#edbb5b",
+  "ingredients": [
+    { "id": "passionfruit-puree", "amount": 20, "unit": "ml" },
+    { "id": "coconut-water", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "ginger-beer", "amount": 90, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the passion fruit purée, coconut water and lime juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Top up with ginger beer and stir gently."
+    ],
+    "de": [
+      "Maracujapüree, Kokoswasser und Limettensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://thefeedfeed.com/thesocialsipper/passionfruit-ginger-mocktail"
+}

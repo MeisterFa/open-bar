@@ -1,0 +1,21 @@
+{
+  "name": "Miš Maš",
+  "glass": "wine",
+  "color": "#c15936",
+  "ingredients": [
+    { "id": "orange-soda", "amount": 200, "unit": "ml" },
+    { "id": "red-wine", "amount": 100, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a wine glass with ice. Pour in the orange soda.",
+      "Slowly pour the red wine over the back of a spoon so that it floats on top."
+    ],
+    "de": [
+      "Ein Weinglas mit Eis füllen. Orangenlimonade dazugeben.",
+      "Rotwein langsam über einen Löffelrücken gießen, sodass eine Schicht obenauf entsteht."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/mis-mas/data.json"
+}

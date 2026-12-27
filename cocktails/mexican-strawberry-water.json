@@ -1,0 +1,27 @@
+{
+  "name": "Strawberry Water",
+  "glass": "highball",
+  "color": "#ecbcb2",
+  "soft": true,
+  "ingredients": [
+    { "id": "strawberry", "amount": 5, "unit": "piece" },
+    { "id": "sugar", "amount": 20, "unit": "g" },
+    { "id": "water", "amount": 200, "unit": "ml" },
+    { "id": "lime-juice", "amount": 5, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 4, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Blend the strawberries, sugar, water and lime juice until smooth.",
+      "Strain through a fine sieve into a tall glass filled with ice.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Erdbeeren, Zucker, Wasser und Limettensaft fein mixen.",
+      "Durch ein feines Sieb in ein hohes Glas mit Eis gießen.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/mexican-strawberry-water.json"
+}

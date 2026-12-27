@@ -1,0 +1,24 @@
+{
+  "name": "Paradiesvogel",
+  "glass": "highball",
+  "color": "#86b36b",
+  "soft": true,
+  "ingredients": [
+    { "id": "orange-juice", "amount": 140, "unit": "ml" },
+    { "id": "blue-curacao-syrup", "amount": 20, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 20, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 20, "unit": "ml" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the orange juice, blue curaçao syrup, almond syrup and lemon juice with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice."
+    ],
+    "de": [
+      "Orangensaft, Blue-Curaçao-Sirup, Mandelsirup und Zitronensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen."
+    ]
+  },
+  "source": "https://www.landratsamt-roth.de/uwao-api/web/files/bypath/Subportal%20-%20KJR/Service/Service%20-%20Verleih/Cocktails_ohne_Alkohol_BzgA.pdf"
+}

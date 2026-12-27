@@ -1,0 +1,27 @@
+{
+  "name": "Dragon's Breath Mojito",
+  "glass": "highball",
+  "color": "#e8eac2",
+  "ingredients": [
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "chili-slice", "amount": 2, "unit": "piece" },
+    { "id": "white-rum", "amount": 60, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the chili slices in the glass. Add the mint leaves and press gently.",
+      "Fill the glass with crushed ice, add the white rum, lime juice and sugar syrup and stir.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Chilischeiben im Glas zerdrücken. Minzblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Crushed Ice füllen, weißen Rum, Limettensaft und Zuckersirup dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/dragons-breath-mojito.json"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Verte Chaud",
+  "glass": "mug",
+  "color": "#805437",
+  "ingredients": [
+    { "id": "green-chartreuse", "amount": 45, "unit": "ml" },
+    { "id": "hot-chocolate", "amount": 180, "unit": "ml" },
+    { "id": "cream", "amount": 25, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Prepare the hot chocolate and pour it into a warmed mug.",
+      "Stir in the green Chartreuse.",
+      "Lightly whip the cream and spoon it on top."
+    ],
+    "de": [
+      "Heiße Schokolade zubereiten und in einen vorgewärmten Becher gießen.",
+      "Grüne Chartreuse einrühren.",
+      "Sahne leicht anschlagen und vorsichtig obenauf geben."
+    ]
+  },
+  "source": "https://tuxedono2.com/verte-chaud-cocktail-recipe"
+}

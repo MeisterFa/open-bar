@@ -1,0 +1,28 @@
+{
+  "name": "Bramble",
+  "glass": "rocks",
+  "color": "#945c6a",
+  "classic": true,
+  "ingredients": [
+    { "id": "gin", "amount": 50, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 25, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 12, "unit": "ml" },
+    { "id": "creme-de-mure", "amount": 15, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "blackberry", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, lemon juice, sugar syrup and blackberry liqueur with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice.",
+      "Garnish with a lemon slice and 2 blackberries."
+    ],
+    "de": [
+      "Gin, Zitronensaft, Zuckersirup und Brombeerlikör mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen.",
+      "Mit einer Zitronenscheibe und 2 Brombeeren garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/bramble/"
+}

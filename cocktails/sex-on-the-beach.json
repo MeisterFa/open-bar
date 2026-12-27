@@ -1,0 +1,25 @@
+{
+  "name": "Sex on the Beach",
+  "glass": "highball",
+  "color": "#d94a3e",
+  "classic": true,
+  "ingredients": [
+    { "id": "vodka", "amount": 40, "unit": "ml" },
+    { "id": "peach-liqueur", "amount": 20, "unit": "ml" },
+    { "id": "orange-juice", "amount": 40, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 40, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka, peach liqueur, orange juice and cranberry juice and stir.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka, Pfirsichlikör, Orangensaft und Cranberrysaft dazugeben und umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/sex-on-the-beach/"
+}

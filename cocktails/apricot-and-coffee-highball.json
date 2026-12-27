@@ -1,0 +1,29 @@
+{
+  "name": "Apricot and Coffee Highball",
+  "glass": "highball",
+  "color": "#c09667",
+  "ingredients": [
+    { "id": "scotch-whiskey", "amount": 45, "unit": "ml" },
+    { "id": "islay-scotch-whiskey", "amount": 15, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 7.5, "unit": "ml" },
+    { "id": "apricot-liqueur", "amount": 7.5, "unit": "ml" },
+    { "id": "tonic-water", "amount": 105, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Scotch whisky, Islay Scotch whisky, coffee liqueur and apricot liqueur with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Scotch Whisky, Islay Scotch Whisky, Kaffeelikör und Aprikosenlikör mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/apricot-and-coffee-highball/"
+}

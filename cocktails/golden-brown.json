@@ -1,0 +1,26 @@
+{
+  "name": "Golden Brown",
+  "glass": "coupe",
+  "color": "#613b24",
+  "ingredients": [
+    { "id": "gin", "amount": 40, "unit": "ml" },
+    { "id": "coffee-liqueur", "amount": 50, "unit": "ml" },
+    { "id": "espresso", "amount": 50, "unit": "ml" },
+    { "id": "orange-juice", "amount": 10, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the gin, coffee liqueur, espresso and orange juice with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Gin, Kaffeelikör, Espresso und Orangensaft mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/golden-brown.json"
+}

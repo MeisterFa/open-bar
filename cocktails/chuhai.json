@@ -1,0 +1,23 @@
+{
+  "name": "Chuhai",
+  "glass": "highball",
+  "color": "#efedd1",
+  "ingredients": [
+    { "id": "shochu", "amount": 60, "unit": "ml" },
+    { "id": "yuzu-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the shochu, yuzu juice and sugar syrup.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Shochu, Yuzusaft und Zuckersirup dazugeben.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/chuhai.json"
+}

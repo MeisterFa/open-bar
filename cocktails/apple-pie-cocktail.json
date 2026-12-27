@@ -1,0 +1,26 @@
+{
+  "name": "Apple Pie Cocktail",
+  "glass": "rocks",
+  "color": "#e7c26d",
+  "ingredients": [
+    { "id": "vanilla-vodka", "amount": 30, "unit": "ml" },
+    { "id": "cinnamon-whisky", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "cardamom-bitters", "amount": 1, "unit": "ml" },
+    { "id": "apple-cider", "amount": 120, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vanilla vodka, cinnamon whisky liqueur, lemon juice and cardamom bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Top up with apple cider and stir gently."
+    ],
+    "de": [
+      "Vanille-Wodka, Zimt-Whiskylikör, Zitronensaft und Kardamom-Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit Cidre auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/apple-pie-cocktail.json"
+}

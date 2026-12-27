@@ -1,0 +1,26 @@
+{
+  "name": "Alexander",
+  "glass": "coupe",
+  "color": "#855d45",
+  "classic": true,
+  "ingredients": [
+    { "id": "cognac", "amount": 30, "unit": "ml" },
+    { "id": "creme-de-cacao-dark", "amount": 30, "unit": "ml" },
+    { "id": "cream", "amount": 30, "unit": "ml" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the cognac, dark crème de cacao and cream with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a little ground nutmeg."
+    ],
+    "de": [
+      "Cognac, dunkle Crème de Cacao und Sahne mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/alexander/"
+}

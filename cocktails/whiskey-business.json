@@ -1,0 +1,27 @@
+{
+  "name": "Whiskey Business",
+  "glass": "rocks",
+  "color": "#bd6c3d",
+  "ingredients": [
+    { "id": "rye-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "ancho-reyes", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-syrup", "amount": 15, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the rye whiskey, Ancho Reyes, lemon juice, cinnamon syrup and Angostura bitters with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Rye Whiskey, Ancho Reyes, Zitronensaft, Zimtsirup und Angostura Bitters mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/whiskey-business/"
+}

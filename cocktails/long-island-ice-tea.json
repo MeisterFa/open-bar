@@ -1,0 +1,31 @@
+{
+  "name": "Long Island Ice Tea",
+  "glass": "highball",
+  "color": "#593520",
+  "classic": true,
+  "ingredients": [
+    { "id": "vodka", "amount": 15, "unit": "ml" },
+    { "id": "tequila-blanco", "amount": 15, "unit": "ml" },
+    { "id": "white-rum", "amount": 15, "unit": "ml" },
+    { "id": "gin", "amount": 15, "unit": "ml" },
+    { "id": "cointreau", "amount": 15, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 20, "unit": "ml" },
+    { "id": "cola", "amount": 90, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka, white tequila, white rum, gin, Cointreau, lemon juice and sugar syrup.",
+      "Top up with cola and stir gently.",
+      "Garnish with a lemon slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka, weißen Tequila, weißen Rum, Gin, Cointreau, Zitronensaft und Zuckersirup dazugeben.",
+      "Mit Cola auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/long-island-ice-tea/"
+}

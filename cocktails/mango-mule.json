@@ -1,0 +1,31 @@
+{
+  "name": "Mango Mule",
+  "glass": "mug",
+  "color": "#f5bd51",
+  "ingredients": [
+    { "id": "ginger-beer", "amount": 45, "unit": "ml" },
+    { "id": "cucumber-slice", "amount": 5, "unit": "piece" },
+    { "id": "honey-syrup", "amount": 30, "unit": "ml" },
+    { "id": "mango-puree", "amount": 45, "unit": "ml" },
+    { "id": "lime-juice", "amount": 45, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cucumber slices in the shaker.",
+      "Add the honey syrup, mango purée and lime juice and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a mug filled with ice.",
+      "Top up with ginger beer and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Gurkenscheiben im Shaker zerdrücken.",
+      "Honigsirup, Mangopüree und Limettensaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Becher mit Eis gießen.",
+      "Mit Ginger Beer auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "http://againstallgrain.com/"
+}

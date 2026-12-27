@@ -1,0 +1,17 @@
+{
+  "name": "Rumple Minze Shot",
+  "glass": "shot",
+  "color": "#eeefdd",
+  "ingredients": [
+    { "id": "peppermint-schnapps", "amount": 45, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the peppermint schnapps into a shot glass."
+    ],
+    "de": [
+      "Pfefferminzschnaps in ein Shotglas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/rumple-minze-shot.json"
+}

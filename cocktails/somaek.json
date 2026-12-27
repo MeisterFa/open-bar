@@ -1,0 +1,20 @@
+{
+  "name": "Somaek",
+  "glass": "highball",
+  "color": "#efb946",
+  "ingredients": [
+    { "id": "soju", "amount": 25, "unit": "ml" },
+    { "id": "beer", "amount": 245, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the soju into a chilled tall glass.",
+      "Top up with beer and stir gently."
+    ],
+    "de": [
+      "Soju in ein gekühltes hohes Glas gießen.",
+      "Mit Bier auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/somaek.json"
+}

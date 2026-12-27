@@ -1,0 +1,26 @@
+{
+  "name": "Bamboo",
+  "glass": "coupe",
+  "color": "#eee3c7",
+  "ingredients": [
+    { "id": "fino", "amount": 45, "unit": "ml" },
+    { "id": "dry-vermouth", "amount": 45, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 2, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the fino sherry, dry vermouth, Angostura bitters and orange bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled coupe glass.",
+      "Garnish with a lemon twist."
+    ],
+    "de": [
+      "Fino-Sherry, trockenen Wermut, Angostura Bitters und Orangen-Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Cocktailschale abseihen.",
+      "Mit einer Zitronenzeste garnieren."
+    ]
+  },
+  "source": "https://old.reddit.com/r/cocktails/comments/1yf7tof/advent_of_cocktails_2026_december_7_bamboo/"
+}

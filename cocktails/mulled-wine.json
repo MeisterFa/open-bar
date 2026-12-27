@@ -1,0 +1,30 @@
+{
+  "name": "Mulled Wine",
+  "glass": "mug",
+  "color": "#f4cd92",
+  "ingredients": [
+    { "id": "white-wine", "amount": 166.7, "unit": "ml" },
+    { "id": "orange-juice", "amount": 15, "unit": "ml" },
+    { "id": "clove", "amount": 1.17, "unit": "piece" },
+    { "id": "star-anise", "amount": 0.17, "unit": "piece" },
+    { "id": "sugar", "amount": 8.3, "unit": "g" },
+    { "id": "brandy", "amount": 10, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "cinnamon-stick", "amount": 1, "unit": "piece" }
+  ],
+  "steps": {
+    "en": [
+      "Best made in a pot for many guests. The amounts are for one mug.",
+      "Slowly heat everything except the sugar and brandy in a pot. Don't let it boil.",
+      "Stir in the sugar until it dissolves, then add the brandy.",
+      "Strain into a mug."
+    ],
+    "de": [
+      "Am besten in einem Topf für viele Gäste zubereiten. Die Mengen gelten für einen Becher.",
+      "Alles außer Zucker und Weinbrand in einem Topf langsam erhitzen. Nicht kochen lassen.",
+      "Zucker einrühren, bis er sich auflöst, dann den Weinbrand dazugeben.",
+      "In einen Becher abseihen."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/zhqrbx/gl%C3%BChwein_traditional_german_mulled_wine/"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Poseidon",
+  "glass": "rocks",
+  "color": "#7b4424",
+  "ingredients": [
+    { "id": "mezcal", "amount": 30, "unit": "ml" },
+    { "id": "cynar", "amount": 22.5, "unit": "ml" },
+    { "id": "white-rum", "amount": 15, "unit": "ml" },
+    { "id": "dry-curacao", "amount": 15, "unit": "ml" },
+    { "id": "punt-e-mes", "amount": 7.5, "unit": "ml" },
+    { "id": "orange-bitters", "amount": 2, "unit": "ml" },
+    { "id": "saline-solution", "amount": 2, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "olive", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the mezcal, Cynar, white rum, dry curaçao, Punt e Mes, orange bitters and salt solution with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon twist and a green olive."
+    ],
+    "de": [
+      "Mezcal, Cynar, weißen Rum, Dry Curaçao, Punt e Mes, Orangen-Bitters und Salzlösung mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenzeste und einer grünen Olive garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/poseidon/"
+}

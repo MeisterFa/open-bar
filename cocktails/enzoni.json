@@ -1,0 +1,28 @@
+{
+  "name": "Enzoni",
+  "glass": "rocks",
+  "color": "#fc6652",
+  "ingredients": [
+    { "id": "gin", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "grape", "amount": 7, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the grapes in the shaker.",
+      "Add the gin, Campari, lemon juice and sugar syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled tumbler.",
+      "Garnish with 2 grapes."
+    ],
+    "de": [
+      "Weintrauben im Shaker zerdrücken.",
+      "Gin, Campari, Zitronensaft und Zuckersirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen gekühlten Tumbler gießen.",
+      "Mit 2 Weintrauben garnieren."
+    ]
+  },
+  "source": "https://www.reddit.com/r/cocktails/comments/10cogce/enzoni/"
+}

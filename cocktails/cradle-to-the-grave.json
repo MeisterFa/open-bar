@@ -1,0 +1,27 @@
+{
+  "name": "Cradle to The Grave",
+  "glass": "coupe",
+  "color": "#8c5328",
+  "ingredients": [
+    { "id": "brown-rum", "amount": 45, "unit": "ml" },
+    { "id": "cynar", "amount": 15, "unit": "ml" },
+    { "id": "oloroso", "amount": 15, "unit": "ml" },
+    { "id": "allspice-dram", "amount": 7.5, "unit": "ml" },
+    { "id": "saline-solution", "amount": 0.2, "unit": "ml" },
+    { "id": "nutmeg", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the brown rum, Cynar, oloroso sherry, allspice dram and salt solution with ice for about 30 seconds, until very cold.",
+      "Strain into a coupe glass filled with ice.",
+      "Garnish with a little ground nutmeg."
+    ],
+    "de": [
+      "Braunen Rum, Cynar, Oloroso-Sherry, Pimentlikör und Salzlösung mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine Cocktailschale mit Eis abseihen.",
+      "Mit etwas gemahlener Muskatnuss garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/cradle-to-the-grave/"
+}

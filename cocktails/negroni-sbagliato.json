@@ -1,0 +1,25 @@
+{
+  "name": "Negroni Sbagliato",
+  "glass": "rocks",
+  "color": "#ee503d",
+  "ingredients": [
+    { "id": "red-vermouth", "amount": 30, "unit": "ml" },
+    { "id": "campari", "amount": 30, "unit": "ml" },
+    { "id": "prosecco", "amount": 30, "unit": "ml" },
+    { "id": "orange-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 100, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with ice. Pour in the red vermouth and Campari.",
+      "Top up with prosecco and stir gently.",
+      "Garnish with an orange slice."
+    ],
+    "de": [
+      "Einen Tumbler mit Eis füllen. Roten Wermut und Campari dazugeben.",
+      "Mit Prosecco auffüllen und kurz umrühren.",
+      "Mit einer Orangenscheibe garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/negroni-sbagliato/"
+}

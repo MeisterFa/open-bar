@@ -1,0 +1,23 @@
+{
+  "name": "Nuclear Daiquiri",
+  "glass": "coupe",
+  "color": "#d5d07e",
+  "ingredients": [
+    { "id": "overproof-rum", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "green-chartreuse", "amount": 22.5, "unit": "ml" },
+    { "id": "falernum", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the overproof rum, lime juice, green Chartreuse and falernum with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Overproof-Rum, Limettensaft, grüne Chartreuse und Falernum mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/nuclear-daiquiri/"
+}

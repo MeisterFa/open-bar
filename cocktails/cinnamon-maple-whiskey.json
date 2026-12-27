@@ -1,0 +1,23 @@
+{
+  "name": "Cinnamon Maple Whiskey Sour",
+  "glass": "rocks",
+  "color": "#deb471",
+  "ingredients": [
+    { "id": "bourbon", "amount": 45, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "maple-syrup", "amount": 15, "unit": "ml" },
+    { "id": "cinnamon-powder", "amount": 0.2, "unit": "g" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the bourbon, lemon juice, maple syrup and ground cinnamon with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Bourbon, Zitronensaft, Ahornsirup und gemahlenen Zimt mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/cinnamon-maple-whiskey.json"
+}

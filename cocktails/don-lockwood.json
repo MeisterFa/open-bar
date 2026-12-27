@@ -1,0 +1,24 @@
+{
+  "name": "Don Lockwood",
+  "glass": "rocks",
+  "color": "#cf9652",
+  "ingredients": [
+    { "id": "bourbon", "amount": 30, "unit": "ml" },
+    { "id": "islay-scotch-whiskey", "amount": 30, "unit": "ml" },
+    { "id": "maple-syrup", "amount": 10, "unit": "ml" },
+    { "id": "angostura-cocoa-bitters", "amount": 2, "unit": "ml" },
+    { "id": "angostura-aromatic-bitters", "amount": 1, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the bourbon, Islay Scotch whisky, maple syrup, cocoa bitters and Angostura bitters with ice for about 30 seconds, until very cold.",
+      "Strain into a tumbler filled with ice."
+    ],
+    "de": [
+      "Bourbon, Islay Scotch Whisky, Ahornsirup, Kakao-Bitters und Angostura Bitters mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In einen Tumbler mit Eis abseihen."
+    ]
+  },
+  "source": "https://stevethebartender.com.au/don-lockwood-cocktail-recipe/"
+}

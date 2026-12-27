@@ -1,0 +1,27 @@
+{
+  "name": "Amaretto Sour (Jeffrey Morgenthaler)",
+  "glass": "rocks",
+  "color": "#d19457",
+  "ingredients": [
+    { "id": "amaretto", "amount": 45, "unit": "ml" },
+    { "id": "cask-proof-whiskey", "amount": 22.5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 5, "unit": "ml" },
+    { "id": "lemon-twist", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 2, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the amaretto, cask-proof whiskey, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a lemon twist and 2 cocktail cherries."
+    ],
+    "de": [
+      "Amaretto, Whiskey in Fassstärke, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Zitronenzeste und 2 Cocktailkirschen garnieren."
+    ]
+  },
+  "source": "https://jeffreymorgenthaler.com/i-make-the-best-amaretto-sour-in-the-world/"
+}

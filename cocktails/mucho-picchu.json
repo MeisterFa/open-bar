@@ -1,0 +1,26 @@
+{
+  "name": "Mucho Picchu",
+  "glass": "flute",
+  "color": "#f6d4bd",
+  "ingredients": [
+    { "id": "pisco", "amount": 45, "unit": "ml" },
+    { "id": "maraschino", "amount": 7.5, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "grapefruit-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the pisco, maraschino liqueur, grapefruit juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled champagne flute.",
+      "Garnish with a grapefruit twist."
+    ],
+    "de": [
+      "Pisco, Maraschinolikör, Grapefruitsaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Sektflöte abseihen.",
+      "Mit einer Grapefruitzeste garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/mucho-picchu/data.json"
+}

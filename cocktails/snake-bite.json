@@ -1,0 +1,21 @@
+{
+  "name": "Snake Bite",
+  "glass": "highball",
+  "color": "#d49d45",
+  "ingredients": [
+    { "id": "creme-de-cassis", "amount": 15, "unit": "ml" },
+    { "id": "apple-cider", "amount": 210, "unit": "ml" },
+    { "id": "beer", "amount": 240, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the crème de cassis and apple cider into a chilled tall glass.",
+      "Top up with beer and stir gently."
+    ],
+    "de": [
+      "Crème de Cassis und Cidre in ein gekühltes hohes Glas gießen.",
+      "Mit Bier auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/snake-bite.json"
+}

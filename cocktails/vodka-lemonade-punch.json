@@ -1,0 +1,24 @@
+{
+  "name": "Vodka Lemonade Punch",
+  "glass": "highball",
+  "color": "#db8a88",
+  "ingredients": [
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "coconut-rum", "amount": 10, "unit": "ml" },
+    { "id": "cranberry-juice", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 15, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 200, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the vodka, coconut rum, cranberry juice and lime juice.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Wodka, Kokoslikör mit Rum, Cranberrysaft und Limettensaft dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/vodka-lemonade-punch.json"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Polar Bear",
+  "glass": "rocks",
+  "color": "#f0eedc",
+  "ingredients": [
+    { "id": "creme-de-cacao-white", "amount": 30, "unit": "ml" },
+    { "id": "peppermint-schnapps", "amount": 30, "unit": "ml" },
+    { "id": "ice", "amount": 180, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tumbler with crushed ice. Pour in the white crème de cacao and peppermint schnapps and stir."
+    ],
+    "de": [
+      "Einen Tumbler mit Crushed Ice füllen. Weiße Crème de Cacao und Pfefferminzschnaps dazugeben und umrühren."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/polar-bear.json"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Strawberry Basil Fields",
+  "glass": "rocks",
+  "color": "#e54e58",
+  "ingredients": [
+    { "id": "basil-leaf", "amount": 4, "unit": "piece" },
+    { "id": "alcohol-free-gin", "amount": 45, "unit": "ml" },
+    { "id": "strawberry-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Gently press the basil leaves in the shaker.",
+      "Add the alcohol-free gin, strawberry syrup and lemon juice and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a tumbler filled with ice."
+    ],
+    "de": [
+      "Basilikumblätter im Shaker leicht andrücken.",
+      "Alkoholfreien Gin, Erdbeersirup und Zitronensaft dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in einen Tumbler mit Eis gießen."
+    ]
+  },
+  "source": "https://www.ritualzeroproof.com/blogs/cocktails/strawberry-basil-fields"
+}

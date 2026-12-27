@@ -1,0 +1,23 @@
+{
+  "name": "Peach Ring Shot",
+  "glass": "shot",
+  "color": "#f4ecc6",
+  "ingredients": [
+    { "id": "peach-liqueur", "amount": 30, "unit": "ml" },
+    { "id": "vodka", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 15, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ice", "amount": 60, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the peach liqueur, vodka, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a shot glass."
+    ],
+    "de": [
+      "Pfirsichlikör, Wodka, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein Shotglas abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/peach-ring-shot.json"
+}

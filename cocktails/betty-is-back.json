@@ -1,0 +1,28 @@
+{
+  "name": "Betty Is Back",
+  "glass": "flute",
+  "color": "#f9b883",
+  "ingredients": [
+    { "id": "aperol", "amount": 15, "unit": "ml" },
+    { "id": "st-germain", "amount": 5, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 5, "unit": "ml" },
+    { "id": "champagne", "amount": 105, "unit": "ml" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the Aperol, elderflower liqueur and lemon juice with ice for about 30 seconds, until very cold.",
+      "Strain into a chilled champagne flute.",
+      "Top up with champagne.",
+      "Garnish with a cocktail cherry."
+    ],
+    "de": [
+      "Aperol, Holunderblütenlikör und Zitronensaft mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In eine gekühlte Sektflöte abseihen.",
+      "Mit Champagner auffüllen.",
+      "Mit einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/the-connaught-bar-betty-is-back/"
+}

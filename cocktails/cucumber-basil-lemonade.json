@@ -1,0 +1,27 @@
+{
+  "name": "Cucumber Basil Lemonade",
+  "glass": "highball",
+  "color": "#eeedc8",
+  "soft": true,
+  "ingredients": [
+    { "id": "cucumber-slice", "amount": 6, "unit": "piece" },
+    { "id": "basil-leaf", "amount": 2, "unit": "piece" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "honey-syrup", "amount": 12.5, "unit": "ml" },
+    { "id": "soda-water", "amount": 150, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the cucumber slices in the glass. Add the basil leaves and press gently.",
+      "Fill the glass with ice, add the lemon juice and honey syrup and stir.",
+      "Top up with soda water and stir gently."
+    ],
+    "de": [
+      "Gurkenscheiben im Glas zerdrücken. Basilikumblätter dazugeben und leicht andrücken.",
+      "Das Glas mit Eis füllen, Zitronensaft und Honigsirup dazugeben und umrühren.",
+      "Mit Sodawasser auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://apt2bbakingco.com/home/sparkling-cucumber-basil-lemonade-kale-and-caramel-cookbook"
+}

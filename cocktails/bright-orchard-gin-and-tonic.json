@@ -1,0 +1,29 @@
+{
+  "name": "Bright Orchard Gin and Tonic",
+  "glass": "highball",
+  "color": "#ede7c1",
+  "ingredients": [
+    { "id": "gin", "amount": 25, "unit": "ml" },
+    { "id": "apple-juice", "amount": 20, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 10, "unit": "ml" },
+    { "id": "tonic-water", "amount": 150, "unit": "ml" },
+    { "id": "apple-slice", "amount": 1, "unit": "piece" },
+    { "id": "rosemary-sprig", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Stir the gin, apple juice and lemon juice with ice for about 30 seconds, until very cold.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with an apple slice and a rosemary sprig."
+    ],
+    "de": [
+      "Gin, Apfelsaft und Zitronensaft mit Eis etwa 30 Sekunden rühren, bis alles sehr kalt ist.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Apfelscheibe und einem Rosmarinzweig garnieren."
+    ]
+  },
+  "source": "https://downtondistillery.com/blogs/cocktails/bright-orchard-gin-and-tonic-gin-cocktail"
+}

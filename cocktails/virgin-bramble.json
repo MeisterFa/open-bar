@@ -1,0 +1,28 @@
+{
+  "name": "Virgin Bramble",
+  "glass": "rocks",
+  "color": "#cfc4a7",
+  "ingredients": [
+    { "id": "blackberry", "amount": 6, "unit": "piece" },
+    { "id": "alcohol-free-gin", "amount": 50, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 30, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 15, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 300, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Press 5 blackberries through a fine sieve and keep the juice.",
+      "Shake the alcohol-free gin, lemon juice and sugar syrup with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with crushed ice and pour the blackberry juice over the top.",
+      "Garnish with the last blackberry and a lemon slice."
+    ],
+    "de": [
+      "5 Brombeeren durch ein feines Sieb drücken und den Saft auffangen.",
+      "Alkoholfreien Gin, Zitronensaft und Zuckersirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Crushed Ice abseihen und den Brombeersaft darübergießen.",
+      "Mit der letzten Brombeere und einer Zitronenscheibe garnieren."
+    ]
+  },
+  "source": "https://www.thecuriousdrinker.com/blogs/cocktail-recipes/the-best-mocktail-recipes"
+}

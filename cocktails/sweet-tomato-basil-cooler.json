@@ -1,0 +1,27 @@
+{
+  "name": "Sweet Tomato Basil Cooler",
+  "glass": "highball",
+  "color": "#b85b4b",
+  "ingredients": [
+    { "id": "tomato", "amount": 75, "unit": "g" },
+    { "id": "basil-leaf", "amount": 3, "unit": "piece" },
+    { "id": "sugar", "amount": 30, "unit": "g" },
+    { "id": "balsamic-vinegar", "amount": 20, "unit": "ml" },
+    { "id": "salt", "amount": 0.5, "unit": "g" },
+    { "id": "soda-water", "amount": 180, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "The day before, chop the tomatoes and mix them with the sugar, basil and salt. Leave in the fridge overnight.",
+      "Press through a fine sieve and stir the balsamic vinegar into the juice.",
+      "Fill a tall glass with ice, pour in the tomato juice and top up with soda water. Stir gently."
+    ],
+    "de": [
+      "Am Vortag Tomaten klein schneiden und mit Zucker, Basilikum und Salz mischen. Über Nacht in den Kühlschrank stellen.",
+      "Durch ein feines Sieb drücken und den Balsamico in den Saft rühren.",
+      "Ein hohes Glas mit Eis füllen, den Tomatensaft dazugeben und mit Sodawasser auffüllen. Kurz umrühren."
+    ]
+  },
+  "source": "https://www.foodnetwork.com/recipes/food-network-kitchen/sweet-tomato-basil-cooler-12741429"
+}

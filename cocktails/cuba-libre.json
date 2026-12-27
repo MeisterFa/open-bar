@@ -1,0 +1,26 @@
+{
+  "name": "Cuba Libre",
+  "glass": "highball",
+  "color": "#4e2915",
+  "classic": true,
+  "ingredients": [
+    { "id": "white-rum", "amount": 50, "unit": "ml" },
+    { "id": "cola", "amount": 120, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "lime-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the white rum and lime juice.",
+      "Top up with cola and stir gently.",
+      "Garnish with a lime slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Weißen Rum und Limettensaft dazugeben.",
+      "Mit Cola auffüllen und kurz umrühren.",
+      "Mit einer Limettenscheibe garnieren."
+    ]
+  },
+  "source": "https://iba-world.com/cuba-libre/"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "151 Rum Shot",
+  "glass": "shot",
+  "color": "#e2a94b",
+  "ingredients": [
+    { "id": "overproof-rum", "amount": 30, "unit": "ml" }
+  ],
+  "steps": {
+    "en": [
+      "Pour the overproof rum into a shot glass."
+    ],
+    "de": [
+      "Overproof-Rum in ein Shotglas gießen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/151-rum-shot.json"
+}

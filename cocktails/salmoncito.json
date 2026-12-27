@@ -1,0 +1,27 @@
+{
+  "name": "Salmoncito",
+  "glass": "highball",
+  "color": "#f49689",
+  "ingredients": [
+    { "id": "gin", "amount": 45, "unit": "ml" },
+    { "id": "campari", "amount": 10, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 10, "unit": "ml" },
+    { "id": "tonic-water", "amount": 120, "unit": "ml" },
+    { "id": "grapefruit-twist", "amount": 1, "unit": "piece" },
+    { "id": "grapefruit-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the gin, Campari and grapefruit juice.",
+      "Top up with tonic water and stir gently.",
+      "Garnish with a grapefruit twist and a grapefruit slice."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Gin, Campari und Grapefruitsaft dazugeben.",
+      "Mit Tonic Water auffüllen und kurz umrühren.",
+      "Mit einer Grapefruitzeste und einer Grapefruitscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/salmoncito/"
+}

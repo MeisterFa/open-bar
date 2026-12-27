@@ -1,0 +1,23 @@
+{
+  "name": "Virgin Blue Lagoon",
+  "glass": "highball",
+  "color": "#42afe8",
+  "soft": true,
+  "ingredients": [
+    { "id": "blue-curacao-syrup", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 10, "unit": "ml" },
+    { "id": "lemon-soda", "amount": 100, "unit": "ml" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Fill a tall glass with ice. Pour in the blue curaçao syrup and lime juice.",
+      "Top up with lemon-lime soda and stir gently."
+    ],
+    "de": [
+      "Ein hohes Glas mit Eis füllen. Blue-Curaçao-Sirup und Limettensaft dazugeben.",
+      "Mit Zitronenlimonade auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://www.cocktaildreams.de/cooldrinks/cocktailrezept.blue-lagoon-alkoholfrei.7330.html"
+}

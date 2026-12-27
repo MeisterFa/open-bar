@@ -1,0 +1,27 @@
+{
+  "name": "Classic Bubbly",
+  "glass": "flute",
+  "color": "#c02240",
+  "ingredients": [
+    { "id": "raspberry", "amount": 4, "unit": "piece" },
+    { "id": "pomegranate-juice", "amount": 60, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 10, "unit": "ml" },
+    { "id": "soda-water", "amount": 60, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Crush the raspberries in the shaker.",
+      "Add the pomegranate juice and vanilla syrup and shake with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled champagne flute.",
+      "Top up with soda water."
+    ],
+    "de": [
+      "Himbeeren im Shaker zerdrücken.",
+      "Granatapfelsaft und Vanillesirup dazugeben und mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Sektflöte gießen.",
+      "Mit Sodawasser auffüllen."
+    ]
+  },
+  "source": "https://www.themanual.com/food-and-drink/best-mocktail-recipes/"
+}

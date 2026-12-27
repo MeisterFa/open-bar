@@ -1,0 +1,24 @@
+{
+  "name": "Across the Pacific",
+  "glass": "coupe",
+  "color": "#aa855c",
+  "ingredients": [
+    { "id": "brown-rum", "amount": 30, "unit": "ml" },
+    { "id": "jamaican-rum", "amount": 15, "unit": "ml" },
+    { "id": "amaro-averna", "amount": 15, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orgeat-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the brown rum, Jamaican rum, Averna, lime juice and almond syrup with plenty of ice for about 15 seconds.",
+      "Strain into a chilled coupe glass."
+    ],
+    "de": [
+      "Braunen Rum, Jamaika-Rum, Averna, Limettensaft und Mandelsirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In eine gekühlte Cocktailschale abseihen."
+    ]
+  },
+  "source": "https://github.com/alfg/opendrinks/blob/master/src/recipes/across-the-pacific.json"
+}

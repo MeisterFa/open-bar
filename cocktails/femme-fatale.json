@@ -1,0 +1,27 @@
+{
+  "name": "Femme Fatale",
+  "glass": "coupe",
+  "color": "#efd281",
+  "ingredients": [
+    { "id": "vodka", "amount": 37.5, "unit": "ml" },
+    { "id": "lime-juice", "amount": 30, "unit": "ml" },
+    { "id": "falernum", "amount": 22.5, "unit": "ml" },
+    { "id": "sparkling-wine", "amount": 30, "unit": "ml" },
+    { "id": "passionfruit-syrup", "amount": 22.5, "unit": "ml" },
+    { "id": "vanilla-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "ice", "amount": 120, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the vodka, lime juice, falernum, passion fruit syrup and vanilla syrup with plenty of ice for about 15 seconds.",
+      "Strain through a fine sieve into a chilled coupe glass.",
+      "Top up with sparkling wine and stir gently."
+    ],
+    "de": [
+      "Wodka, Limettensaft, Falernum, Maracujasirup und Vanillesirup mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "Durch ein feines Sieb in eine gekühlte Cocktailschale gießen.",
+      "Mit Sekt auffüllen und kurz umrühren."
+    ]
+  },
+  "source": "https://imbibemagazine.com/recipe/femme-fatale-pornstar-martini/"
+}

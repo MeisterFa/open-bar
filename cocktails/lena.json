@@ -1,0 +1,32 @@
+{
+  "name": "Leña",
+  "glass": "rocks",
+  "color": "#e2c77f",
+  "ingredients": [
+    { "id": "tequila-blanco", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "mezcal", "amount": 15, "unit": "ml" },
+    { "id": "gentian-liqueur", "amount": 15, "unit": "ml" },
+    { "id": "agave-syrup", "amount": 15, "unit": "ml" },
+    { "id": "ancho-reyes", "amount": 7.5, "unit": "ml" },
+    { "id": "chili-salt", "amount": 2, "unit": "g" },
+    { "id": "pineapple-slice", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Moisten the rim of the glass with lime and dip it in chili lime salt.",
+      "Shake the white tequila, pineapple juice, lime juice, mezcal, gentian liqueur, agave syrup and Ancho Reyes with plenty of ice for about 15 seconds.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with a pineapple slice."
+    ],
+    "de": [
+      "Den Glasrand mit Limette befeuchten und in Chili-Limetten-Salz tauchen.",
+      "Weißen Tequila, Ananassaft, Limettensaft, Mezcal, Enzianlikör, Agavendicksaft und Ancho Reyes mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Ananasscheibe garnieren."
+    ]
+  },
+  "source": "https://punchdrink.com/recipes/lena/"
+}

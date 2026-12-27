@@ -1,0 +1,28 @@
+{
+  "name": "No-groni Sour",
+  "glass": "rocks",
+  "color": "#f99e71",
+  "ingredients": [
+    { "id": "alcohol-free-gin", "amount": 45, "unit": "ml" },
+    { "id": "alcohol-free-aperitif", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "id": "orange-juice", "amount": 7.5, "unit": "ml" },
+    { "id": "sugar-syrup", "amount": 7.5, "unit": "ml" },
+    { "id": "aquafaba", "amount": 20, "unit": "ml" },
+    { "id": "orange-twist", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 220, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the alcohol-free gin, alcohol-free bitter aperitif, lemon juice, orange juice, sugar syrup and aquafaba hard without ice until foamy. Then add ice and shake again.",
+      "Strain into a tumbler filled with ice.",
+      "Garnish with an orange twist."
+    ],
+    "de": [
+      "Alkoholfreien Gin, alkoholfreien Bitter-Aperitif, Zitronensaft, Orangensaft, Zuckersirup und Aquafaba ohne Eis kräftig schütteln, bis es schäumt. Dann mit Eis noch einmal schütteln.",
+      "In einen Tumbler mit Eis abseihen.",
+      "Mit einer Orangenzeste garnieren."
+    ]
+  },
+  "source": "https://drinkfreespirits.com/blogs/recipes/no-groni-sour"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Apple Pop",
+  "glass": "highball",
+  "color": "#ebdab3",
+  "ingredients": [
+    { "id": "apple-brandy", "amount": 30, "unit": "ml" },
+    { "id": "pear-brandy", "amount": 15, "unit": "ml" },
+    { "id": "vermouth-bianco", "amount": 30, "unit": "ml" },
+    { "id": "apple-celery-soda", "amount": 150, "unit": "ml" },
+    { "id": "mint-leaf", "amount": 5, "unit": "piece" },
+    { "id": "ice", "amount": 150, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Make the apple celery soda in advance. The original recipe explains how.",
+      "Fill a tall glass with ice. Pour in the apple brandy, pear brandy and white vermouth.",
+      "Top up with apple celery soda and stir gently.",
+      "Garnish with mint."
+    ],
+    "de": [
+      "Apfel-Sellerie-Limonade vorher zubereiten. Wie das geht, steht im Originalrezept.",
+      "Ein hohes Glas mit Eis füllen. Apfelbrand, Birnenbrand und weißen Wermut dazugeben.",
+      "Mit Apfel-Sellerie-Limonade auffüllen und kurz umrühren.",
+      "Mit Minze garnieren."
+    ]
+  },
+  "source": "https://github.com/bar-assistant/data/blob/v5/data/cocktails/apple-pop/data.json"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "San Francisco",
+  "glass": "highball",
+  "color": "#f7a55e",
+  "soft": true,
+  "ingredients": [
+    { "id": "orange-juice", "amount": 30, "unit": "ml" },
+    { "id": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "id": "grapefruit-juice", "amount": 30, "unit": "ml" },
+    { "id": "lemon-juice", "amount": 12.5, "unit": "ml" },
+    { "id": "grenadine-syrup", "amount": 5, "unit": "ml" },
+    { "id": "soda-water", "amount": 80, "unit": "ml" },
+    { "id": "lemon-slice", "amount": 1, "unit": "piece" },
+    { "id": "cocktail-cherry", "amount": 1, "unit": "piece" },
+    { "id": "ice", "amount": 270, "unit": "g" }
+  ],
+  "steps": {
+    "en": [
+      "Shake the orange juice, pineapple juice, grapefruit juice, lemon juice and grenadine with plenty of ice for about 15 seconds.",
+      "Strain into a tall glass filled with ice.",
+      "Top up with soda water and stir gently.",
+      "Garnish with a lemon slice and a cocktail cherry."
+    ],
+    "de": [
+      "Orangensaft, Ananassaft, Grapefruitsaft, Zitronensaft und Grenadine mit viel Eis etwa 15 Sekunden kräftig schütteln.",
+      "In ein hohes Glas mit Eis abseihen.",
+      "Mit Sodawasser auffüllen und kurz umrühren.",
+      "Mit einer Zitronenscheibe und einer Cocktailkirsche garnieren."
+    ]
+  },
+  "source": "https://cookidoo.international/recipes/recipe/en/r408268"
+}
