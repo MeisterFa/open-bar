@@ -25,24 +25,36 @@ h1 { --s: clamp(38px, 5.4vw, 64px) } h2 { --s: clamp(30px, 4vw, 44px) } h3, h4 {
 h1, h2, h3, h4 { font-size: calc(var(--s) * var(--heading-scale)) }
 p { margin: 0; text-wrap: pretty }
 .wrap { max-width: 1240px; margin-inline: auto; padding-inline: max(16px, 4vw) }
-.band { padding-block: clamp(36px, 5vw, 60px); scroll-margin-top: 0 }
+.band { position: relative; padding-block: clamp(42px, 5.4vw, 68px); scroll-margin-top: 0 }
 .band.page { background: var(--page); color: var(--page-text) }
 .band.shelf { container-type: inline-size }
-.shelf { background: var(--shelf); color: var(--shelf-text) }
-.numbers { background: var(--numbers); color: var(--numbers-text) }
+.shelf { background: var(--shelf) var(--shelf-art, none); color: var(--shelf-text) }
+.numbers { background: var(--numbers) var(--numbers-art, none); color: var(--numbers-text) }
 .list { background: var(--list); color: var(--list-text) }
 .note { margin-top: 18px; font-size: .92em }
+.band h2 + p { margin-top: 12px }
 .skip { position: absolute; left: -999px } .skip:focus { left: 16px; top: 8px; z-index: 5; background: var(--button); color: var(--button-text); padding: 10px 16px }
+
+/* Edges between the parts of the page, see ui/decor.ts */
+[data-way] :is(.band, .site-footer)::before, [data-way] .band::after { position: absolute; z-index: 1; left: 0; right: 0; height: var(--edge-h); pointer-events: none; background-color: inherit; -webkit-mask: var(--edge-art) repeat-x 50% 0 / var(--edge-w) var(--edge-h); mask: var(--edge-art) repeat-x 50% 0 / var(--edge-w) var(--edge-h) }
+[data-way=rise] :is(.band:not(#party), .site-footer)::before, [data-way=rise][data-place=beside] #party::before { content: ''; bottom: calc(100% - 1px) }
+[data-way=hang] .band::after { content: ''; top: calc(100% - 1px) }
+[data-way=cap] .band:not(#party)::before { content: ''; top: -1px; background-color: var(--card) }
+[data-way=on] .band:not(#party)::before { content: ''; top: calc(var(--edge-h) / -2); background: var(--edge-art) repeat-x 50% 0; -webkit-mask: none; mask: none }
+/* What drips down has to lie on top of the next part, and needs room above its title. */
+:is([data-way=hang] .site-footer, :is([data-way=hang], [data-way=cap]) .band:not(#party)) { padding-top: calc(var(--edge-h) + 26px) }
+[data-way=hang] .band { z-index: 1 } [data-way=hang] #party { z-index: 5 } [data-way=hang] #cocktails { z-index: 4 } [data-way=hang] #numbers { z-index: 3 } [data-way=hang] #list { z-index: 2 }
 
 /* Buttons and fields */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 8px 22px; border: var(--bw) solid currentColor; border-radius: var(--r-btn); background: transparent; font-weight: var(--bold); line-height: 1.15; text-align: center }
 .btn.main { background: var(--button); color: var(--button-text); border-color: var(--button) }
-.btn:not(:disabled):hover { text-decoration: underline; text-underline-offset: 3px }
+.btn { transition: transform .12s, box-shadow .12s }
+.btn:not(:disabled):hover { text-decoration: underline; text-underline-offset: 3px; transform: translateY(-2px) } .btn:not(:disabled):active { transform: none }
 [data-corners=pixel] .btn { border: 0; margin: 4px; box-shadow: 0 -4px 0 var(--edge, var(--outline)), 0 4px 0 var(--edge, var(--outline)), -4px 0 0 var(--edge, var(--outline)), 4px 0 0 var(--edge, var(--outline)) }
 [data-corners=pixel] .btn.plain { background: var(--card); color: var(--card-text) }
 [data-corners=slim] .btn { border-color: transparent } [data-corners=slim] .btn.plain { background: color-mix(in srgb, currentColor 14%, transparent) }
 .link { min-height: 44px; padding: 0; border: 0; background: none; text-decoration: underline; text-underline-offset: 3px; font-weight: var(--bold) }
-.icon-btn { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none }
+.icon-btn { border-radius: min(var(--r-btn), 14px); display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin-top: 20px }
 .field { display: grid; gap: 6px } .field > span { font-weight: var(--bold) }
 .field input, .copy-box { width: 100%; min-height: 50px; padding: 10px 14px; font-size: max(16px, 1em); border: var(--bw) solid var(--card-text); border-radius: var(--r-field); background: var(--card); color: var(--card-text) }
@@ -69,17 +81,20 @@ textarea { resize: vertical }
 [data-place=below] .hero-text { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: max(16px, 4vw) }
 [data-place=below]:not([data-corners=arch]) .hero-box { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 48px }
 [data-place=below]:not([data-corners=arch]) .hero-box > h1 { flex: 1 1 440px }
-[data-place=below]:not([data-corners=arch]) .hero-box > div { flex: 0 1 390px }
+[data-place=below]:not([data-corners=arch]) .hero-box > div { flex: 0 1 460px }
 [data-corners=arch] .hero-text { text-align: center } [data-corners=arch] .hero-box p { margin-inline: auto } [data-corners=arch] .hero .actions { justify-content: center }
 [data-place=beside] .hero { max-width: 1240px; margin-inline: auto; padding-inline: max(16px, 4vw); display: flex; flex-wrap: wrap; align-items: center; gap: 0 40px }
 [data-place=beside] .hero-text { flex: 1 1 480px } [data-place=beside] .hero-picture { flex: 1 1 340px; order: 2; max-height: 600px; width: 100%; object-fit: contain; padding-block: 12px 28px }
 [data-place=beside] h1 { --s: clamp(40px, 6vw, 76px) }
 [data-place=above] .top { background: var(--page); color: var(--page-text) }
 [data-place=above] .hero-picture { width: 100%; height: clamp(250px, 44vw, 588px); object-fit: cover; object-position: 50% 100% }
-[data-place=above] .hero-text { max-width: 1240px; margin-inline: auto; padding: clamp(20px, 3vw, 34px) max(16px, 4vw) }
+/* On wide screens the top of the picture is cut off, so it fades into the page. */
+@media (min-width: 1340px) { [data-place=above] .hero-picture { -webkit-mask-image: linear-gradient(transparent, #000 110px); mask-image: linear-gradient(transparent, #000 110px) } [data-place=above][data-corners=pixel] .hero-picture { --s1: rgb(0 0 0 / .25); --s2: rgb(0 0 0 / .5); --s3: rgb(0 0 0 / .75); --steps: linear-gradient(var(--s1) 0 14px, var(--s2) 14px 28px, var(--s3) 28px 42px, #000 42px); -webkit-mask-image: var(--steps); mask-image: var(--steps) } }
+/* The box overlaps the counter in the picture, so the title is in view at once. */
+[data-place=above] .hero-text { position: relative; max-width: 1240px; margin: calc(-1 * clamp(24px, 6.6vw, 86px)) auto 0; padding: 0 max(16px, 4vw) clamp(20px, 3vw, 34px) }
 [data-place=above] .hero-box { background: var(--hero); color: var(--hero-text); padding: clamp(22px, 3vw, 36px); border: var(--bw) solid var(--outline); border-radius: min(var(--r-card), 22px); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 48px }
-[data-place=above] .hero-box > h1 { flex: 2 1 480px; --s: clamp(34px, 4.4vw, 54px) } [data-place=above] .hero-box > div { flex: 1 1 320px }
-[data-place=behind] .hero:not(.no-picture) { min-height: clamp(620px, 58vw, 740px) }
+[data-place=above] .hero-box > h1 { flex: 2 1 480px; --s: clamp(34px, 4.4vw, 54px) } [data-place=above] .hero-box > div { flex: 1 1 450px }
+[data-place=behind] .hero:not(.no-picture) { min-height: max(clamp(620px, 58vw, 860px), 42vw) }
 [data-place=behind] .hero-picture { position: absolute; right: 0; bottom: 0; width: 100%; min-width: 1180px; height: auto }
 [data-place=behind] .site-header { position: relative; z-index: 1 }
 [data-place=behind] .hero-text { position: relative; max-width: 1240px; margin-inline: auto; padding-inline: max(16px, 4vw) }
@@ -104,12 +119,14 @@ textarea { resize: vertical }
 
 /* Party details */
 .party-fields { display: flex; flex-wrap: wrap; gap: 18px 24px; margin: 24px 0 30px } .party-fields .field { flex: 3 1 300px } .party-fields .date { flex: 1 1 190px }
-.themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(148px, 46%), 1fr)); gap: 16px; margin-top: 14px }
-.theme { display: grid; align-content: start; gap: 4px; min-height: 124px; padding: 14px 14px 12px; border: 2px solid var(--page-text); border-radius: min(var(--r-card), 16px); text-align: left; line-height: 1.25; font-size: 15px }
+.themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(155px, 46%), 1fr)); gap: 18px 16px; margin-top: 14px }
+.theme { display: grid; align-content: start; gap: 3px; padding: 0 14px 14px; border: 2px solid color-mix(in srgb, var(--page-text) 55%, transparent); border-radius: min(var(--r-card), 16px); overflow: hidden; text-align: left; line-height: 1.25; font-size: 15px; transition: transform .15s }
 [data-corners=arch] .theme { border-radius: 0 }
-.theme strong { font-size: 24px; line-height: 1.1 } .theme:hover span:first-of-type { text-decoration: underline }
-.theme[aria-pressed=true] { outline: 5px solid var(--page-text); outline-offset: 3px }
-.chips { display: flex; gap: 5px; margin-top: auto; padding-top: 10px } .chips i { width: 20px; height: 20px; border: 1.5px solid currentColor; border-radius: 50% }
+.theme img, .theme .chips { width: calc(100% + 28px); height: 104px; margin: 0 -14px 10px } .theme img { object-fit: cover; object-position: 50% 100% }
+.theme[data-show=behind] img { object-position: 86% 100% } .theme[data-show=full] img { object-position: 80% 45% } .theme[data-show=beside] img { object-fit: contain; padding-top: 8px }
+.theme strong { line-height: 1.15 } .theme:hover { transform: translateY(-3px) } .theme:hover span:last-child { text-decoration: underline; text-underline-offset: 3px }
+.theme[aria-pressed=true] { border-color: var(--page-text); outline: 5px solid var(--page-text); outline-offset: 3px }
+.chips { display: flex; align-items: center; justify-content: center; gap: 6px } .chips i { width: 24px; height: 24px; border: 1.5px solid currentColor; border-radius: 50% }
 
 /* Cocktails */
 .search { max-width: 420px; margin-top: 18px }
@@ -117,15 +134,17 @@ textarea { resize: vertical }
 .filter { min-height: 44px; padding: 6px 16px; border: 2px solid currentColor; border-radius: min(var(--r-btn), 99px); background: transparent; font-weight: var(--bold); line-height: 1.2 }
 .filter[aria-pressed=true] { background: var(--shelf-text); color: var(--shelf); border-color: var(--shelf-text) } .filter:hover { text-decoration: underline; text-underline-offset: 3px }
 .found { margin-top: 16px } .more { justify-content: center; margin-top: 30px }
-.picked-bar { position: sticky; bottom: 0; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 24px; margin: 28px 0 calc(-1 * clamp(36px, 5vw, 60px)); padding: 10px 16px; background: var(--picked); color: var(--picked-text) } .picked-bar .btn { min-height: 44px; background: var(--picked-text); color: var(--picked); border-color: var(--picked-text) }
+.picked-bar { position: sticky; bottom: 16px; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; width: fit-content; max-width: calc(100% - 24px); margin: 36px auto 0; padding: 8px 8px 8px 24px; border: var(--bw) solid var(--outline); border-radius: min(var(--r-btn), 40px); background: var(--picked); color: var(--picked-text); box-shadow: 0 8px 24px rgb(0 0 0 / .28) } .picked-bar .btn { min-height: 44px; background: var(--picked-text); color: var(--picked); border-color: var(--picked-text) }
 @media (max-width: 700px) {
   .filters { --side: max(16px, 4vw); flex-wrap: nowrap; margin: 12px calc(-1 * var(--side)) 0; padding: 6px var(--side); overflow-x: auto; scroll-padding-inline: var(--side); scrollbar-width: none } .filter { flex: none }
-  .picked-bar { flex-wrap: nowrap; justify-content: space-between; line-height: 1.2; font-size: 15px } .picked-bar .btn { flex: none; padding-inline: 16px }
+  .picked-bar { width: auto; bottom: 10px; margin-inline: 12px; padding-left: 18px; line-height: 1.2; font-size: 15px } .picked-bar .btn { flex: none; padding-inline: 16px }
 }
 .drinks { margin-top: 26px }
 .drink h3 { --s: 26px } .drink p { line-height: 1.4 }
 .drink-buttons { display: flex; flex-wrap: wrap; gap: 10px } .drink-buttons .btn { flex: 1 1 auto; min-height: 46px; padding-inline: 14px }
 .stage { display: grid; place-items: center }
+.glass { transition: transform .2s } :is(.drink, .menu-item):hover .stage .glass { transform: rotate(-5deg) translateY(-2px) }
+.tile { flex: none; display: grid; place-items: center; width: 74px; height: 78px; background: var(--page); border-radius: min(var(--r-field), 14px) }
 .glass-body, .glass-stem { fill: #ffffff; fill-opacity: .72 }
 [data-glass=line] .glass-body { fill-opacity: .16 } [data-glass=line] .glass-stem { fill: var(--outline); fill-opacity: 1 }
 [data-glass=print] :is(.glass-body, .glass-stem), [data-glass=layers] :is(.glass-body, .glass-stem) { fill-opacity: 1 }
@@ -133,7 +152,13 @@ textarea { resize: vertical }
 .drinks.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr)); gap: 26px }
 .cards .drink { display: flex; flex-direction: column; background: var(--card); color: var(--card-text); border: var(--bw) solid var(--outline); border-radius: var(--r-card); overflow: hidden }
 .cards .drink.on { background: var(--picked); color: var(--picked-text) }
-.cards .stage { background: var(--page); padding: 22px 0 14px } .cards .drink > :not(.stage) { margin-inline: 20px }
+.cards .stage { padding: 24px 0 16px }
+/* The light behind a glass: a disc for flat drawings, a glow in the drink's colour for thin lines and arches, a counter for pixels. */
+:is(.cards, .menu-item, .recipe) .stage { --halo: color-mix(in srgb, var(--card) 50%, var(--page)); background: radial-gradient(circle at 50% 54%, var(--halo) 0 68px, transparent 69px), var(--page) }
+[data-glass=print] :is(.cards, .menu-item, .recipe) .stage { --halo: var(--picked) }
+[data-glass=layers] :is(.menu-item, .recipe) .stage { background: var(--page) }
+:is([data-glass=line], [data-corners=arch]) :is(.cards, .menu-item, .recipe) .stage { background: radial-gradient(closest-side at 50% 52%, color-mix(in srgb, var(--drink) 58%, var(--page)), var(--page)) }
+[data-glass=pixel] :is(.cards, .menu-item, .recipe) .stage { padding-bottom: 18px; background: linear-gradient(to top, var(--numbers) 0 14px, var(--outline) 14px 18px, transparent 18px), var(--page) } .cards .drink > :not(.stage) { margin-inline: 20px }
 .cards .drink h3 { margin-top: 18px } .cards .drink p { flex: 1; margin-block: 6px 18px } .cards .drink-buttons { margin-bottom: 20px }
 [data-corners=round] .cards .drink { border-color: transparent } [data-corners=round] .cards .drink.on { border-color: var(--outline); outline: 3px solid var(--outline) }
 [data-corners=arch] .cards .drink { text-align: center; padding-top: 34px } [data-corners=arch] .cards .stage { width: 180px; height: 180px; margin-inline: auto; padding: 0; border-radius: 50% }
@@ -145,10 +170,11 @@ textarea { resize: vertical }
 .rows .drink { display: grid; grid-template-columns: 84px minmax(0, 1.5fr) minmax(0, 1fr) auto; align-items: center; gap: 8px 28px; padding: 14px max(16px, 4vw, calc(50cqw - 620px + 4vw)); border-top: var(--bw) solid var(--outline); background: var(--card); color: var(--card-text) }
 .rows .drink.on { background: var(--picked); color: var(--picked-text) } .rows .drink h3 { --s: clamp(30px, 4.8vw, 56px) } .rows .drink-buttons { flex-wrap: nowrap }
 @media (max-width: 900px) { .rows .drink { grid-template-columns: 70px minmax(0, 1fr) } .rows .drink > :nth-child(n+3) { grid-column: 1 / -1 } }
+@media (max-width: 420px) { .rows .drink { column-gap: 18px } .rows .drink h3 { --s: clamp(20px, 7.4vw, 30px) } }
 
 .drinks.glasses { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 45%), 1fr)); gap: 40px 20px; align-items: end; margin-top: 36px }
 .glasses .drink { display: flex; flex-direction: column; gap: 10px } .glasses .tag { margin: 0 }
-.glasses .drink-buttons { flex-direction: column } .glasses .drink h3 { --s: 22px }
+.glasses .drink-buttons { flex-direction: column } .glasses .drink h3 { --s: clamp(17px, 5.6vw, 22px) }
 .tumbler { padding-top: 26px; border: 3px solid var(--outline); border-top: 0; border-radius: 0 0 20px 20px; overflow: hidden }
 .tumbler div { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding-inline: 11px; font-size: 14px; line-height: 1.1 }
 
@@ -164,7 +190,7 @@ textarea { resize: vertical }
 .poster[data-art="2"], [data-cocktails=posters] .menu-item .stage[data-art="2"] { background: repeating-conic-gradient(from 6deg at 50% 62%, var(--light) 0 12deg, var(--field) 12.3deg 24deg) }
 .poster { --foot: var(--card); position: relative; aspect-ratio: 2 / 3; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; border-radius: var(--r-card); overflow: hidden; color: var(--card-text); transition: transform .2s }
 .poster .glass { position: absolute; top: 9%; left: 50%; translate: -50% 0; width: auto; height: 60% }
-.poster :is(h3, h4) { --s: clamp(27px, 3.4cqw, 42px); position: relative; width: 100%; padding: 64px 10px 16px; hyphens: auto; background: linear-gradient(to top, var(--foot) calc(100% - 64px), transparent); text-align: center; line-height: .95 }
+.poster :is(h3, h4) { --s: clamp(27px, 3.4cqw, 37px); position: relative; width: 100%; padding: 64px 10px 16px; hyphens: auto; background: linear-gradient(to top, var(--foot) calc(100% - 64px), transparent); text-align: center; line-height: .95 }
 .drink.on .poster { --foot: var(--picked); color: var(--picked-text); box-shadow: 0 0 0 3px var(--picked) }
 .drink:hover .poster { transform: scale(1.03) }
 .drinks.posters.wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 45%), 1fr)); gap: 26px 18px; margin-top: 20px; padding: 0; overflow: visible } .wall .poster :is(h3, h4) { --s: clamp(24px, 2.5cqw, 30px) }
@@ -173,18 +199,21 @@ textarea { resize: vertical }
 
 .ideas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 32px 48px; margin-top: clamp(36px, 4vw, 52px) }
 .ideas h3 { --s: 28px } .ideas ul { margin-top: 14px; display: grid; gap: 12px }
-.idea { display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: var(--card); color: var(--card-text); border: var(--bw) solid var(--outline); border-radius: min(var(--r-card), 16px) }
+.idea { display: flex; align-items: center; gap: 16px; padding: 10px 14px 10px 10px; background: var(--card); color: var(--card-text); border: var(--bw) solid var(--outline); border-radius: min(var(--r-card), 16px) }
 [data-corners=slim] .idea { border-color: transparent } [data-corners=arch] .idea { border-radius: 0 }
 .idea > div { flex: 1 1 0; line-height: 1.35 } .idea strong, .idea div span { display: block } .idea strong { font-size: 1.12em }
 
 /* Numbers */
-.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 32px 72px } .split p { margin-top: 14px; max-width: 32em }
-.total { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-top: 18px; font-weight: var(--bold); font-size: 1.15em }
+.numbers-top { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 48px; margin-top: 18px } .numbers-top p { flex: 1 1 320px; max-width: 34em }
+.total { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; font-weight: var(--bold); font-size: 1.15em }
 .numbers input { background: var(--card); color: var(--card-text); border: var(--bw) solid var(--card-text); border-radius: min(var(--r-field), 12px); text-align: center; appearance: textfield; -moz-appearance: textfield }
 .numbers input::-webkit-inner-spin-button { appearance: none; margin: 0 }
-.total input { width: 3.1em; padding: 4px 8px; font: var(--heading-weight) calc(58px * var(--heading-scale))/1.1 var(--font-heading) }
+.total input { width: 3.1em; padding: 4px 8px; font: var(--total-weight) calc(58px * var(--total-scale))/1.1 var(--total-font) }
 .total input:disabled { background: transparent; color: inherit; border-color: transparent; opacity: 1; text-align: left; padding-left: 0 }
-.counts { display: grid; gap: 20px; align-content: center }
+.counts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 24px 56px; margin-top: 34px }
+.counts li { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 0 18px; align-items: center } .counts .tile { grid-row: span 2 }
+@media (max-width: 380px) { .picked-bar { flex-wrap: wrap; justify-content: center; padding: 10px 12px; border-radius: min(var(--r-btn), 24px); text-align: center } }
+@media (max-width: 560px) { .counts li { gap: 0 12px } .counts .tile { grid-row: 1 / 3; width: 60px } .counts .tile .glass { scale: .84 } .counts .count-row { grid-template-columns: 1fr; gap: 6px } .counts .bar { height: 12px } .counts .stepper { margin-left: -14px } }
 .count-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 16px; min-height: 32px } .count-top strong { font-size: 1.15em }
 .fixed { display: inline-flex; align-items: center; gap: 12px; font-size: .92em } .fixed .link { min-height: 32px }
 .count-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; align-items: center }
@@ -198,16 +227,19 @@ textarea { resize: vertical }
 .buy { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 0 56px; margin-top: 18px }
 .buy li { border-top: 2px solid var(--list-text) }
 .buy label { display: flex; align-items: center; gap: 14px; min-height: 76px; padding: 8px 0; cursor: pointer }
-.buy input { flex: none; width: 26px; height: 26px; margin: 0; accent-color: var(--list-text) }
+.buy input { appearance: none; -webkit-appearance: none; flex: none; display: grid; place-items: center; width: 28px; height: 28px; margin: 0; border: max(2px, calc(var(--bw) - 1px)) solid currentColor; border-radius: min(var(--r-field), 8px); cursor: pointer }
+.buy input::before { content: ''; width: 16px; height: 14px; background: var(--list); clip-path: polygon(12% 42%, 0 58%, 40% 100%, 100% 14%, 86% 0, 38% 68%); transform: scale(0); transition: transform .12s }
+.buy input:checked { background: currentColor } .buy input:checked::before { transform: none } .buy label:hover input:not(:checked)::before { transform: none; background: currentColor; opacity: .3 }
+[data-corners=pixel] .buy input::before { clip-path: none; width: 12px; height: 12px } [data-corners=arch] .buy input { border-radius: 50% }
 .buy-name { flex: 1 1 0; line-height: 1.3 } .buy-name strong { display: block; font-size: 1.16em } .buy-name > span { font-size: .94em }
-.buy-amount { font-family: var(--font-heading); font-weight: var(--heading-weight); font-size: calc(23px * var(--heading-scale)); white-space: nowrap; text-align: right }
+.buy-amount { font: var(--amount-weight) calc(22px * var(--amount-scale))/1.2 var(--amount-font); white-space: nowrap; text-align: right }
 .warn { font-weight: var(--bold); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px }
 .done :is(.buy-name, .buy-amount) { text-decoration: line-through } .done .warn { text-decoration: inherit } .done .bottles { opacity: .35 }
 .bottles { display: flex; gap: 4px }
 @media (max-width: 560px) { .bottles { display: none } .idea { flex-wrap: wrap } .idea .btn { flex: 1 1 100% } }
 
 /* Footer */
-.site-footer { background: var(--button); color: var(--button-text); padding-block: 24px }
+.site-footer { position: relative; background: var(--button); color: var(--button-text); padding-block: 26px }
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px } .site-footer a { color: inherit; font-weight: var(--bold) }
 
 /* Dialogs */
@@ -217,7 +249,7 @@ textarea { resize: vertical }
 .dialog-inner { padding: clamp(18px, 4vw, 32px) } .dialog header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 14px } .dialog h2 { --s: 32px }
 .dialog { --edge: var(--list-text) } .dialog a { color: inherit }
 .dialog ol { margin: 20px 0 0; padding-left: 1.4em } .dialog ol li { margin-bottom: 8px }
-.recipe { display: flex; flex-wrap: wrap; gap: 20px 28px } .recipe .stage { flex: 0 0 170px; padding: 14px; background: var(--page); border-radius: min(var(--r-field), 16px) } .recipe > div:last-child { flex: 1 1 220px } .recipe ul { margin-top: 10px } .recipe li { padding: 4px 0 }
+.recipe { display: flex; flex-wrap: wrap; gap: 20px 28px } .recipe .stage { flex: 0 0 170px; padding: 18px 14px; overflow: hidden; border-radius: min(var(--r-field), 16px) } .recipe > div:last-child { flex: 1 1 220px } .recipe ul { margin-top: 10px } .recipe li { padding: 4px 0 }
 
 /* Party menu */
 .party-menu { min-height: 100vh; min-height: 100dvh; padding-block: 16px 48px }
@@ -225,15 +257,29 @@ textarea { resize: vertical }
 .party-menu h1 { --s: clamp(42px, 8vw, 92px); margin-top: clamp(18px, 4vw, 40px); text-align: center; outline: none } .menu-date { text-align: center; font-size: 1.25em; margin-top: 10px }
 .menu-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 26px; margin-top: clamp(26px, 4vw, 44px) } .menu-list li { flex: 1 1 280px; max-width: 390px; display: grid }
 .menu-item { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 0 20px 26px; background: var(--card); color: var(--card-text); border: var(--bw) solid var(--outline); border-radius: var(--r-card); overflow: hidden; line-height: 1.4 }
-.menu-item .stage { align-self: stretch; margin-inline: -20px; padding: 24px 0 16px; background: var(--page) } .menu-item .tag { margin: 0 } .menu-name { font-size: calc(36px * var(--heading-scale)) }
+.menu-item .stage { align-self: stretch; margin-inline: -20px; padding: 28px 0 18px } .menu-item { transition: transform .15s } .menu-item:hover { transform: translateY(-4px) } .menu-item .tag { margin: 0 } .menu-name { font-size: calc(36px * var(--heading-scale)) }
 [data-corners=arch] .menu-item { padding-top: 40px } [data-corners=arch] .menu-item .stage { align-self: center; width: 200px; height: 200px; margin: 0; padding: 0; border-radius: 50% }
 [data-cocktails=posters] .menu-item { border-color: transparent } [data-cocktails=posters] .menu-item .stage { padding: 34px 0 26px } [data-cocktails=posters] .menu-name { font-size: calc(46px * var(--heading-scale)); line-height: calc(var(--heading-line) * .93) }
 .menu-item.out .menu-name { text-decoration: line-through } .menu-item.out .stage { filter: grayscale(1); opacity: .55 }
 .party-menu .note { text-align: center }
 
+/* Signatures: details that belong to one kind of edge */
+[data-glass=print] h1, [data-glass=print] .menu-name { text-shadow: .055em .055em 0 var(--picked) } [data-glass=print] .menu-name { text-shadow: none }
+[data-glass=print] :is(.btn.main, .cards .drink, .menu-item, .idea, .dialog, .picked-bar) { box-shadow: 5px 5px 0 var(--picked) } [data-glass=print] .btn.main { box-shadow: 4px 4px 0 var(--picked) } [data-glass=print] .btn.main:not(:disabled):hover { box-shadow: 6px 6px 0 var(--picked) } [data-glass=print] .picked-bar { box-shadow: 5px 5px 0 var(--outline) } [data-glass=print] .picked-bar .btn { box-shadow: none }
+[data-edge=glow] :is(h1, h2) { text-shadow: 0 0 .5em color-mix(in srgb, var(--button) 80%, transparent), 0 0 .1em color-mix(in srgb, var(--button) 60%, transparent) } [data-edge=glow] .numbers h2 { text-shadow: none }
+[data-edge=glow] .band:not(#party)::before { box-shadow: 0 0 10px 2px var(--outline), 0 0 34px 6px color-mix(in srgb, var(--outline) 60%, transparent) }
+[data-edge=glow] :is(.cards .drink, .menu-item, .dialog) { box-shadow: 0 0 16px color-mix(in srgb, var(--outline) 32%, transparent), inset 0 0 22px color-mix(in srgb, var(--outline) 14%, transparent) } [data-edge=glow] :is(.cards .drink, .menu-item):hover { box-shadow: 0 0 28px color-mix(in srgb, var(--outline) 65%, transparent) }
+[data-edge=glow] .btn.main:not(.picked-bar .btn) { box-shadow: 0 0 20px color-mix(in srgb, var(--button) 62%, transparent) }
+[data-edge=stripes] h1 { text-shadow: .045em .045em 0 var(--shelf), .09em .09em 0 var(--button), .135em .135em 0 var(--numbers) } [data-edge=stripes] .party-menu h1 { text-shadow: .045em .045em 0 var(--card), .09em .09em 0 var(--button), .135em .135em 0 var(--numbers) }
+[data-edge=drips] :is(h1, .shelf h2) { text-shadow: 0 0 .55em color-mix(in srgb, var(--picked) 65%, transparent) }
+[data-edge=fans] :is(.cards .drink, .menu-item)::after { content: ''; position: absolute; inset: 7px; border: 1px solid var(--outline); border-radius: inherit; opacity: .6; pointer-events: none } [data-edge=fans] :is(.cards .drink, .menu-item) { position: relative }
+[data-corners=arch] :is(h2, .found, .note) { text-align: center } [data-corners=arch] .filters { justify-content: safe center } [data-corners=arch] .search { margin-inline: auto; text-align: center } [data-corners=arch] #share { text-align: center } [data-corners=arch] #share .actions { justify-content: center } [data-corners=arch] .dialog :is(h2, .note) { text-align: left } [data-corners=arch] :is(.numbers-top, .buy + .note + .actions, .buy + .actions) { justify-content: center } [data-corners=arch] .numbers-top p { flex: 0 1 34em }
+
 .print-only { display: none }
 @media print {
+  .band::before, .band::after { display: none !important }
   .top, .notes, .site-footer, .band:not(.list), .actions, .bottles, .skip, .list .note, dialog { display: none !important }
-  .app, .list { background: #fff !important; color: #000 !important } .print-only { display: block; margin-top: 8px } .band { padding: 0 } .buy label { min-height: 0 } .buy li { break-inside: avoid; border-color: #000 }
+  .app, .list { background: #fff !important; color: #000 !important } .band h2 { text-shadow: none !important } .print-only { display: block; margin-top: 8px } .band { padding: 0 !important } .buy label { min-height: 0 } .buy li { break-inside: avoid; border-color: #000 }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .bar span, .poster { transition: none } .drinks.posters { scroll-behavior: auto } .drink:hover .poster { transform: none } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .bar span, .poster, .btn, .theme, .glass, .menu-item, .buy input::before { transition: none } .drinks.posters { scroll-behavior: auto } .drink:hover .poster, .btn:not(:disabled):hover, .theme:hover, .menu-item:hover, :is(.drink, .menu-item):hover .stage .glass { transform: none } }
+@media (forced-colors: active) { .buy input { appearance: auto; -webkit-appearance: auto } .buy input::before { display: none } }

@@ -16,6 +16,8 @@ export const CORNERS = ['square', 'soft', 'round', 'arch', 'pixel', 'slim'] as c
 export const LAYOUTS = ['cards', 'rows', 'glasses', 'posters'] as const
 export const GLASS_STYLES = ['layers', 'flat', 'line', 'print', 'pixel'] as const
 export const PLACES = ['beside', 'above', 'below', 'behind', 'full'] as const
+export const EDGES = ['none', 'wave', 'zigzag', 'steps', 'fans', 'film', 'grass', 'drips', 'snow', 'stripes', 'rope', 'glow'] as const
+export const PATTERNS = ['none', 'bubbles', 'gingham', 'pixels', 'halftone', 'curtain', 'grid', 'tapa', 'planks', 'bats', 'fans', 'circles', 'flakes'] as const
 export const COLOR_PAIRS: [keyof ThemeColors, keyof ThemeColors][] = [
   ['page', 'pageText'], ['hero', 'heroText'], ['shelf', 'shelfText'], ['card', 'cardText'],
   ['picked', 'pickedText'], ['button', 'buttonText'], ['numbers', 'numbersText'], ['list', 'listText'],
@@ -115,7 +117,7 @@ export function checkPicture(svg: unknown): string[] {
 
 export function checkTheme(data: unknown): string[] {
   if (!isObj(data)) return ['The theme must be one JSON object.']
-  const problems = unknownKeys(data, ['id', 'name', 'occasion', 'colors', 'fonts', 'corners', 'cocktails', 'glass', 'picturePlace', 'picture'])
+  const problems = unknownKeys(data, ['id', 'name', 'occasion', 'colors', 'fonts', 'corners', 'cocktails', 'glass', 'picturePlace', 'edge', 'pattern', 'picture'])
   if (data.id !== undefined && !(typeof data.id === 'string' && data.id.length <= 40 && ID.test(data.id))) problems.push('"id" may only use small letters, numbers and dashes.')
   problems.push(...checkBothLanguages(data.name, 'name', 30), ...checkBothLanguages(data.occasion, 'occasion', 40))
 
@@ -137,6 +139,7 @@ export function checkTheme(data: unknown): string[] {
   }
   const choices = { corners: CORNERS, cocktails: LAYOUTS, glass: GLASS_STYLES, picturePlace: PLACES } as const
   for (const [key, list] of Object.entries(choices)) if (!(list as readonly unknown[]).includes(data[key])) problems.push(`"${key}" must be one of ${oneOf(list)}.`)
+  for (const [key, list] of Object.entries({ edge: EDGES, pattern: PATTERNS })) if (data[key] !== undefined && !(list as readonly unknown[]).includes(data[key])) problems.push(`"${key}" must be one of ${oneOf(list)}, or be left out.`)
   problems.push(...checkPicture(data.picture))
   return problems
 }

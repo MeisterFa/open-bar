@@ -24,4 +24,11 @@ export const colorOf = (c: Cocktail) => c.color ?? mix(liquids(c).map((i) => ({ 
 /** Colour of the fruit on the rim. A slice in the recipe counts before juice. */
 export const sliceOf = (c: Cocktail) => [...c.ingredients].sort((a, b) => Number(b.unit === 'piece') - Number(a.unit === 'piece')).map((i) => ingredients[i.id]?.slice).find(Boolean)
 
+/** Small things on the rim: mint and basil as leaves, cherries and olives as they are. */
+const GARNISH: Record<string, 'leaf' | 'cherry' | 'olive'> = { 'mint-leaf': 'leaf', 'basil-leaf': 'leaf', 'cocktail-cherry': 'cherry', cherry: 'cherry', olive: 'olive' }
+export function garnishOf(c: Cocktail) {
+  const id = c.ingredients.find((i) => Object.hasOwn(GARNISH, i.id))?.id
+  return id ? { kind: GARNISH[id]!, color: ingredients[id]!.color } : undefined
+}
+
 export const repoUrl = __REPO__ ? `https://github.com/${__REPO__}` : ''

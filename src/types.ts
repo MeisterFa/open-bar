@@ -51,6 +51,10 @@ export type ThemeColors = {
   list: string; listText: string
   outline: string
 }
+/** How one part of the page meets the next. */
+export type Edge = 'none' | 'wave' | 'zigzag' | 'steps' | 'fans' | 'film' | 'grass' | 'drips' | 'snow' | 'stripes' | 'rope' | 'glow'
+/** A quiet pattern behind the drinks and the numbers. */
+export type Pattern = 'none' | 'bubbles' | 'gingham' | 'pixels' | 'halftone' | 'curtain' | 'grid' | 'tapa' | 'planks' | 'bats' | 'fans' | 'circles' | 'flakes'
 export type Theme = {
   id: string
   name: Text
@@ -61,6 +65,9 @@ export type Theme = {
   cocktails: 'cards' | 'rows' | 'glasses' | 'posters'
   glass: 'layers' | 'flat' | 'line' | 'print' | 'pixel'
   picturePlace: 'beside' | 'above' | 'below' | 'behind' | 'full'
+  /** Both can be left out for a plain design. */
+  edge?: Edge
+  pattern?: Pattern
   /** A complete SVG drawing, or an empty string for no picture. */
   picture: string
 }

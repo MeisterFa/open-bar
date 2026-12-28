@@ -4,7 +4,7 @@ import { kindNames } from '../i18n.ts'
 import { readableOn } from '../logic/color.ts'
 import { groupByKind, isAlcoholFree, suggest, type Kind, type Suggestion } from '../logic/suggest.ts'
 import type { Cocktail, Party } from '../types.ts'
-import { posterArt, useShared } from './context.ts'
+import { posterArt, tint, useShared } from './context.ts'
 import { Glass } from './Glass.tsx'
 
 const SEARCH_FROM = 9
@@ -122,7 +122,7 @@ function Drink({ cocktail: c, on, toggle, below }: { cocktail: Cocktail; on: boo
       {theme.cocktails === 'posters' ? <div className="poster" {...posterArt(c)}><Glass cocktail={c} look={theme.glass} size={210} /><Name>{c.name}</Name></div>
         : theme.cocktails === 'glasses'
         ? <div className="tumbler">{[...layers].reverse().map((l) => <div key={l.id} style={{ height: Math.max(26, l.amount * scale), background: l.color, color: readableOn(l.color) }}><span>{ingredients[l.id]!.name[lang]}</span><span>{l.amount.toLocaleString(lang)}</span></div>)}</div>
-        : <div className="stage"><Glass cocktail={c} look={theme.glass} size={theme.cocktails === 'rows' ? 96 : 150} /></div>}
+        : <div className="stage" style={tint(c)}><Glass cocktail={c} look={theme.glass} size={theme.cocktails === 'rows' ? 96 : 150} /></div>}
       {theme.cocktails !== 'posters' && <h3>{c.name}</h3>}
       {theme.cocktails === 'glasses' ? free && <p>{free}</p> : <p>{words(c)}{free}</p>}
       <div className="drink-buttons">
@@ -157,7 +157,7 @@ function IdeaList({ title, text, list, toggle }: { title: string; text: string; 
       <ul>
         {list.map(({ cocktail: c, extra }) => (
           <li key={c.id} className="idea">
-            <Glass cocktail={c} look={theme.glass} size={72} />
+            <span className="tile" style={tint(c)}><Glass cocktail={c} look={theme.glass} size={64} /></span>
             <div><strong>{c.name}</strong><span>{extra.length ? t.extra(extra.map((id) => ingredients[id]!.name[lang]).join(', ')) : t.nothingExtra}</span></div>
             <button type="button" className="btn plain" aria-label={t.addHint(c.name)} onClick={() => toggle(c.id)}>{t.add}</button>
           </li>

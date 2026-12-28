@@ -6,7 +6,7 @@ import { planCounts, shoppingList } from './logic/plan.ts'
 import { isAlcoholFree } from './logic/suggest.ts'
 import type { Lang, Party } from './types.ts'
 import { Cocktails } from './ui/Cocktails.tsx'
-import { Context, headingFont, pictureUrl, themeProps, type Shared } from './ui/context.ts'
+import { Context, headingFont, pictureUrl, themeProps, tint, type Shared } from './ui/context.ts'
 import { copyText, Dialog } from './ui/Dialog.tsx'
 import { Glass } from './ui/Glass.tsx'
 import { PartyMenu } from './ui/PartyMenu.tsx'
@@ -149,9 +149,9 @@ export function App() {
                 <h3 id="themes">{t.themeLabel}</h3>
                 <div className="themes" role="group" aria-labelledby="themes">
                   {[...themes, ...(party.customTheme ? [party.customTheme] : [])].map((x) => (
-                    <button key={x.id} type="button" aria-pressed={x.id === theme.id} className="theme" style={{ background: x.colors.hero, color: x.colors.heroText }} onClick={() => update({ theme: x.id })}>
+                    <button key={x.id} type="button" aria-pressed={x.id === theme.id} className="theme" data-show={x.picturePlace} style={{ background: x.colors.hero, color: x.colors.heroText }} onClick={() => update({ theme: x.id })}>
+                      {x.picture ? <img src={pictureUrl(x.picture)} alt="" loading="lazy" decoding="async" /> : <span className="chips" aria-hidden="true">{[x.colors.shelf, x.colors.picked, x.colors.button, x.colors.numbers].map((c, i) => <i key={i} style={{ background: c }} />)}</span>}
                       <strong style={headingFont(x)}>{x.name[lang]}</strong><span>{x.id === 'custom' ? t.themeOwn : x.occasion[lang]}</span>
-                      <span className="chips" aria-hidden="true">{[x.colors.shelf, x.colors.picked, x.colors.button, x.colors.numbers].map((c, i) => <i key={i} style={{ background: c }} />)}</span>
                     </button>
                   ))}
                 </div>
@@ -192,7 +192,7 @@ function RecipeDialog({ id, onClose, shared: { t, lang, theme }, soldOut, toggle
   return (
     <Dialog title={c.name} onClose={onClose}>
       <div className="recipe">
-        <div className="stage"><Glass cocktail={c} look={theme.glass} size={150} /></div>
+        <div className="stage" style={tint(c)}><Glass cocktail={c} look={theme.glass} size={150} /></div>
         <div>
           <p>{glassNames[c.glass][lang]}. {t.forOne}:{isAlcoholFree(c, ingredients) && <span className="tag">{t.noAlcohol}</span>}</p>
           <ul>{c.ingredients.map((i) => <li key={i.id}><strong>{recipeAmount(lang, i.amount, i.unit)}</strong> {(i.unit === 'piece' && i.amount <= 1 && ingredients[i.id]!.one || ingredients[i.id]!.name)[lang]}{ingredients[i.id]!.alcohol === 'bitters' && i.amount >= 1 && i.amount <= 12 && ` (${t.dashes(Math.round(i.amount))})`}</li>)}</ul>

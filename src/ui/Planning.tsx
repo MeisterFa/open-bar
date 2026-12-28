@@ -4,9 +4,9 @@ import { amount } from '../i18n.ts'
 import { MAX_TOTAL } from '../logic/party.ts'
 import type { BuyItem, Plan } from '../logic/plan.ts'
 import type { Cocktail, Party } from '../types.ts'
-import { useShared } from './context.ts'
+import { tint, useShared } from './context.ts'
 import { copyText } from './Dialog.tsx'
-import { Bottles } from './Glass.tsx'
+import { Bottles, Glass } from './Glass.tsx'
 
 export type PlanRow = { cocktail: Cocktail; count: number; fixed: boolean }
 
@@ -22,21 +22,22 @@ function NumberField({ id, label, value, onChange, disabled }: { id: string; lab
 }
 
 export function Numbers({ party, rows, plan, setTotal, fix, remove }: { party: Party; rows: PlanRow[]; plan: Plan; setTotal: (n: number) => void; fix: (id: string, n: number | null) => void; remove: (id: string) => void }) {
-  const { t } = useShared()
+  const { t, theme } = useShared()
   if (!rows.length) return null
   const allFixed = rows.every((r) => r.fixed)
   const most = Math.max(...rows.map((r) => r.count))
   return (
     <section id="numbers" className="band numbers">
-      <div className="wrap split">
-        <div>
-          <h2>{t.numbersTitle}</h2>
+      <div className="wrap">
+        <h2>{t.numbersTitle}</h2>
+        <div className="numbers-top">
           <label className="total" htmlFor="total"><NumberField id="total" label={t.totalLabel} value={allFixed || plan.raised ? plan.total : party.total} onChange={setTotal} disabled={allFixed} /><span>{t.totalLabel}</span></label>
           <p>{allFixed ? t.allFixed : plan.raised ? t.raised(plan.total) : t.numbersText}</p>
         </div>
         <ul className="counts">
           {rows.map(({ cocktail: c, count, fixed }) => (
             <li key={c.id}>
+              <span className="tile" style={tint(c)}><Glass cocktail={c} look={theme.glass} size={64} /></span>
               <div className="count-top"><strong>{c.name}</strong>{fixed && <span className="fixed">{t.fixed}<button type="button" className="link" onClick={() => fix(c.id, null)}>{t.auto}</button></span>}</div>
               <div className="count-row">
                 <div className="bar" aria-hidden="true"><span style={{ width: `${(count / most) * 100}%` }} /></div>

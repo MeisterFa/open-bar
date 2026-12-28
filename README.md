@@ -101,6 +101,8 @@ Check [`ingredients.json`](ingredients.json) first, because shared ingredients a
 
 Copy a file in the [`themes`](themes) folder, give it a new name, change it and open a pull request. The fonts to choose from are in [`src/fonts.ts`](src/fonts.ts).
 
+`edge` is how one part of the page meets the next, for example `wave`, `drips` or `snow`. `pattern` is the quiet pattern behind the drinks. Both can be left out, and all names are in [`src/ui/decor.ts`](src/ui/decor.ts).
+
 A design has only colours, fonts from that list, shapes and one SVG picture. The check rejects program code, links to other sites and text that is too hard to read.
 
 ## Work on the app
